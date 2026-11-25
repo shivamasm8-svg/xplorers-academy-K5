@@ -155,7 +155,7 @@ const server=http.createServer(async(req,res)=>{
     if(f.startsWith(path.resolve(DATA_DIR))||f.startsWith(__dirname+path.sep))return send(res,403,{error:'forbidden'});   // never serve the database or server folder
     fs.stat(f,(e,st)=>{if(e||!st.isFile()){
       // History routes use the LMS shell; the client validates the grade, subject, and lesson.
-      if(/^\/(?:lms\/)?(pre-k|kindergarten|grade-[1-8])(\/(math|elar|science)(\/[^/]+)?)?\/?$/.test(u.pathname)) return fs.createReadStream(path.join(ROOT,'lms','index.html')).on('open',()=>{res.writeHead(200,{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-cache'});}).pipe(res);
+      if(/^\/(?:lms\/)?(?:academic-hub(?:\/(pre-k|kindergarten|grade-[1-8]))?(\/(math|elar|science)(\/[^/]+)?)?|(?:pre-k|kindergarten|grade-[1-8])(\/(math|elar|science)(\/[^/]+)?)?)\/?$/.test(u.pathname)) return fs.createReadStream(path.join(ROOT,'lms','index.html')).on('open',()=>{res.writeHead(200,{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-cache'});}).pipe(res);
       return send(res,404,'Not found','text/plain');}
       res.writeHead(200,{'Content-Type':MIME[path.extname(f).toLowerCase()]||'application/octet-stream','Content-Length':st.size,'Cache-Control':'no-cache','X-Content-Type-Options':'nosniff'});fs.createReadStream(f).pipe(res)});
   }catch(e){send(res,500,{error:String(e.message||e)})}

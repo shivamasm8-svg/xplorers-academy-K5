@@ -9,9 +9,10 @@ const pilots = context.window.XA_PILOTS;
 let passed = 0;
 function test(name, fn) { fn(); passed++; console.log('PASS', name); }
 
-test('valid grade route', () => assert.deepStrictEqual(matchCurriculumRoute('/grade-3'), { grade:'grade-3', subject:null, slug:null }));
+test('valid grade route', () => assert.deepStrictEqual(matchCurriculumRoute('/grade-3'), { kind:'legacy', grade:'grade-3', subject:null, slug:null }));
 test('invalid grade route', () => assert.strictEqual(matchCurriculumRoute('/grade-9/math/lesson-1'), null));
-test('valid subject route', () => assert.deepStrictEqual(matchCurriculumRoute('/grade-3/science'), { grade:'grade-3', subject:'science', slug:null }));
+test('valid subject route', () => assert.deepStrictEqual(matchCurriculumRoute('/grade-3/science'), { kind:'legacy', grade:'grade-3', subject:'science', slug:null }));
+test('academic hub route', () => assert.deepStrictEqual(matchCurriculumRoute('/academic-hub/grade-1/science/lesson-1'), { kind:'academic-hub', grade:'grade-1', subject:'science', slug:'lesson-1' }));
 test('invalid subject route', () => assert.strictEqual(matchCurriculumRoute('/grade-3/history'), null));
 test('published lesson filtering', () => assert.strictEqual(pilots.filter(x => x.status === 'Published').length, 0));
 test('multiple-choice scoring', () => assert.strictEqual(scoreQuestion({type:'mc', answer:2}, 2), true));
