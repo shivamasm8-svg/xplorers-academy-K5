@@ -13,6 +13,20 @@ function readLegacyContent(filePath) {
   return context.window.XP_CONTENT;
 }
 
+function legacyGradeFolder(gradeId) {
+  const folder = { PK: 'Pre-K Texas Math', K: 'Kindergarten Texas Math' }[gradeId];
+  return folder || `Grade ${gradeId} Texas Math`;
+}
+
+function resourcePath(folder, value) {
+  return value ? `/dist/${folder}/${value}` : null;
+}
+
+function answerKeyPath(folder) {
+  const label = folder === 'Pre-K Texas Math' ? 'PreK' : folder.replace(' Texas Math', '').replace(' ', '');
+  return `../${folder}/Worksheets/${label}_AnswerKey_ALL.pdf`;
+}
+
 function migrateMath(content) {
   const lessons = [];
   content.grades.forEach(grade => {
@@ -20,6 +34,10 @@ function migrateMath(content) {
     if (!gradeId) throw new Error(`Unsupported legacy grade id: ${grade.id}`);
     grade.quizzes.filter(q => q.kind !== 'boss').forEach((quiz, index) => {
       const worksheet = grade.worksheets[index] || null;
+      const folder = legacyGradeFolder(grade.id);
+      const worksheetHtml = worksheet && worksheet.html ? resourcePath(folder, worksheet.html.replace(`../${folder}/`, '')) : null;
+      const worksheetPdf = worksheet && worksheet.pdf ? resourcePath(folder, worksheet.pdf.replace(`../${folder}/`, '')) : null;
+      const answerKey = answerKeyPath(folder);
       lessons.push(createLesson({
         id: `${gradeId}-math-lesson-${index + 1}`,
         grade: gradeId,
@@ -31,9 +49,20 @@ function migrateMath(content) {
         learningObjective: worksheet ? worksheet.objective : '',
         standardIds: [],
         verificationStatus: 'Unverified',
-        quiz: { legacyQuizId: quiz.id, questions: quiz.questions || [] },
+        legacyLessonId: quiz.id,
+        quiz: { legacyQuizId: quiz.id, source: 'legacy-player', questions: quiz.questions || [] },
+        quizStatus: quiz.questions && quiz.questions.length ? 'available' : 'missing',
+        quizSource: 'lms/data/content.js',
         worksheet: worksheet ? { legacyWorksheetId: worksheet.id, html: worksheet.html, pdf: worksheet.pdf } : null,
-        answerKey: null,
+        worksheetStatus: worksheetHtml || worksheetPdf ? 'available' : 'missing',
+        worksheetUrl: worksheetHtml || worksheetPdf,
+        worksheetFormat: worksheetHtml ? 'html' : worksheetPdf ? 'pdf' : null,
+        legacyWorksheetPath: worksheet && (worksheet.html || worksheet.pdf),
+        answerKey: { status: 'available', url: resourcePath(folder, answerKey.replace(`../${folder}/`, '')), source: 'preserved-original' },
+        answerKeyStatus: 'available',
+        answerKeyUrl: resourcePath(folder, answerKey.replace(`../${folder}/`, '')),
+        legacyAnswerKeyPath: answerKey,
+        videoStatus: 'coming-soon',
         status: 'Draft'
       }));
     });
