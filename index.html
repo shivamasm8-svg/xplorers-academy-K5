@@ -1,0 +1,177 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>Xplorers Academy · Texas Math Quest</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:'Segoe UI',system-ui,sans-serif;background:#0d1030;color:#fff;min-height:100vh;overflow-x:hidden}
+#stars{position:fixed;inset:0;z-index:-1}
+header{text-align:center;padding:48px 20px 24px}
+header h1{font-size:clamp(2rem,5vw,3.4rem);margin:0}.gt{background:linear-gradient(90deg,#ffd86f,#fc6262,#a18cd1,#84fab0);-webkit-background-clip:text;color:transparent;animation:hue 8s linear infinite}
+@keyframes hue{to{filter:hue-rotate(360deg)}}
+header p{opacity:.85;font-size:1.1rem;margin:10px 0 0}
+.stats{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:22px 0 4px}
+.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:14px;padding:10px 18px;backdrop-filter:blur(8px)}
+.stat b{font-size:1.5rem;display:block}
+.bar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:8px 16px 18px}
+.bar button{border:0;border-radius:999px;padding:8px 16px;font-weight:700;cursor:pointer;background:rgba(255,255,255,.12);color:#fff}
+.bar button.on{background:#ffd86f;color:#1b1b3a}
+main{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:22px;padding:10px clamp(14px,4vw,48px) 60px;max-width:1400px;margin:auto}
+.card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:22px;overflow:hidden;backdrop-filter:blur(10px);transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-6px) rotate(-.4deg);box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.hero{display:flex;align-items:center;gap:14px;padding:20px;background:linear-gradient(135deg,var(--c1),var(--c2));color:#1b1b3a}
+.icon{font-size:2.6rem;animation:bob 3s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-6px)}}
+.hero h2{margin:0;font-size:1.5rem}.hero p{margin:2px 0 0;font-size:.85rem;opacity:.8}
+.badge{margin-left:auto;background:rgba(255,255,255,.6);border-radius:999px;padding:4px 10px;font-weight:700;font-size:.8rem;white-space:nowrap}
+.actions{display:flex;flex-wrap:wrap;gap:8px;padding:16px 18px 6px}
+.btn{text-decoration:none;color:#fff;background:rgba(255,255,255,.12);padding:9px 14px;border-radius:12px;font-weight:600;font-size:.92rem}
+.btn:hover{background:rgba(255,255,255,.22)}.btn.play{background:linear-gradient(135deg,#ff8a00,#e52e71);box-shadow:0 4px 14px rgba(229,46,113,.45)}
+.btn.off{opacity:.5}
+details{padding:6px 18px 16px}summary{cursor:pointer;opacity:.85;padding:6px 0}
+ul{list-style:none;padding:0;margin:6px 0 0}li a{display:flex;justify-content:space-between;gap:10px;color:#fff;text-decoration:none;padding:7px 10px;border-radius:10px}
+li a:hover{background:rgba(255,255,255,.1)}li small{opacity:.6;white-space:nowrap}
+body:not(.teacher) .teacher{display:none}
+footer{text-align:center;opacity:.6;padding:0 0 30px;font-size:.85rem}
+.lms{display:flex;align-items:center;gap:14px;max-width:760px;margin:22px auto 0;padding:16px 22px;border-radius:20px;text-decoration:none;color:#fff;background:linear-gradient(135deg,#7c5cff,#ff6aa2);box-shadow:0 10px 30px rgba(124,92,255,.35);transition:.2s}.lms:hover{transform:translateY(-3px)}.lms .li{font-size:40px}.lms b{font-size:1.25rem;display:block}.lms span{opacity:.9;font-size:.92rem}.lms .go{margin-left:auto;background:#fff;color:#5a3fd6;font-weight:800;padding:10px 16px;border-radius:12px;white-space:nowrap}
+@media print{#stars,.bar{display:none}body{background:#fff;color:#000}}
+</style></head><body>
+<canvas id='stars'></canvas>
+<header><h1><span class='em'>🧭</span> <span class='gt'>Xplorers Academy</span></h1><p>Texas Math Quest · Pre-K through Grade 8</p>
+<div class='stats'><div class='stat'><b>10</b>grade levels</div><div class='stat'><b>10</b>quest games</div><div class='stat'><b>88</b>worksheet units</div></div>
+<a class='lms' href='lms/index.html'><div class='li'>🪐</div><div><b>Xplorers LMS</b><span>Student, parent &amp; teacher dashboards · assign quizzes &amp; worksheets · live games · TEKS mastery reports</span></div><div class='go'>Open LMS ➜</div></a><a class='lms' href='lms/grade-1/science/lesson-1?dev=1'><div class='li'>🔬</div><div><b>Grade 1 · Science · Lesson 1</b><span>Describing Objects · Development preview</span></div><div class='go'>Open Lesson ➜</div></a></header>
+<div class='bar' id='bar'><button class='on' data-f='all'>All</button><button data-f='PK,K,1,2'>Pre-K – 2</button><button data-f='3,4,5'>Grades 3 – 5</button><button data-f='6,7,8'>Grades 6 – 8</button><button id='tm'>🔒 Teacher mode</button></div>
+<main>
+<section class='card' data-grade='PK' style='--c1:#ff9a9e;--c2:#fecfef'>
+  <div class='hero'><div class='icon'>🐣</div><div><h2>Pre-K</h2><p>Texas Prekindergarten Guidelines (Math) · Ages 4-5</p></div><div class='badge'>6 units</div></div>
+  <div class='actions'><a class='btn play' href='Pre-K%20Texas%20Math/Texas_Math_Quest_PreK.html' target='_blank'>▶ Play Quest</a> <a class='btn' href='Pre-K%20Texas%20Math/Worksheets/PreK_Workbook_ALL.pdf' target='_blank'>📘 Workbook PDF</a> <a class='btn key teacher' href='Pre-K%20Texas%20Math/Worksheets/PreK_AnswerKey_ALL.pdf' target='_blank'>🔑 Answer Key</a></div>
+  <details><summary>Practice worksheets by unit</summary><ul><li><a href='Pre-K%20Texas%20Math/Worksheets/01_pk-v-a_counting-castle.pdf' target='_blank'><span>Counting Castle</span><small>PK V.A</small></a></li>
+<li><a href='Pre-K%20Texas%20Math/Worksheets/02_pk-v-a_number-safari.pdf' target='_blank'><span>Number Safari</span><small>PK V.A</small></a></li>
+<li><a href='Pre-K%20Texas%20Math/Worksheets/03_pk-v-b_little-math-garden.pdf' target='_blank'><span>Little Math Garden</span><small>PK V.B</small></a></li>
+<li><a href='Pre-K%20Texas%20Math/Worksheets/04_pk-v-c_shape-and-position-town.pdf' target='_blank'><span>Shape And Position Town</span><small>PK V.C</small></a></li>
+<li><a href='Pre-K%20Texas%20Math/Worksheets/05_pk-v-d_measurement-mountain.pdf' target='_blank'><span>Measurement Mountain</span><small>PK V.D</small></a></li>
+<li><a href='Pre-K%20Texas%20Math/Worksheets/06_pk-v-e_sorting-and-pattern-parade.pdf' target='_blank'><span>Sorting And Pattern Parade</span><small>PK V.E</small></a></li></ul></details>
+</section>
+<section class='card' data-grade='K' style='--c1:#a1c4fd;--c2:#c2e9fb'>
+  <div class='hero'><div class='icon'>🌱</div><div><h2>Kindergarten</h2><p>TEKS K.2 - K.9 · Ages 5-6</p></div><div class='badge'>8 units</div></div>
+  <div class='actions'><a class='btn play' href='Kindergarten%20Texas%20Math/Texas_Math_Quest_Kindergarten.html' target='_blank'>▶ Play Quest</a> <a class='btn' href='Kindergarten%20Texas%20Math/Worksheets/Kindergarten_Workbook_ALL.pdf' target='_blank'>📘 Workbook PDF</a> <a class='btn key teacher' href='Kindergarten%20Texas%20Math/Worksheets/Kindergarten_AnswerKey_ALL.pdf' target='_blank'>🔑 Answer Key</a></div>
+  <details><summary>Practice worksheets by unit</summary><ul><li><a href='Kindergarten%20Texas%20Math/Worksheets/01_teks-k-2_counting-castle.pdf' target='_blank'><span>Counting Castle</span><small>TEKS K.2</small></a></li>
+<li><a href='Kindergarten%20Texas%20Math/Worksheets/02_teks-k-2_number-safari.pdf' target='_blank'><span>Number Safari</span><small>TEKS K.2</small></a></li>
+<li><a href='Kindergarten%20Texas%20Math/Worksheets/03_teks-k-2_number-builder-village.pdf' target='_blank'><span>Number Builder Village</span><small>TEKS K.2</small></a></li>
+<li><a href='Kindergarten%20Texas%20Math/Worksheets/04_teks-k-3_addition-garden.pdf' target='_blank'><span>Addition Garden</span><small>TEKS K.3</small></a></li>
+<li><a href='Kindergarten%20Texas%20Math/Worksheets/05_teks-k-4_coin-treasure-cove.pdf' target='_blank'><span>Coin Treasure Cove</span><small>TEKS K.4</small></a></li>
+<li><a href='Kindergarten%20Texas%20Math/Worksheets/06_teks-k-6_shape-safari.pdf' target='_blank'><span>Shape Safari</span><small>TEKS K.6</small></a></li>
+<li><a href='Kindergarten%20Texas%20Math/Worksheets/07_teks-k-7_measurement-mountain.pdf' target='_blank'><span>Measurement Mountain</span><small>TEKS K.7</small></a></li>
+<li><a href='Kindergarten%20Texas%20Math/Worksheets/08_teks-k-8-k-9_data-and-money-town.pdf' target='_blank'><span>Data And Money Town</span><small>TEKS K.8, K.9</small></a></li></ul></details>
+</section>
+<section class='card' data-grade='1' style='--c1:#fddb92;--c2:#d1fdff'>
+  <div class='hero'><div class='icon'>☀️</div><div><h2>Grade 1</h2><p>TEKS 1.2 - 1.9 · Ages 6-7</p></div><div class='badge'>8 units</div></div>
+  <div class='actions'><a class='btn play' href='Grade%201%20Texas%20Math/Texas_Math_Quest_Grade1.html' target='_blank'>▶ Play Quest</a> <a class='btn' href='Grade%201%20Texas%20Math/Worksheets/Grade1_Workbook_ALL.pdf' target='_blank'>📘 Workbook PDF</a> <a class='btn key teacher' href='Grade%201%20Texas%20Math/Worksheets/Grade1_AnswerKey_ALL.pdf' target='_blank'>🔑 Answer Key</a></div>
+  <details><summary>Practice worksheets by unit</summary><ul><li><a href='Grade%201%20Texas%20Math/Worksheets/01_teks-1-2_number-castle.pdf' target='_blank'><span>Number Castle</span><small>TEKS 1.2</small></a></li>
+<li><a href='Grade%201%20Texas%20Math/Worksheets/02_teks-1-3_addition-forest.pdf' target='_blank'><span>Addition Forest</span><small>TEKS 1.3</small></a></li>
+<li><a href='Grade%201%20Texas%20Math/Worksheets/03_teks-1-4_coin-treasure-island.pdf' target='_blank'><span>Coin Treasure Island</span><small>TEKS 1.4</small></a></li>
+<li><a href='Grade%201%20Texas%20Math/Worksheets/04_teks-1-5_pattern-planet.pdf' target='_blank'><span>Pattern Planet</span><small>TEKS 1.5</small></a></li>
+<li><a href='Grade%201%20Texas%20Math/Worksheets/05_teks-1-6_shape-safari.pdf' target='_blank'><span>Shape Safari</span><small>TEKS 1.6</small></a></li>
+<li><a href='Grade%201%20Texas%20Math/Worksheets/06_teks-1-7_measurement-mountain.pdf' target='_blank'><span>Measurement Mountain</span><small>TEKS 1.7</small></a></li>
+<li><a href='Grade%201%20Texas%20Math/Worksheets/07_teks-1-8_data-detective-island.pdf' target='_blank'><span>Data Detective Island</span><small>TEKS 1.8</small></a></li>
+<li><a href='Grade%201%20Texas%20Math/Worksheets/08_teks-1-9_money-hero-city.pdf' target='_blank'><span>Money Hero City</span><small>TEKS 1.9</small></a></li></ul></details>
+</section>
+<section class='card' data-grade='2' style='--c1:#84fab0;--c2:#8fd3f4'>
+  <div class='hero'><div class='icon'>🐉</div><div><h2>Grade 2</h2><p>TEKS 2.2 - 2.11 · Ages 7-8</p></div><div class='badge'>9 units</div></div>
+  <div class='actions'><a class='btn play' href='Grade%202%20Texas%20Math/Texas_Math_Quest_Grade2.html' target='_blank'>▶ Play Quest</a> <a class='btn' href='Grade%202%20Texas%20Math/Worksheets/Grade2_Workbook_ALL.pdf' target='_blank'>📘 Workbook PDF</a> <a class='btn key teacher' href='Grade%202%20Texas%20Math/Worksheets/Grade2_AnswerKey_ALL.pdf' target='_blank'>🔑 Answer Key</a></div>
+  <details><summary>Practice worksheets by unit</summary><ul><li><a href='Grade%202%20Texas%20Math/Worksheets/01_teks-2-2_number-kingdom.pdf' target='_blank'><span>Number Kingdom</span><small>TEKS 2.2</small></a></li>
+<li><a href='Grade%202%20Texas%20Math/Worksheets/02_teks-2-3_fraction-fiesta.pdf' target='_blank'><span>Fraction Fiesta</span><small>TEKS 2.3</small></a></li>
+<li><a href='Grade%202%20Texas%20Math/Worksheets/03_teks-2-4_addition-adventure.pdf' target='_blank'><span>Addition Adventure</span><small>TEKS 2.4</small></a></li>
+<li><a href='Grade%202%20Texas%20Math/Worksheets/04_teks-2-5_coin-treasure-cove.pdf' target='_blank'><span>Coin Treasure Cove</span><small>TEKS 2.5</small></a></li>
+<li><a href='Grade%202%20Texas%20Math/Worksheets/05_teks-2-6_equal-groups-ranch.pdf' target='_blank'><span>Equal Groups Ranch</span><small>TEKS 2.6</small></a></li>
+<li><a href='Grade%202%20Texas%20Math/Worksheets/06_teks-2-7_pattern-planet.pdf' target='_blank'><span>Pattern Planet</span><small>TEKS 2.7</small></a></li>
+<li><a href='Grade%202%20Texas%20Math/Worksheets/07_teks-2-8_shape-safari.pdf' target='_blank'><span>Shape Safari</span><small>TEKS 2.8</small></a></li>
+<li><a href='Grade%202%20Texas%20Math/Worksheets/08_teks-2-9_measurement-mountain.pdf' target='_blank'><span>Measurement Mountain</span><small>TEKS 2.9</small></a></li>
+<li><a href='Grade%202%20Texas%20Math/Worksheets/09_teks-2-10-2-11_data-and-money-city.pdf' target='_blank'><span>Data And Money City</span><small>TEKS 2.10, 2.11</small></a></li></ul></details>
+</section>
+<section class='card' data-grade='3' style='--c1:#f6d365;--c2:#fda085'>
+  <div class='hero'><div class='icon'>🔥</div><div><h2>Grade 3</h2><p>TEKS 3.2 - 3.9 · Ages 8-9</p></div><div class='badge'>8 units</div></div>
+  <div class='actions'><a class='btn play' href='Grade%203%20Texas%20Math/Texas_Math_Quest_Grade3.html' target='_blank'>▶ Play Quest</a> <a class='btn' href='Grade%203%20Texas%20Math/Worksheets/Grade3_Workbook_ALL.pdf' target='_blank'>📘 Workbook PDF</a> <a class='btn key teacher' href='Grade%203%20Texas%20Math/Worksheets/Grade3_AnswerKey_ALL.pdf' target='_blank'>🔑 Answer Key</a></div>
+  <details><summary>Practice worksheets by unit</summary><ul><li><a href='Grade%203%20Texas%20Math/Worksheets/01_teks-3-2_place-value-kingdom.pdf' target='_blank'><span>Place Value Kingdom</span><small>TEKS 3.2</small></a></li>
+<li><a href='Grade%203%20Texas%20Math/Worksheets/02_teks-3-3_fraction-forest.pdf' target='_blank'><span>Fraction Forest</span><small>TEKS 3.3</small></a></li>
+<li><a href='Grade%203%20Texas%20Math/Worksheets/03_teks-3-4_operation-volcano.pdf' target='_blank'><span>Operation Volcano</span><small>TEKS 3.4</small></a></li>
+<li><a href='Grade%203%20Texas%20Math/Worksheets/04_teks-3-5_algebra-galaxy.pdf' target='_blank'><span>Algebra Galaxy</span><small>TEKS 3.5</small></a></li>
+<li><a href='Grade%203%20Texas%20Math/Worksheets/05_teks-3-6_geometry-city.pdf' target='_blank'><span>Geometry City</span><small>TEKS 3.6</small></a></li>
+<li><a href='Grade%203%20Texas%20Math/Worksheets/06_teks-3-7_measurement-mountains.pdf' target='_blank'><span>Measurement Mountains</span><small>TEKS 3.7</small></a></li>
+<li><a href='Grade%203%20Texas%20Math/Worksheets/07_teks-3-8_data-detective-island.pdf' target='_blank'><span>Data Detective Island</span><small>TEKS 3.8</small></a></li>
+<li><a href='Grade%203%20Texas%20Math/Worksheets/08_teks-3-9_money-master-city.pdf' target='_blank'><span>Money Master City</span><small>TEKS 3.9</small></a></li></ul></details>
+</section>
+<section class='card' data-grade='4' style='--c1:#a18cd1;--c2:#fbc2eb'>
+  <div class='hero'><div class='icon'>🚀</div><div><h2>Grade 4</h2><p>TEKS 4.2 - 4.10 · Ages 9-10</p></div><div class='badge'>9 units</div></div>
+  <div class='actions'><a class='btn play' href='Grade%204%20Texas%20Math/Texas_Math_Quest_Grade4.html' target='_blank'>▶ Play Quest</a> <a class='btn' href='Grade%204%20Texas%20Math/Worksheets/Grade4_Workbook_ALL.pdf' target='_blank'>📘 Workbook PDF</a> <a class='btn key teacher' href='Grade%204%20Texas%20Math/Worksheets/Grade4_AnswerKey_ALL.pdf' target='_blank'>🔑 Answer Key</a></div>
+  <details><summary>Practice worksheets by unit</summary><ul><li><a href='Grade%204%20Texas%20Math/Worksheets/01_teks-4-2_place-value-kingdom.pdf' target='_blank'><span>Place Value Kingdom</span><small>TEKS 4.2</small></a></li>
+<li><a href='Grade%204%20Texas%20Math/Worksheets/02_teks-4-3_fraction-forest.pdf' target='_blank'><span>Fraction Forest</span><small>TEKS 4.3</small></a></li>
+<li><a href='Grade%204%20Texas%20Math/Worksheets/03_teks-4-4_operation-volcano.pdf' target='_blank'><span>Operation Volcano</span><small>TEKS 4.4</small></a></li>
+<li><a href='Grade%204%20Texas%20Math/Worksheets/04_teks-4-5_algebra-galaxy.pdf' target='_blank'><span>Algebra Galaxy</span><small>TEKS 4.5</small></a></li>
+<li><a href='Grade%204%20Texas%20Math/Worksheets/05_teks-4-6_geometry-city.pdf' target='_blank'><span>Geometry City</span><small>TEKS 4.6</small></a></li>
+<li><a href='Grade%204%20Texas%20Math/Worksheets/06_teks-4-7_angle-adventure.pdf' target='_blank'><span>Angle Adventure</span><small>TEKS 4.7</small></a></li>
+<li><a href='Grade%204%20Texas%20Math/Worksheets/07_teks-4-8_measurement-mountains.pdf' target='_blank'><span>Measurement Mountains</span><small>TEKS 4.8</small></a></li>
+<li><a href='Grade%204%20Texas%20Math/Worksheets/08_teks-4-9_data-detective-island.pdf' target='_blank'><span>Data Detective Island</span><small>TEKS 4.9</small></a></li>
+<li><a href='Grade%204%20Texas%20Math/Worksheets/09_teks-4-10_money-master-city.pdf' target='_blank'><span>Money Master City</span><small>TEKS 4.10</small></a></li></ul></details>
+</section>
+<section class='card' data-grade='5' style='--c1:#43e97b;--c2:#38f9d7'>
+  <div class='hero'><div class='icon'>🏆</div><div><h2>Grade 5</h2><p>TEKS 5.2 - 5.10 · Ages 10-11</p></div><div class='badge'>10 units</div></div>
+  <div class='actions'><a class='btn play' href='Grade%205%20Texas%20Math/Texas_Math_Quest_Grade5.html' target='_blank'>▶ Play Quest</a> <a class='btn' href='Grade%205%20Texas%20Math/Worksheets/Grade5_Workbook_ALL.pdf' target='_blank'>📘 Workbook PDF</a> <a class='btn key teacher' href='Grade%205%20Texas%20Math/Worksheets/Grade5_AnswerKey_ALL.pdf' target='_blank'>🔑 Answer Key</a></div>
+  <details><summary>Practice worksheets by unit</summary><ul><li><a href='Grade%205%20Texas%20Math/Worksheets/01_teks-5-2_decimal-kingdom.pdf' target='_blank'><span>Decimal Kingdom</span><small>TEKS 5.2</small></a></li>
+<li><a href='Grade%205%20Texas%20Math/Worksheets/02_teks-5-3_multiplication-volcano.pdf' target='_blank'><span>Multiplication Volcano</span><small>TEKS 5.3</small></a></li>
+<li><a href='Grade%205%20Texas%20Math/Worksheets/03_teks-5-3_decimal-operations-ocean.pdf' target='_blank'><span>Decimal Operations Ocean</span><small>TEKS 5.3</small></a></li>
+<li><a href='Grade%205%20Texas%20Math/Worksheets/04_teks-5-3_fraction-heroes-fortress.pdf' target='_blank'><span>Fraction Heroes Fortress</span><small>TEKS 5.3</small></a></li>
+<li><a href='Grade%205%20Texas%20Math/Worksheets/05_teks-5-4_algebra-galaxy.pdf' target='_blank'><span>Algebra Galaxy</span><small>TEKS 5.4</small></a></li>
+<li><a href='Grade%205%20Texas%20Math/Worksheets/06_teks-5-4-5-6_volume-fortress.pdf' target='_blank'><span>Volume Fortress</span><small>TEKS 5.4, 5.6</small></a></li>
+<li><a href='Grade%205%20Texas%20Math/Worksheets/07_teks-5-5_geometry-hierarchy-city.pdf' target='_blank'><span>Geometry Hierarchy City</span><small>TEKS 5.5</small></a></li>
+<li><a href='Grade%205%20Texas%20Math/Worksheets/08_teks-5-7-5-8_coordinate-quest.pdf' target='_blank'><span>Coordinate Quest</span><small>TEKS 5.7, 5.8</small></a></li>
+<li><a href='Grade%205%20Texas%20Math/Worksheets/09_teks-5-9_data-detective-island.pdf' target='_blank'><span>Data Detective Island</span><small>TEKS 5.9</small></a></li>
+<li><a href='Grade%205%20Texas%20Math/Worksheets/10_teks-5-10_money-master-city.pdf' target='_blank'><span>Money Master City</span><small>TEKS 5.10</small></a></li></ul></details>
+</section>
+<section class='card' data-grade='6' style='--c1:#fa709a;--c2:#fee140'>
+  <div class='hero'><div class='icon'>⚡</div><div><h2>Grade 6</h2><p>TEKS 6.2 - 6.14 · Ages 11-12</p></div><div class='badge'>10 units</div></div>
+  <div class='actions'><a class='btn play' href='Grade%206%20Texas%20Math/Texas_Math_Quest_Grade6.html' target='_blank'>▶ Play Quest</a> <a class='btn' href='Grade%206%20Texas%20Math/Worksheets/Grade6_Workbook_ALL.pdf' target='_blank'>📘 Workbook PDF</a> <a class='btn key teacher' href='Grade%206%20Texas%20Math/Worksheets/Grade6_AnswerKey_ALL.pdf' target='_blank'>🔑 Answer Key</a></div>
+  <details><summary>Practice worksheets by unit</summary><ul><li><a href='Grade%206%20Texas%20Math/Worksheets/01_teks-6-2_integer-island.pdf' target='_blank'><span>Integer Island</span><small>TEKS 6.2</small></a></li>
+<li><a href='Grade%206%20Texas%20Math/Worksheets/02_teks-6-3_operation-volcano.pdf' target='_blank'><span>Operation Volcano</span><small>TEKS 6.3</small></a></li>
+<li><a href='Grade%206%20Texas%20Math/Worksheets/03_teks-6-4-6-5_ratio-rainforest.pdf' target='_blank'><span>Ratio Rainforest</span><small>TEKS 6.4, 6.5</small></a></li>
+<li><a href='Grade%206%20Texas%20Math/Worksheets/04_teks-6-6_pattern-pyramid.pdf' target='_blank'><span>Pattern Pyramid</span><small>TEKS 6.6</small></a></li>
+<li><a href='Grade%206%20Texas%20Math/Worksheets/05_teks-6-7_expression-express.pdf' target='_blank'><span>Expression Express</span><small>TEKS 6.7</small></a></li>
+<li><a href='Grade%206%20Texas%20Math/Worksheets/06_teks-6-8_geometry-galaxy.pdf' target='_blank'><span>Geometry Galaxy</span><small>TEKS 6.8</small></a></li>
+<li><a href='Grade%206%20Texas%20Math/Worksheets/07_teks-6-9-6-10_equation-fortress.pdf' target='_blank'><span>Equation Fortress</span><small>TEKS 6.9, 6.10</small></a></li>
+<li><a href='Grade%206%20Texas%20Math/Worksheets/08_teks-6-11_coordinate-quest.pdf' target='_blank'><span>Coordinate Quest</span><small>TEKS 6.11</small></a></li>
+<li><a href='Grade%206%20Texas%20Math/Worksheets/09_teks-6-12-6-13_data-detective-island.pdf' target='_blank'><span>Data Detective Island</span><small>TEKS 6.12, 6.13</small></a></li>
+<li><a href='Grade%206%20Texas%20Math/Worksheets/10_teks-6-14_money-master-city.pdf' target='_blank'><span>Money Master City</span><small>TEKS 6.14</small></a></li></ul></details>
+</section>
+<section class='card' data-grade='7' style='--c1:#30cfd0;--c2:#a8edea'>
+  <div class='hero'><div class='icon'>🌌</div><div><h2>Grade 7</h2><p>TEKS 7.2 - 7.13 · Ages 12-13</p></div><div class='badge'>10 units</div></div>
+  <div class='actions'><a class='btn play' href='Grade%207%20Texas%20Math/Texas_Math_Quest_Grade7.html' target='_blank'>▶ Play Quest</a> <a class='btn' href='Grade%207%20Texas%20Math/Worksheets/Grade7_Workbook_ALL.pdf' target='_blank'>📘 Workbook PDF</a> <a class='btn key teacher' href='Grade%207%20Texas%20Math/Worksheets/Grade7_AnswerKey_ALL.pdf' target='_blank'>🔑 Answer Key</a></div>
+  <details><summary>Practice worksheets by unit</summary><ul><li><a href='Grade%207%20Texas%20Math/Worksheets/01_teks-7-2-7-3_rational-number-reef.pdf' target='_blank'><span>Rational Number Reef</span><small>TEKS 7.2, 7.3</small></a></li>
+<li><a href='Grade%207%20Texas%20Math/Worksheets/02_teks-7-4_proportion-peaks.pdf' target='_blank'><span>Proportion Peaks</span><small>TEKS 7.4</small></a></li>
+<li><a href='Grade%207%20Texas%20Math/Worksheets/03_teks-7-5_similar-shapes-station.pdf' target='_blank'><span>Similar Shapes Station</span><small>TEKS 7.5</small></a></li>
+<li><a href='Grade%207%20Texas%20Math/Worksheets/04_teks-7-6_probability-park.pdf' target='_blank'><span>Probability Park</span><small>TEKS 7.6</small></a></li>
+<li><a href='Grade%207%20Texas%20Math/Worksheets/05_teks-7-7_linear-lagoon.pdf' target='_blank'><span>Linear Lagoon</span><small>TEKS 7.7</small></a></li>
+<li><a href='Grade%207%20Texas%20Math/Worksheets/06_teks-7-8-7-9_volume-valley.pdf' target='_blank'><span>Volume Valley</span><small>TEKS 7.8, 7.9</small></a></li>
+<li><a href='Grade%207%20Texas%20Math/Worksheets/07_teks-7-8-7-9_circle-city.pdf' target='_blank'><span>Circle City</span><small>TEKS 7.8, 7.9</small></a></li>
+<li><a href='Grade%207%20Texas%20Math/Worksheets/08_teks-7-10-7-11_equation-fortress.pdf' target='_blank'><span>Equation Fortress</span><small>TEKS 7.10, 7.11</small></a></li>
+<li><a href='Grade%207%20Texas%20Math/Worksheets/09_teks-7-12_data-detective-island.pdf' target='_blank'><span>Data Detective Island</span><small>TEKS 7.12</small></a></li>
+<li><a href='Grade%207%20Texas%20Math/Worksheets/10_teks-7-13_money-master-city.pdf' target='_blank'><span>Money Master City</span><small>TEKS 7.13</small></a></li></ul></details>
+</section>
+<section class='card' data-grade='8' style='--c1:#ff758c;--c2:#ff7eb3'>
+  <div class='hero'><div class='icon'>🧠</div><div><h2>Grade 8</h2><p>TEKS 8.2 - 8.12 · Ages 13-14</p></div><div class='badge'>10 units</div></div>
+  <div class='actions'><a class='btn play' href='Grade%208%20Texas%20Math/Texas_Math_Quest_Grade8.html' target='_blank'>▶ Play Quest</a> <a class='btn' href='Grade%208%20Texas%20Math/Worksheets/Grade8_Workbook_ALL.pdf' target='_blank'>📘 Workbook PDF</a> <a class='btn key teacher' href='Grade%208%20Texas%20Math/Worksheets/Grade8_AnswerKey_ALL.pdf' target='_blank'>🔑 Answer Key</a></div>
+  <details><summary>Practice worksheets by unit</summary><ul><li><a href='Grade%208%20Texas%20Math/Worksheets/01_teks-8-2_real-number-realm.pdf' target='_blank'><span>Real Number Realm</span><small>TEKS 8.2</small></a></li>
+<li><a href='Grade%208%20Texas%20Math/Worksheets/02_teks-8-3-8-10_transformation-tower.pdf' target='_blank'><span>Transformation Tower</span><small>TEKS 8.3, 8.10</small></a></li>
+<li><a href='Grade%208%20Texas%20Math/Worksheets/03_teks-8-4_slope-summit.pdf' target='_blank'><span>Slope Summit</span><small>TEKS 8.4</small></a></li>
+<li><a href='Grade%208%20Texas%20Math/Worksheets/04_teks-8-5_function-factory.pdf' target='_blank'><span>Function Factory</span><small>TEKS 8.5</small></a></li>
+<li><a href='Grade%208%20Texas%20Math/Worksheets/05_teks-8-6-8-7_volume-volcano.pdf' target='_blank'><span>Volume Volcano</span><small>TEKS 8.6, 8.7</small></a></li>
+<li><a href='Grade%208%20Texas%20Math/Worksheets/06_teks-8-6-8-7_pythagorean-pyramid.pdf' target='_blank'><span>Pythagorean Pyramid</span><small>TEKS 8.6, 8.7</small></a></li>
+<li><a href='Grade%208%20Texas%20Math/Worksheets/07_teks-8-8_equation-fortress.pdf' target='_blank'><span>Equation Fortress</span><small>TEKS 8.8</small></a></li>
+<li><a href='Grade%208%20Texas%20Math/Worksheets/08_teks-8-9_systems-station.pdf' target='_blank'><span>Systems Station</span><small>TEKS 8.9</small></a></li>
+<li><a href='Grade%208%20Texas%20Math/Worksheets/09_teks-8-11_data-detective-island.pdf' target='_blank'><span>Data Detective Island</span><small>TEKS 8.11</small></a></li>
+<li><a href='Grade%208%20Texas%20Math/Worksheets/10_teks-8-12_money-master-city.pdf' target='_blank'><span>Money Master City</span><small>TEKS 8.12</small></a></li></ul></details>
+</section>
+</main>
+<footer>Gigatech Services · Xplorers Academy · Works offline · Updated November 23, 2026</footer>
+<script>
+const cv=document.getElementById('stars'),x=cv.getContext('2d');let S=[];function rs(){cv.width=innerWidth;cv.height=innerHeight;S=Array.from({length:140},()=>({x:Math.random()*cv.width,y:Math.random()*cv.height,r:Math.random()*1.6+.2,v:Math.random()*.3+.05}))}rs();onresize=rs;
+(function t(){x.clearRect(0,0,cv.width,cv.height);for(const s of S){s.y+=s.v;if(s.y>cv.height)s.y=0;x.globalAlpha=.4+Math.random()*.6;x.fillStyle='#fff';x.beginPath();x.arc(s.x,s.y,s.r,0,7);x.fill()}requestAnimationFrame(t)})();
+document.querySelectorAll('#bar button[data-f]').forEach(b=>b.onclick=()=>{document.querySelectorAll('#bar button[data-f]').forEach(o=>o.classList.remove('on'));b.classList.add('on');const f=b.dataset.f;document.querySelectorAll('.card').forEach(c=>c.style.display=(f=='all'||f.split(',').includes(c.dataset.grade))?'':'none')});
+const tm=document.getElementById('tm');function setT(on){document.body.classList.toggle('teacher',on);tm.textContent=on?'🔓 Teacher mode':'🔒 Teacher mode';localStorage.xaTeacher=on?1:''}
+setT(!!localStorage.xaTeacher||location.hash=='#teacher');tm.onclick=()=>setT(!document.body.classList.contains('teacher'));
+</script></body></html>
