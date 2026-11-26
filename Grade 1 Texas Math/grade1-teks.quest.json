@@ -1,0 +1,1127 @@
+{
+  "title": "Texas Math Quest: Grade 1",
+  "subtitle": "8 Magical Math Worlds, 64 Fun Challenges, and One Friendly Dragon! Become a Texas Math Hero!",
+  "hero": "🦸",
+  "theme": {
+    "primary": "#2196f3",
+    "accent": "#ffca28"
+  },
+  "shuffle": true,
+  "pages": [
+    {
+      "type": "lesson",
+      "title": "World 1: Number Castle",
+      "icon": "🏰",
+      "desc": "TEKS 1.2 Numbers and Place Value to 120",
+      "slides": [
+        {
+          "title": "Welcome to Number Castle!",
+          "media": "🏰",
+          "text": "Numbers are made of **tens and ones**!\n\nLook at **34**.\n\n3 tens = 30\n4 ones = 4\n\n30 + 4 = **34**\n\nTen ones make one ten.\n\nYou can count all the way to **120**!\n\nLet's build numbers!"
+        },
+        {
+          "title": "Build Big Numbers!",
+          "media": "🧱",
+          "text": "Use groups of ten to build numbers.\n\n**52** = 5 tens and 2 ones.\n\n**87** = 8 tens and 7 ones.\n\n**100** = 10 tens.\n\n**120** = 12 tens.\n\nYou can write numbers in different ways.\n\n**46 = 40 + 6**\n\nThis is called expanded form!"
+        },
+        {
+          "title": "The Hungry Alligator!",
+          "media": "🐊",
+          "text": "Compare two numbers.\n\n**>** means greater than.\n**<** means less than.\n**=** means equal to.\n\nThe alligator opens its mouth toward the bigger number!\n\n**45 > 32**\n**18 < 28**\n**50 = 50**\n\nLook at the tens first.\nThen look at the ones!"
+        },
+        {
+          "title": "Number Line Adventure!",
+          "media": "🚂",
+          "text": "Numbers have places on a number line.\n\nImagine these marks:\n10, 20, 30, 40, 50\n\nMove right to find bigger numbers.\nMove left to find smaller numbers.\n\n**1 more than 45 = 46**\n**1 less than 45 = 44**\n\nPut numbers in order from smallest to biggest.\n\nYou are a Number Hero!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 1: Number Castle",
+      "icon": "🔢",
+      "desc": "TEKS 1.2 Represent, compare, and order numbers to 120",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "A Texas school has 4 bundles of 10 pencils and 6 single pencils. How many pencils are there?",
+          "media": "✏️",
+          "options": [
+            "46",
+            "64",
+            "40",
+            "16"
+          ],
+          "answer": 0,
+          "explain": "4 tens make 40. Add 6 ones. 40 + 6 = 46."
+        },
+        {
+          "type": "mc",
+          "prompt": "What is the value of the digit 7 in 72?",
+          "media": "🧱",
+          "options": [
+            "7",
+            "70",
+            "2",
+            "72"
+          ],
+          "answer": 1,
+          "explain": "The 7 is in the tens place. It means 7 tens, or 70."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which number is greater than 89?",
+          "media": "🐊",
+          "options": [
+            "79",
+            "88",
+            "98",
+            "80"
+          ],
+          "answer": 2,
+          "explain": "98 is greater than 89. It comes later when we count."
+        },
+        {
+          "type": "mc",
+          "prompt": "What number comes just before 120?",
+          "media": "🚂",
+          "options": [
+            "121",
+            "110",
+            "118",
+            "119"
+          ],
+          "answer": 3,
+          "explain": "119 is one less than 120."
+        },
+        {
+          "type": "tf",
+          "prompt": "63 is greater than 36.",
+          "media": "✅",
+          "answer": true,
+          "explain": "63 has 6 tens. 36 has 3 tens. So 63 is greater."
+        },
+        {
+          "type": "input",
+          "prompt": "What number has 8 tens and 5 ones?",
+          "media": "✏️",
+          "answer": "85|eighty-five",
+          "explain": "8 tens = 80. Add 5 ones. The number is 85."
+        },
+        {
+          "type": "order",
+          "prompt": "Put these numbers in order from smallest to biggest.",
+          "media": "📊",
+          "items": [
+            "28",
+            "46",
+            "64",
+            "82"
+          ],
+          "explain": "28 < 46 < 64 < 82."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each number to its tens and ones.",
+          "media": "🔗",
+          "pairs": [
+            [
+              "23",
+              "2 tens, 3 ones"
+            ],
+            [
+              "51",
+              "5 tens, 1 one"
+            ],
+            [
+              "74",
+              "7 tens, 4 ones"
+            ],
+            [
+              "109",
+              "10 tens, 9 ones"
+            ]
+          ],
+          "explain": "Count groups of ten and leftover ones to build each number."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 2: Addition Forest",
+      "icon": "🌳",
+      "desc": "TEKS 1.3 Addition and Subtraction Within 20",
+      "slides": [
+        {
+          "title": "Addition Magic!",
+          "media": "🍎",
+          "text": "Addition means putting groups together.\n\nYou have 5 apples.\nYou get 3 more.\n\n**5 + 3 = 8**\n\nNow you have 8 apples!\n\nUse your fingers, counters, or drawings.\n\nThe plus sign **+** means add."
+        },
+        {
+          "title": "Subtraction Rescue!",
+          "media": "🐸",
+          "text": "Subtraction means taking away or finding what is left.\n\nThere are 12 frogs.\n4 frogs hop away.\n\n**12 - 4 = 8**\n\n8 frogs are left.\n\nThe minus sign **-** means subtract.\n\nYou can count backward to help!"
+        },
+        {
+          "title": "Make Ten Superpower!",
+          "media": "🔟",
+          "text": "Making 10 helps us add!\n\nLet's solve **8 + 5**.\n\n8 needs 2 more to make 10.\n\nBreak 5 into 2 and 3.\n\n8 + 2 = 10\n10 + 3 = **13**\n\nSo **8 + 5 = 13**.\n\nMake ten to become faster!"
+        },
+        {
+          "title": "Add Three Numbers!",
+          "media": "⭐",
+          "text": "You can add three numbers.\n\n**4 + 6 + 3**\n\nFirst, make ten!\n\n4 + 6 = 10\n10 + 3 = **13**\n\nTry changing the order to make addition easier.\n\nUse drawings to solve story problems.\n\nRemember: Check your answer!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 2: Addition Adventure",
+      "icon": "➕",
+      "desc": "TEKS 1.3 Add and subtract within 20 and solve story problems",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "There are 7 bluebonnets and 5 roses. How many flowers are there in all?",
+          "media": "🌸",
+          "options": [
+            "12",
+            "11",
+            "13",
+            "10"
+          ],
+          "answer": 0,
+          "explain": "7 + 5 = 12 flowers."
+        },
+        {
+          "type": "mc",
+          "prompt": "You have 15 stickers. You give away 6. How many stickers are left?",
+          "media": "⭐",
+          "options": [
+            "8",
+            "9",
+            "10",
+            "11"
+          ],
+          "answer": 1,
+          "explain": "15 - 6 = 9 stickers."
+        },
+        {
+          "type": "mc",
+          "prompt": "What is 9 + 4?",
+          "media": "🔟",
+          "options": [
+            "12",
+            "14",
+            "13",
+            "15"
+          ],
+          "answer": 2,
+          "explain": "9 + 1 = 10. Add 3 more. The answer is 13."
+        },
+        {
+          "type": "mc",
+          "prompt": "At a Houston park, you see 3 birds, then 5 birds, then 4 birds. How many birds do you see?",
+          "media": "🐦",
+          "options": [
+            "11",
+            "13",
+            "10",
+            "12"
+          ],
+          "answer": 3,
+          "explain": "3 + 5 + 4 = 12 birds."
+        },
+        {
+          "type": "tf",
+          "prompt": "14 - 5 = 9.",
+          "media": "✅",
+          "answer": true,
+          "explain": "14 - 5 = 9. We can check because 9 + 5 = 14."
+        },
+        {
+          "type": "input",
+          "prompt": "What is 6 + 7?",
+          "media": "✏️",
+          "answer": "13|thirteen",
+          "explain": "6 + 4 = 10. Then add 3 more. The answer is 13."
+        },
+        {
+          "type": "order",
+          "prompt": "Put these addition problems in order from smallest answer to biggest answer.",
+          "media": "📊",
+          "items": [
+            "2 + 3",
+            "4 + 3",
+            "5 + 4",
+            "6 + 5"
+          ],
+          "explain": "The answers are 5, 7, 9, and 11."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each math problem to its answer.",
+          "media": "🎯",
+          "pairs": [
+            [
+              "8 + 4",
+              "12"
+            ],
+            [
+              "15 - 8",
+              "7"
+            ],
+            [
+              "6 + 3",
+              "9"
+            ],
+            [
+              "18 - 4",
+              "14"
+            ]
+          ],
+          "explain": "Use addition and subtraction facts to find each answer."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 3: Coin Treasure Island",
+      "icon": "🏝️",
+      "desc": "TEKS 1.4 Coins, Money Values, and Skip Counting",
+      "slides": [
+        {
+          "title": "Meet the Coins!",
+          "media": "🪙",
+          "text": "Let's find treasure!\n\nA **penny** is worth 1 cent.\n\nA **nickel** is worth 5 cents.\n\nA **dime** is worth 10 cents.\n\nA **quarter** is worth 25 cents.\n\nCoins have different values.\n\nRemember: A coin's size does not tell its value!"
+        },
+        {
+          "title": "Count by Twos!",
+          "media": "🐰",
+          "text": "Skip counting means counting in jumps.\n\nCount by **2s**:\n\n2, 4, 6, 8, 10, 12\n\nImagine 5 pairs of shoes.\n\n2 + 2 + 2 + 2 + 2 = **10 shoes**.\n\nSkip counting helps us count faster!\n\nTry clapping as you count."
+        },
+        {
+          "title": "Count by Fives and Tens!",
+          "media": "✋",
+          "text": "Count nickels by **5s**.\n\n5, 10, 15, 20, 25\n\n5 nickels = **25 cents**.\n\nCount dimes by **10s**.\n\n10, 20, 30, 40, 50\n\n5 dimes = **50 cents**.\n\nUse skip counting to count groups of coins!"
+        },
+        {
+          "title": "Texas Treasure Shop!",
+          "media": "🛒",
+          "text": "Let's count money!\n\n1 dime = 10 cents\n1 nickel = 5 cents\n2 pennies = 2 cents\n\n10 + 5 + 2 = **17 cents**.\n\nAt a Houston school shop, you can count coins before buying a treat.\n\nA quarter is worth 25 cents.\n\nMoney Hero Tip: Start with the coin worth the most!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 3: Coin Treasure Hunt",
+      "icon": "🪙",
+      "desc": "TEKS 1.4 Identify coins, determine values, and skip count by 2s, 5s, and 10s",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "How much is one quarter worth?",
+          "media": "🪙",
+          "options": [
+            "25 cents",
+            "10 cents",
+            "5 cents",
+            "1 cent"
+          ],
+          "answer": 0,
+          "explain": "One quarter is worth 25 cents."
+        },
+        {
+          "type": "mc",
+          "prompt": "You have 3 nickels. How many cents do you have?",
+          "media": "💰",
+          "options": [
+            "10 cents",
+            "15 cents",
+            "20 cents",
+            "30 cents"
+          ],
+          "answer": 1,
+          "explain": "Count by 5s: 5, 10, 15. Three nickels are worth 15 cents."
+        },
+        {
+          "type": "mc",
+          "prompt": "What number comes next? 2, 4, 6, 8, ___",
+          "media": "🐰",
+          "options": [
+            "9",
+            "11",
+            "10",
+            "12"
+          ],
+          "answer": 2,
+          "explain": "We count by 2s. After 8 comes 10."
+        },
+        {
+          "type": "mc",
+          "prompt": "You have 1 dime, 1 nickel, and 3 pennies. How many cents is that?",
+          "media": "🛒",
+          "options": [
+            "15 cents",
+            "16 cents",
+            "17 cents",
+            "18 cents"
+          ],
+          "answer": 3,
+          "explain": "10 + 5 + 3 = 18 cents."
+        },
+        {
+          "type": "tf",
+          "prompt": "A dime is worth more than a nickel.",
+          "media": "✅",
+          "answer": true,
+          "explain": "A dime is worth 10 cents. A nickel is worth 5 cents."
+        },
+        {
+          "type": "input",
+          "prompt": "Count by 10s. What comes next? 10, 20, 30, 40, ___",
+          "media": "🔟",
+          "answer": "50|fifty",
+          "explain": "Add 10 to 40. The next number is 50."
+        },
+        {
+          "type": "order",
+          "prompt": "Put these coins in order from smallest value to biggest value.",
+          "media": "📊",
+          "items": [
+            "Penny",
+            "Nickel",
+            "Dime",
+            "Quarter"
+          ],
+          "explain": "Their values are 1, 5, 10, and 25 cents."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each coin to its value.",
+          "media": "🔗",
+          "pairs": [
+            [
+              "Penny",
+              "1 cent"
+            ],
+            [
+              "Nickel",
+              "5 cents"
+            ],
+            [
+              "Dime",
+              "10 cents"
+            ],
+            [
+              "Quarter",
+              "25 cents"
+            ]
+          ],
+          "explain": "Learn each coin's value to count money!"
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 4: Pattern Planet",
+      "icon": "🚀",
+      "desc": "TEKS 1.5 Number Patterns, Equations, and Algebra",
+      "slides": [
+        {
+          "title": "Welcome to Pattern Planet!",
+          "media": "🪐",
+          "text": "A pattern follows a rule.\n\nLook at this pattern:\n\n**2, 4, 6, 8, 10**\n\nWe add 2 each time.\n\nAnother pattern:\n\n**5, 10, 15, 20**\n\nWe add 5 each time.\n\nFind the rule.\nThen find the next number!"
+        },
+        {
+          "title": "Ten More, Ten Less!",
+          "media": "🔟",
+          "text": "Adding 10 makes a number bigger.\n\n**34 + 10 = 44**\n\nTaking away 10 makes a number smaller.\n\n**67 - 10 = 57**\n\nThe tens digit usually changes.\n\nThe ones digit stays the same.\n\nUse a hundred chart to help!"
+        },
+        {
+          "title": "Mystery Number!",
+          "media": "❓",
+          "text": "A box can stand for a missing number.\n\n**7 + ? = 12**\n\nWhat goes in the box?\n\n7 + 5 = 12\n\nThe missing number is **5**!\n\nTry subtraction:\n\n**15 - ? = 9**\n\nThe missing number is **6**.\n\nYou are a Math Detective!"
+        },
+        {
+          "title": "True or False?",
+          "media": "⚖️",
+          "text": "An equation is like a balance.\n\nBoth sides must have the same value.\n\n**5 + 4 = 9** is TRUE.\n\n**6 + 3 = 8** is FALSE.\n\n**4 + 5 = 3 + 6** is TRUE.\n\nBoth sides equal 9!\n\nThe equal sign means **is the same as**.\n\nCheck both sides before answering."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 4: Pattern Robot",
+      "icon": "🤖",
+      "desc": "TEKS 1.5 Skip count, solve missing-number equations, and compare both sides of equations",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "What comes next? 5, 10, 15, 20, ___",
+          "media": "🚀",
+          "options": [
+            "25",
+            "21",
+            "30",
+            "22"
+          ],
+          "answer": 0,
+          "explain": "Add 5 each time. 20 + 5 = 25."
+        },
+        {
+          "type": "mc",
+          "prompt": "What is 10 more than 48?",
+          "media": "🔟",
+          "options": [
+            "38",
+            "58",
+            "49",
+            "68"
+          ],
+          "answer": 1,
+          "explain": "48 + 10 = 58."
+        },
+        {
+          "type": "mc",
+          "prompt": "Find the missing number: 8 + ? = 15.",
+          "media": "❓",
+          "options": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "answer": 2,
+          "explain": "8 + 7 = 15. The missing number is 7."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which equation is true?",
+          "media": "⚖️",
+          "options": [
+            "4 + 3 = 8",
+            "5 + 2 = 9",
+            "10 - 4 = 5",
+            "6 + 4 = 7 + 3"
+          ],
+          "answer": 3,
+          "explain": "6 + 4 = 10 and 7 + 3 = 10. Both sides are equal."
+        },
+        {
+          "type": "tf",
+          "prompt": "9 + 5 = 15.",
+          "media": "✅",
+          "answer": false,
+          "explain": "9 + 5 = 14, not 15."
+        },
+        {
+          "type": "input",
+          "prompt": "What is 10 less than 73?",
+          "media": "✏️",
+          "answer": "63|sixty-three",
+          "explain": "73 - 10 = 63."
+        },
+        {
+          "type": "order",
+          "prompt": "Put these numbers in the right order for a pattern that counts by 10s.",
+          "media": "📊",
+          "items": [
+            "30",
+            "40",
+            "50",
+            "60"
+          ],
+          "explain": "Add 10 each time: 30, 40, 50, 60."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each equation to its missing number.",
+          "media": "🔗",
+          "pairs": [
+            [
+              "3 + ? = 9",
+              "6"
+            ],
+            [
+              "12 - ? = 7",
+              "5"
+            ],
+            [
+              "? + 4 = 12",
+              "8"
+            ],
+            [
+              "16 - ? = 7",
+              "9"
+            ]
+          ],
+          "explain": "Find the number that makes each equation true."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 5: Shape Safari",
+      "icon": "🦁",
+      "desc": "TEKS 1.6 Two-Dimensional and Three-Dimensional Shapes and Equal Parts",
+      "slides": [
+        {
+          "title": "Meet the Flat Shapes!",
+          "media": "🔺",
+          "text": "A **2D shape** is flat.\n\n**Triangle:** 3 straight sides.\n\n**Square:** 4 equal sides and 4 corners.\n\n**Rectangle:** 4 sides and 4 square corners.\n\n**Circle:** Round with no straight sides.\n\nWe can describe shapes by their sides and corners.\n\nLook for shapes around your classroom!"
+        },
+        {
+          "title": "Meet the Solid Shapes!",
+          "media": "🧊",
+          "text": "A **3D shape** is solid.\n\n**Sphere:** Like a ball.\n\n**Cube:** Like a number die.\n\n**Cylinder:** Like a soup can.\n\n**Cone:** Like an ice cream cone.\n\n**Rectangular prism:** Like a cereal box.\n\nSome solids roll.\nSome solids stack.\nSome can do both!"
+        },
+        {
+          "title": "Build New Shapes!",
+          "media": "🧩",
+          "text": "You can put shapes together.\n\nTwo equal squares can make a rectangle.\n\nTwo matching triangles can make a square when placed the right way.\n\nYou can also cut shapes into smaller shapes.\n\nTry drawing a rectangle.\n\nDraw a line from one corner to the opposite corner.\n\nNow you have **2 triangles**!"
+        },
+        {
+          "title": "Halves and Fourths!",
+          "media": "🍕",
+          "text": "Shapes can be shared into equal parts.\n\n**2 equal parts = halves**.\n\n**4 equal parts = fourths**.\n\nOne half is **1/2**.\nOne fourth is **1/4**.\n\nCut the same-size pizza into 2 or 4 equal pieces.\n\nThe fourths are smaller than the halves.\n\nAll parts must be equal in size!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 5: Shape Explorer",
+      "icon": "🔷",
+      "desc": "TEKS 1.6 Identify shapes, describe their parts, build shapes, and recognize halves and fourths",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "Which flat shape has 3 straight sides?",
+          "media": "🔺",
+          "options": [
+            "Triangle",
+            "Circle",
+            "Square",
+            "Rectangle"
+          ],
+          "answer": 0,
+          "explain": "A triangle has 3 straight sides and 3 corners."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which solid shape looks like a soccer ball?",
+          "media": "⚽",
+          "options": [
+            "Cube",
+            "Sphere",
+            "Cylinder",
+            "Cone"
+          ],
+          "answer": 1,
+          "explain": "A ball is shaped like a sphere."
+        },
+        {
+          "type": "mc",
+          "prompt": "A sandwich is cut into 4 equal pieces. What is each piece called?",
+          "media": "🥪",
+          "options": [
+            "One whole",
+            "One-half",
+            "One-fourth",
+            "Two halves"
+          ],
+          "answer": 2,
+          "explain": "Four equal pieces are fourths. Each piece is one-fourth."
+        },
+        {
+          "type": "mc",
+          "prompt": "Two equal squares are joined side by side. What larger shape do they make?",
+          "media": "🧩",
+          "options": [
+            "Circle",
+            "Triangle",
+            "Sphere",
+            "Rectangle"
+          ],
+          "answer": 3,
+          "explain": "Two equal squares joined along one full side make a rectangle."
+        },
+        {
+          "type": "tf",
+          "prompt": "Two unequal pieces of a shape are called halves.",
+          "media": "✅",
+          "answer": false,
+          "explain": "Halves must be two equal-size parts."
+        },
+        {
+          "type": "input",
+          "prompt": "How many corners does a square have?",
+          "media": "📐",
+          "answer": "4|four",
+          "explain": "A square has 4 corners and 4 equal sides."
+        },
+        {
+          "type": "order",
+          "prompt": "Put these shapes in order from fewest straight sides to most straight sides.",
+          "media": "📊",
+          "items": [
+            "Circle",
+            "Triangle",
+            "Square",
+            "Pentagon"
+          ],
+          "explain": "They have 0, 3, 4, and 5 straight sides."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each solid shape to something shaped like it.",
+          "media": "🔗",
+          "pairs": [
+            [
+              "Sphere",
+              "Ball"
+            ],
+            [
+              "Cube",
+              "Number die"
+            ],
+            [
+              "Cylinder",
+              "Soup can"
+            ],
+            [
+              "Cone",
+              "Party hat"
+            ]
+          ],
+          "explain": "Solid shapes can be found in everyday objects."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 6: Measurement Mountain",
+      "icon": "⛰️",
+      "desc": "TEKS 1.7 Length, Comparing Measurements, Hours, and Half Hours",
+      "slides": [
+        {
+          "title": "Long or Short?",
+          "media": "📏",
+          "text": "Length tells how long something is.\n\nA pencil can be **shorter** than a ruler.\n\nA table can be **longer** than a book.\n\nWe can compare lengths.\n\nUse words like:\n**Longer**\n**Shorter**\n**Same length**\n\nLine up the starting ends to compare fairly!"
+        },
+        {
+          "title": "Measure with Equal Units!",
+          "media": "🧱",
+          "text": "You can measure with paper clips or blocks.\n\nA pencil may be 6 paper clips long.\n\nA book may be 9 paper clips long.\n\nThe book is longer!\n\nUse units that are the **same size**.\n\nPut them end to end.\n\nDo not leave gaps or make overlaps!"
+        },
+        {
+          "title": "Clock Tower!",
+          "media": "🕒",
+          "text": "A clock tells time.\n\nThe **short hand** shows the hour.\n\nThe **long hand** shows the minutes.\n\nAt **3:00**, the long hand points to 12.\n\nThe short hand points to 3.\n\nThis means **3 o'clock**!\n\nA day has morning, afternoon, evening, and night."
+        },
+        {
+          "title": "Half-Past Hero!",
+          "media": "⏰",
+          "text": "An hour has **60 minutes**.\n\nHalf an hour has **30 minutes**.\n\nAt **4:30**:\nThe long hand points to 6.\nThe short hand is halfway between 4 and 5.\n\nWe say **half past four**.\n\nAt 5:00, it is five o'clock.\nAt 5:30, it is half past five!\n\nYou are a Time Hero!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 6: Measurement Mission",
+      "icon": "⏰",
+      "desc": "TEKS 1.7 Compare and measure lengths and tell time to the hour and half hour",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "A pencil is 7 equal blocks long. A crayon is 4 of the same blocks long. Which is longer?",
+          "media": "✏️",
+          "options": [
+            "Pencil",
+            "Crayon",
+            "Same length",
+            "Neither"
+          ],
+          "answer": 0,
+          "explain": "7 blocks is more than 4 blocks. The pencil is longer."
+        },
+        {
+          "type": "mc",
+          "prompt": "A clock's long hand points to 12. Its short hand points to 8. What time is it?",
+          "media": "🕗",
+          "options": [
+            "8:30",
+            "8:00",
+            "12:08",
+            "6:00"
+          ],
+          "answer": 1,
+          "explain": "The long hand at 12 means o'clock. The short hand at 8 means 8:00."
+        },
+        {
+          "type": "mc",
+          "prompt": "A Houston class starts art at half past two. What time is that?",
+          "media": "🎨",
+          "options": [
+            "2:00",
+            "3:00",
+            "2:30",
+            "2:15"
+          ],
+          "answer": 2,
+          "explain": "Half past two means 30 minutes after 2. The time is 2:30."
+        },
+        {
+          "type": "mc",
+          "prompt": "A ribbon is measured with 5 equal blocks. What is the correct way to place the blocks?",
+          "media": "📏",
+          "options": [
+            "Leave big gaps",
+            "Stack them in a pile",
+            "Use different-size blocks",
+            "Place them end to end with no gaps"
+          ],
+          "answer": 3,
+          "explain": "Place equal-size units end to end with no gaps or overlaps."
+        },
+        {
+          "type": "tf",
+          "prompt": "Half an hour is 30 minutes.",
+          "media": "✅",
+          "answer": true,
+          "explain": "One hour is 60 minutes. Half of 60 is 30."
+        },
+        {
+          "type": "input",
+          "prompt": "A clock's long hand points to 6. The short hand is halfway between 9 and 10. What time is it?",
+          "media": "🕤",
+          "answer": "9:30|nine thirty",
+          "explain": "The long hand at 6 means 30 minutes. The time is 9:30."
+        },
+        {
+          "type": "order",
+          "prompt": "Put these times in order from earliest to latest on the same day.",
+          "media": "📊",
+          "items": [
+            "7:00 AM",
+            "7:30 AM",
+            "8:00 AM",
+            "8:30 AM"
+          ],
+          "explain": "The times go forward by 30 minutes each time."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each time to its words.",
+          "media": "🔗",
+          "pairs": [
+            [
+              "2:00",
+              "Two o'clock"
+            ],
+            [
+              "3:30",
+              "Half past three"
+            ],
+            [
+              "6:00",
+              "Six o'clock"
+            ],
+            [
+              "9:30",
+              "Half past nine"
+            ]
+          ],
+          "explain": "A time ending in :00 is o'clock. A time ending in :30 is half past."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 7: Data Detective Island",
+      "icon": "🏝️",
+      "desc": "TEKS 1.8 T-Charts, Picture Graphs, Bar Graphs, and Data Questions",
+      "slides": [
+        {
+          "title": "Be a Data Detective!",
+          "media": "🕵️",
+          "text": "Data is information we collect.\n\nLet's ask friends about their favorite pets.\n\nDogs: 5 votes\nCats: 3 votes\nFish: 2 votes\n\nWe can count the votes.\n\nA **T-chart** can list each pet and its number of votes.\n\nWe can use data to answer questions!"
+        },
+        {
+          "title": "Picture Graph Power!",
+          "media": "⭐",
+          "text": "A **picture graph** uses pictures to show data.\n\nImagine this key:\n**1 star = 1 vote**.\n\nDogs: ⭐⭐⭐⭐\nCats: ⭐⭐⭐\nFish: ⭐⭐\n\nDogs have 4 votes.\nCats have 3 votes.\nFish have 2 votes.\n\nAlways read the key!"
+        },
+        {
+          "title": "Build a Bar Graph!",
+          "media": "📊",
+          "text": "A **bar graph** uses bars to show amounts.\n\nImagine a graph about flowers.\n\nRoses: 4\nTulips: 2\nBluebonnets: 5\n\nDraw a bar for each flower.\n\nThe taller the bar, the more votes.\n\nGive your graph a title.\n\nLabel each bar and count carefully!"
+        },
+        {
+          "title": "Solve the Data Mystery!",
+          "media": "🔎",
+          "text": "Use graphs to answer questions.\n\nFavorite Texas animals:\n\nHorses: 6\nCows: 4\nGoats: 3\n\nWhich has the most votes?\n**Horses!**\n\nHow many more horses than cows?\n6 - 4 = **2**.\n\nHow many votes in all?\n6 + 4 + 3 = **13**.\n\nYou are a Data Detective!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 7: Data Detective",
+      "icon": "📊",
+      "desc": "TEKS 1.8 Read and make T-charts, picture graphs, and bar graphs and answer data questions",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "A pet chart shows dogs: 6, cats: 4, fish: 2. Which pet has the most votes?",
+          "media": "🐶",
+          "options": [
+            "Dogs",
+            "Cats",
+            "Fish",
+            "All are equal"
+          ],
+          "answer": 0,
+          "explain": "Dogs have 6 votes. That is the most."
+        },
+        {
+          "type": "mc",
+          "prompt": "A picture graph uses one star for one student. The apple row has 5 stars. How many students chose apples?",
+          "media": "⭐",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "10"
+          ],
+          "answer": 1,
+          "explain": "Five stars mean 5 students."
+        },
+        {
+          "type": "mc",
+          "prompt": "A Texas flower graph shows roses: 7 and bluebonnets: 4. How many more votes do roses have?",
+          "media": "🌹",
+          "options": [
+            "2",
+            "4",
+            "3",
+            "11"
+          ],
+          "answer": 2,
+          "explain": "7 - 4 = 3 more votes."
+        },
+        {
+          "type": "mc",
+          "prompt": "A T-chart shows red: 3, blue: 4, and green: 2. How many votes are there in all?",
+          "media": "🎨",
+          "options": [
+            "7",
+            "8",
+            "10",
+            "9"
+          ],
+          "answer": 3,
+          "explain": "3 + 4 + 2 = 9 votes."
+        },
+        {
+          "type": "tf",
+          "prompt": "A bar graph uses bars to show how many are in each group.",
+          "media": "✅",
+          "answer": true,
+          "explain": "Bars help us compare the numbers in different groups."
+        },
+        {
+          "type": "input",
+          "prompt": "A Houston class votes for favorite games. Soccer gets 8 votes. Baseball gets 5 votes. How many more votes does soccer get?",
+          "media": "⚽",
+          "answer": "3|three",
+          "explain": "8 - 5 = 3 more votes."
+        },
+        {
+          "type": "order",
+          "prompt": "A graph shows cats: 2, fish: 3, dogs: 5, and birds: 4. Put the pets in order from fewest votes to most votes.",
+          "media": "📊",
+          "items": [
+            "Cats",
+            "Fish",
+            "Birds",
+            "Dogs"
+          ],
+          "explain": "The vote counts are 2, 3, 4, and 5."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each graph word to its meaning.",
+          "media": "🔗",
+          "pairs": [
+            [
+              "T-chart",
+              "Two columns"
+            ],
+            [
+              "Picture graph",
+              "Uses pictures"
+            ],
+            [
+              "Bar graph",
+              "Uses bars"
+            ],
+            [
+              "Graph title",
+              "Tells what the graph is about"
+            ]
+          ],
+          "explain": "Different graphs help us organize and understand data."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 8: Money Hero City",
+      "icon": "💰",
+      "desc": "TEKS 1.9 Earning, Spending, Saving, Needs, Wants, and Giving",
+      "slides": [
+        {
+          "title": "How Do People Earn Money?",
+          "media": "💼",
+          "text": "People earn money by working.\n\nA teacher helps children learn.\n\nA firefighter helps keep people safe.\n\nA farmer grows food.\n\nPeople may earn **income** for their work.\n\nIncome is money people receive.\n\nDifferent jobs help our community!"
+        },
+        {
+          "title": "Needs and Wants!",
+          "media": "🛒",
+          "text": "A **need** is something important for living.\n\nFood, water, and a safe home are needs.\n\nA **want** is something we would like to have.\n\nAn extra toy is a want.\n\nA new video game is a want.\n\nWe should think about needs before wants.\n\nMake smart choices with money!"
+        },
+        {
+          "title": "Spend or Save?",
+          "media": "🏦",
+          "text": "You can **spend** money to buy things.\n\nYou can **save** money for later.\n\nImagine you earn $10.\n\nSpend $4 on a book.\nSave $6 for a bicycle.\n\n**$4 + $6 = $10**.\n\nSaving helps us reach goals.\n\nYou can keep a savings plan!"
+        },
+        {
+          "title": "Sharing Makes Heroes!",
+          "media": "❤️",
+          "text": "You can use money to help others.\n\nThis is called **charitable giving**.\n\nYou might give to a food bank or animal shelter.\n\nImagine you have $8.\n\nSpend $3.\nSave $3.\nGive $2 to help others.\n\n**3 + 3 + 2 = 8**.\n\nMoney Hero Tip: Earn, spend, save, and share wisely!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 8: Money Hero",
+      "icon": "🪙",
+      "desc": "TEKS 1.9 Understand income, needs, wants, spending, saving, and charitable giving",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "Which is something people need?",
+          "media": "🏠",
+          "options": [
+            "Clean drinking water",
+            "An extra toy",
+            "A video game",
+            "A sticker collection"
+          ],
+          "answer": 0,
+          "explain": "Clean water is a need. We need water to live."
+        },
+        {
+          "type": "mc",
+          "prompt": "A Texas farmer earns money by selling vegetables. What is the money earned called?",
+          "media": "👩‍🌾",
+          "options": [
+            "A toy",
+            "Income",
+            "A bill",
+            "A donation"
+          ],
+          "answer": 1,
+          "explain": "Income is money people receive, often by working."
+        },
+        {
+          "type": "mc",
+          "prompt": "You have $10 and save $4. How much money is left to spend or give?",
+          "media": "🏦",
+          "options": [
+            "$4",
+            "$5",
+            "$6",
+            "$7"
+          ],
+          "answer": 2,
+          "explain": "$10 - $4 = $6."
+        },
+        {
+          "type": "mc",
+          "prompt": "A student gives $2 to a Houston animal shelter. What is this called?",
+          "media": "🐶",
+          "options": [
+            "Buying a toy",
+            "Borrowing",
+            "Saving",
+            "Charitable giving"
+          ],
+          "answer": 3,
+          "explain": "Giving money to help animals or people is charitable giving."
+        },
+        {
+          "type": "tf",
+          "prompt": "Saving money means keeping it for later.",
+          "media": "✅",
+          "answer": true,
+          "explain": "When we save, we keep money for future needs or goals."
+        },
+        {
+          "type": "input",
+          "prompt": "You earn $9. You spend $5. How many dollars do you have left?",
+          "media": "💵",
+          "answer": "4|$4|four",
+          "explain": "9 - 5 = 4 dollars left."
+        },
+        {
+          "type": "order",
+          "prompt": "Put these money amounts in order from least to greatest.",
+          "media": "📊",
+          "items": [
+            "$2 given",
+            "$3 saved",
+            "$4 spent",
+            "$5 earned"
+          ],
+          "explain": "$2 < $3 < $4 < $5."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each money word to its meaning.",
+          "media": "🔗",
+          "pairs": [
+            [
+              "Earn",
+              "Get money from work"
+            ],
+            [
+              "Spend",
+              "Use money to buy"
+            ],
+            [
+              "Save",
+              "Keep money for later"
+            ],
+            [
+              "Give",
+              "Share to help others"
+            ]
+          ],
+          "explain": "We can earn, spend, save, and give money."
+        }
+      ]
+    },
+    {
+      "type": "boss",
+      "title": "FINAL BOSS: Sunny's Texas Math Party",
+      "icon": "🐉",
+      "desc": "BOSS BATTLE!",
+      "name": "Sunny the Friendly Math Dragon",
+      "emoji": "🐲",
+      "hp": 8,
+      "hearts": 3,
+      "timer": 40
+    }
+  ]
+}

@@ -1,0 +1,715 @@
+{
+    "worksheets":  [
+                       {
+                           "unit":  "TEKS 4.2",
+                           "title":  "Place Value Kingdom - Practice",
+                           "objective":  "I can read, write, compare, order, and round whole numbers up to one billion and decimals to the hundredths place.",
+                           "warmup":  "Example: Write 5,306,042 in expanded form. Solution: 5,000,000 + 300,000 + 6,000 + 40 + 2.",
+                           "sections":  [
+                                            {
+                                                "heading":  "Part A: Skill Practice",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "Write 438,205,019 in expanded form.",
+                                                                     "a":  "400,000,000 + 30,000,000 + 8,000,000 + 200,000 + 5,000 + 10 + 9"
+                                                                 },
+                                                                 {
+                                                                     "q":  "What is the value of the digit 6 in 706,315,240?",
+                                                                     "a":  "6,000,000"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Compare 89,704,500 and 89,740,500 using \u003e, \u003c, or =.",
+                                                                     "a":  "89,704,500 \u003c 89,740,500"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Round 672,549 to the nearest thousand.",
+                                                                     "a":  "673,000"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Write 4.36 in expanded notation.",
+                                                                     "a":  "4 + 0.3 + 0.06"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Write 0.09 as a fraction with a denominator of 100.",
+                                                                     "a":  "9/100"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Arrange these decimals from least to greatest: 0.6, 0.57, 0.65, 0.05.",
+                                                                     "a":  "0.05, 0.57, 0.6, 0.65"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A number line from 1.20 to 1.30 is divided into 10 equal intervals. What decimal is at the fifth mark after 1.20?",
+                                                                     "a":  "1.25"
+                                                                 }
+                                                             ]
+                                            },
+                                            {
+                                                "heading":  "Part B: Word Problems",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "Two Texas attractions recorded 8,405,210 and 8,450,120 visitors. Which attraction had more visitors, and by how many?",
+                                                                     "a":  "Second attraction; 44,910 more visitors"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A Texas stadium recorded 475,620 visitors during a season. Round this number to the nearest hundred thousand.",
+                                                                     "a":  "500,000 visitors"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A weather station in Houston recorded 0.48 inches of rain on Monday and 0.50 inches on Tuesday. Which day had more rain, and how much more?",
+                                                                     "a":  "Tuesday; 0.02 inches more"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Two school supplies cost $1.35 and $1.53. Which costs more, and what is the difference?",
+                                                                     "a":  "$1.53 item; $0.18 more"
+                                                                 }
+                                                             ]
+                                            },
+                                            {
+                                                "heading":  "Part C: Challenge",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "Use the digits 0, 1, 3, 5, 7, and 8 exactly once to make the greatest and smallest possible six-digit numbers. Find their difference.",
+                                                                     "a":  "875,310 and 103,578; difference 771,732"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A number is halfway between 6.24 and 6.26 on a number line. What is the number? Write its decimal part as a fraction with a denominator of 100.",
+                                                                     "a":  "6.25; decimal part = 25/100"
+                                                                 }
+                                                             ]
+                                            }
+                                        ]
+                       },
+                       {
+                           "unit":  "TEKS 4.3",
+                           "title":  "Fraction Forest - Practice",
+                           "objective":  "I can decompose fractions, find equivalent fractions, compare fractions, add and subtract fractions, and show fractions on number lines.",
+                           "warmup":  "Example: Add 3/8 + 2/8. Solution: Add the numerators and keep the denominator. 3/8 + 2/8 = 5/8.",
+                           "sections":  [
+                                            {
+                                                "heading":  "Part A: Skill Practice",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "Write 5/8 as a sum of unit fractions.",
+                                                                     "a":  "1/8 + 1/8 + 1/8 + 1/8 + 1/8"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Complete the decomposition: 6/10 = 2/10 + ___.",
+                                                                     "a":  "4/10"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Complete the equivalent fraction: 3/5 = ___/10.",
+                                                                     "a":  "6"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Compare 3/4 and 7/10 using \u003e, \u003c, or =.",
+                                                                     "a":  "3/4 \u003e 7/10"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Add 4/9 + 3/9.",
+                                                                     "a":  "7/9"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Subtract 11/12 - 5/12. Give the answer in simplest form.",
+                                                                     "a":  "1/2"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A number line from 0 to 2 has each whole divided into 4 equal intervals. What fraction is at the fifth mark after zero?",
+                                                                     "a":  "5/4 or 1 1/4"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Which fraction is closest to 1/2: 1/8, 4/9, or 7/8?",
+                                                                     "a":  "4/9"
+                                                                 }
+                                                             ]
+                                            },
+                                            {
+                                                "heading":  "Part B: Word Problems",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "A Texas hiker walks 3/8 mile in the morning and 4/8 mile in the afternoon. How far does the hiker walk altogether?",
+                                                                     "a":  "7/8 mile"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A student has 9/10 meter of ribbon for a Texas craft project. The student uses 3/10 meter. How much ribbon remains?",
+                                                                     "a":  "6/10 meter or 3/5 meter"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Two runners practice on identical one-mile tracks. Mia runs 3/4 mile, and Ben runs 2/3 mile. Who runs farther? Explain using equivalent fractions.",
+                                                                     "a":  "Mia; 3/4 = 9/12 and 2/3 = 8/12"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A Texas bakery makes 12 muffins. One-third are blueberry and one-fourth are chocolate. How many muffins are neither blueberry nor chocolate?",
+                                                                     "a":  "5 muffins"
+                                                                 }
+                                                             ]
+                                            },
+                                            {
+                                                "heading":  "Part C: Challenge",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "A fraction has a denominator of 8. It is greater than 1/2 but less than 3/4. What is the fraction?",
+                                                                     "a":  "5/8"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Ana walks 2/6 mile to the park, 3/6 mile to the library, and then 4/6 mile home. How far does she walk in all? Write your answer as a fraction and as a mixed number.",
+                                                                     "a":  "9/6 mile = 1 3/6 (or 1 1/2) miles"
+                                                                 }
+                                                             ]
+                                            }
+                                        ]
+                       },
+                       {
+                           "unit":  "TEKS 4.4",
+                           "title":  "Operation Volcano - Practice",
+                           "objective":  "I can add, subtract, multiply, divide, estimate answers, and solve multi-step problems with whole numbers and decimals.",
+                           "warmup":  "Example: Multiply 24 x 13 using partial products. Solution: 24 x 10 = 240 and 24 x 3 = 72. Add 240 + 72 = 312.",
+                           "sections":  [
+                                            {
+                                                "heading":  "Part A: Skill Practice",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "Add 4,672 + 2,859.",
+                                                                     "a":  "7,531"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Subtract 9,003 - 4,768.",
+                                                                     "a":  "4,235"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Add 28.65 + 14.78.",
+                                                                     "a":  "43.43"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Subtract 65.00 - 27.48.",
+                                                                     "a":  "37.52"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Multiply 2,408 x 3.",
+                                                                     "a":  "7,224"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Multiply 37 x 24 using partial products or the standard algorithm.",
+                                                                     "a":  "888"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Divide 2,739 by 5. Write the quotient and remainder.",
+                                                                     "a":  "547 R4"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Estimate 396 x 7 by rounding 396 to the nearest hundred before multiplying.",
+                                                                     "a":  "2,800"
+                                                                 }
+                                                             ]
+                                            },
+                                            {
+                                                "heading":  "Part B: Word Problems",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "An H-E-B bakery prepares 36 trays with 24 cookies on each tray. How many cookies are prepared altogether?",
+                                                                     "a":  "864 cookies"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A Texas wildlife park prints 3,654 visitor tickets. The tickets are divided equally among 6 booths. How many tickets does each booth receive?",
+                                                                     "a":  "609 tickets"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A Houston teacher has $125.75 to purchase classroom supplies. The teacher spends $39.80 on notebooks and $45.65 on markers. How much money remains?",
+                                                                     "a":  "$40.30"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A Texas camp has 583 students. Each cabin can hold 8 students. What is the minimum number of cabins needed for everyone?",
+                                                                     "a":  "73 cabins"
+                                                                 }
+                                                             ]
+                                            },
+                                            {
+                                                "heading":  "Part C: Challenge",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "A Texas school district buys 26 desks for each of 28 classrooms. During delivery, 137 desks are found to be damaged. How many usable desks remain?",
+                                                                     "a":  "591 desks; 26 x 28 - 137 = 591"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A teacher has 2,965 stickers and wants to make prize packs with exactly 7 stickers per pack. How many complete packs can be made, and how many stickers remain?",
+                                                                     "a":  "423 complete packs; 4 stickers remain"
+                                                                 }
+                                                             ]
+                                            }
+                                        ]
+                       },
+                       {
+                           "unit":  "TEKS 4.5",
+                           "title":  "Algebra Galaxy - Practice",
+                           "objective":  "I can solve equations with unknown numbers, find rules in number patterns, and use formulas for perimeter and area.",
+                           "warmup":  "Example: Solve n + 48 = 125. Solution: Subtract 48 from 125. n = 77.",
+                           "sections":  [
+                                            {
+                                                "heading":  "Part A: Skill Practice",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "Solve the equation n + 168 = 435.",
+                                                                     "a":  "n = 267"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Solve the equation 7 x n = 84.",
+                                                                     "a":  "n = 12"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Solve the equation n divided by 9 = 7.",
+                                                                     "a":  "n = 63"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A number machine multiplies the input by 5 and adds 2. What is the output when the input is 3?",
+                                                                     "a":  "17"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Four boxes each contain 9 pencils. There are 6 extra pencils. Write an equation and find the total number of pencils.",
+                                                                     "a":  "4 x 9 + 6 = 42 pencils"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Find the perimeter of a rectangle that is 13 meters long and 8 meters wide.",
+                                                                     "a":  "42 meters"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Find the area of a rectangle measuring 12 centimeters by 9 centimeters.",
+                                                                     "a":  "108 square centimeters"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A square has an area of 81 square units. What is the length of one side?",
+                                                                     "a":  "9 units"
+                                                                 }
+                                                             ]
+                                            },
+                                            {
+                                                "heading":  "Part B: Word Problems",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "An Astros gift shop has 5 boxes containing the same number of hats. There are 75 hats altogether. Write an equation using n for the number of hats in each box and solve.",
+                                                                     "a":  "5 x n = 75; n = 15 hats"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A rectangular Texas garden has an area of 96 square meters and a width of 8 meters. What is its length?",
+                                                                     "a":  "12 meters"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A Houston family wants to build a fence around a rectangular yard that is 18 meters long and 11 meters wide. How much fencing is needed?",
+                                                                     "a":  "58 meters"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A Texas museum uses a number machine to assign visitor codes. Input 2 gives output 9, input 3 gives 13, and input 4 gives 17. What is the rule, and what is the output for input 7?",
+                                                                     "a":  "Multiply by 4 and add 1; output 29"
+                                                                 }
+                                                             ]
+                                            },
+                                            {
+                                                "heading":  "Part C: Challenge",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "A rectangular garden has an area of 120 square feet and a width of 8 feet. Find its length and perimeter. Show the formulas you use.",
+                                                                     "a":  "Length = 15 feet; perimeter = 46 feet"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A number machine follows a secret rule. Input 2 gives output 11, input 4 gives 19, and input 6 gives 27. Find a rule using multiplication and addition. What is the output for input 9?",
+                                                                     "a":  "Multiply by 4 and add 3; output 39"
+                                                                 }
+                                                             ]
+                                            }
+                                        ]
+                       },
+                       {
+                           "unit":  "TEKS 4.6",
+                           "title":  "Geometry City - Practice",
+                           "objective":  "I can identify lines, rays, angles, and symmetry and classify triangles and quadrilaterals using their properties.",
+                           "warmup":  "Example: Two lines meet to form a 90-degree angle. Solution: The lines are perpendicular because they form a right angle.",
+                           "sections":  [
+                                            {
+                                                "heading":  "Part A: Skill Practice",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "What geometric term describes an exact location with no length or width?",
+                                                                     "a":  "Point"
+                                                                 },
+                                                                 {
+                                                                     "q":  "What geometric figure has two endpoints and does not continue forever?",
+                                                                     "a":  "Line segment"
+                                                                 },
+                                                                 {
+                                                                     "q":  "How many endpoints does a ray have?",
+                                                                     "a":  "1 endpoint"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Two straight lines remain the same distance apart and never meet. What are they called?",
+                                                                     "a":  "Parallel lines"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Two straight lines meet to form four right angles. What are they called?",
+                                                                     "a":  "Perpendicular lines"
+                                                                 },
+                                                                 {
+                                                                     "q":  "An angle measures 120 degrees. Is it acute, right, obtuse, or straight?",
+                                                                     "a":  "Obtuse angle"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A triangle has angles of 35 degrees, 55 degrees, and 90 degrees. What type of triangle is it based on its angles?",
+                                                                     "a":  "Right triangle"
+                                                                 },
+                                                                 {
+                                                                     "q":  "How many lines of symmetry does a square have?",
+                                                                     "a":  "4 lines of symmetry"
+                                                                 }
+                                                             ]
+                                            },
+                                            {
+                                                "heading":  "Part B: Word Problems",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "Two straight roads in Dallas cross and form a 90-degree angle. What type of lines do the roads represent?",
+                                                                     "a":  "Perpendicular lines"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A triangular sign at a Texas park has three angles measuring 60 degrees each. Classify the triangle by its angles.",
+                                                                     "a":  "Acute triangle"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A Texas quilt pattern contains a quadrilateral with four equal sides but no right angles. What is the most specific name for this shape?",
+                                                                     "a":  "Rhombus"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A Houston classroom has a rectangular bulletin board that is not a square. How many lines of symmetry does the board have?",
+                                                                     "a":  "2 lines of symmetry"
+                                                                 }
+                                                             ]
+                                            },
+                                            {
+                                                "heading":  "Part C: Challenge",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "A triangle has angles measuring 50 degrees, 60 degrees, and 70 degrees. Classify it by its angles. How many lines of symmetry does it have?",
+                                                                     "a":  "Acute triangle; 0 lines of symmetry"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A quadrilateral has two pairs of parallel sides and four right angles. Its adjacent sides measure 12 cm and 7 cm. What is its most specific name, and how many lines of symmetry does it have?",
+                                                                     "a":  "Non-square rectangle; 2 lines of symmetry"
+                                                                 }
+                                                             ]
+                                            }
+                                        ]
+                       },
+                       {
+                           "unit":  "TEKS 4.7",
+                           "title":  "Angle Adventure - Practice",
+                           "objective":  "I can measure and draw angles in degrees, use a protractor, and find missing angle measures using addition and subtraction.",
+                           "warmup":  "Example: A right angle measures 90 degrees. One part measures 35 degrees. Solution: The missing angle is 90 - 35 = 55 degrees.",
+                           "sections":  [
+                                            {
+                                                "heading":  "Part A: Skill Practice",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "How many degrees are in one complete turn?",
+                                                                     "a":  "360 degrees"
+                                                                 },
+                                                                 {
+                                                                     "q":  "What is the measure of one-eighth of a complete turn?",
+                                                                     "a":  "45 degrees"
+                                                                 },
+                                                                 {
+                                                                     "q":  "What is the measure of three-fourths of a complete turn?",
+                                                                     "a":  "270 degrees"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A protractor is placed with its center on an angle\u0027s vertex. One ray is aligned with 0 degrees on the correct scale. The second ray crosses 73 degrees. What is the angle measure?",
+                                                                     "a":  "73 degrees"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Two adjacent angles measure 25 degrees and 64 degrees. What is their combined measure?",
+                                                                     "a":  "89 degrees"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A right angle is divided into two smaller angles. One measures 38 degrees. Find the missing angle.",
+                                                                     "a":  "52 degrees"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A straight angle is divided into two angles. One measures 116 degrees. What is the measure of the other angle?",
+                                                                     "a":  "64 degrees"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Classify a 142-degree angle as acute, right, obtuse, or straight.",
+                                                                     "a":  "Obtuse angle"
+                                                                 }
+                                                             ]
+                                            },
+                                            {
+                                                "heading":  "Part B: Word Problems",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "A Ferris wheel at the Texas State Fair turns one-quarter of a full circle and then another one-quarter. How many degrees has it turned altogether?",
+                                                                     "a":  "180 degrees"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A door opens to form a 115-degree angle. It opens 35 degrees farther. What is the new angle measure?",
+                                                                     "a":  "150 degrees"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Two rays divide a right angle at a Houston school into two adjacent angles. One angle measures 27 degrees. What is the other angle?",
+                                                                     "a":  "63 degrees"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A rodeo wheel is divided into 6 equal sections. How many degrees are in each section?",
+                                                                     "a":  "60 degrees"
+                                                                 }
+                                                             ]
+                                            },
+                                            {
+                                                "heading":  "Part C: Challenge",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "A straight angle is divided into three non-overlapping adjacent angles. Two measure 45 degrees and 72 degrees. Find the third angle.",
+                                                                     "a":  "63 degrees; 180 - 45 - 72 = 63"
+                                                                 },
+                                                                 {
+                                                                     "q":  "An angle measures 154 degrees. It is divided into three non-overlapping adjacent angles. The first measures 48 degrees. The second is twice the first angle. What is the measure of the third angle?",
+                                                                     "a":  "10 degrees; 154 - 48 - 96 = 10"
+                                                                 }
+                                                             ]
+                                            }
+                                        ]
+                       },
+                       {
+                           "unit":  "TEKS 4.8",
+                           "title":  "Measurement Mountains - Practice",
+                           "objective":  "I can convert customary and metric measurements and solve problems involving length, weight, capacity, time, and money.",
+                           "warmup":  "Example: Convert 5 feet into inches. Since 1 foot = 12 inches, 5 x 12 = 60 inches.",
+                           "sections":  [
+                                            {
+                                                "heading":  "Part A: Skill Practice",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "Convert 4 yards into feet.",
+                                                                     "a":  "12 feet"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Convert 7 feet into inches.",
+                                                                     "a":  "84 inches"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Convert 3 pounds into ounces.",
+                                                                     "a":  "48 ounces"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Convert 3 quarts into pints.",
+                                                                     "a":  "6 pints"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Convert 5 meters into centimeters.",
+                                                                     "a":  "500 centimeters"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Convert 2 kilograms into grams.",
+                                                                     "a":  "2,000 grams"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Convert 4 liters into milliliters.",
+                                                                     "a":  "4,000 milliliters"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Convert 150 minutes into hours and minutes.",
+                                                                     "a":  "2 hours 30 minutes"
+                                                                 }
+                                                             ]
+                                            },
+                                            {
+                                                "heading":  "Part B: Word Problems",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "A Texas bakery prepares 2 gallons of lemonade for customers. How many quarts of lemonade are prepared?",
+                                                                     "a":  "8 quarts"
+                                                                 },
+                                                                 {
+                                                                     "q":  "An Astros practice begins at 9:35 AM and ends at 11:10 AM. How much time passes?",
+                                                                     "a":  "1 hour 35 minutes"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A Texas rancher joins a rope measuring 3 yards to another rope measuring 5 feet. What is their combined length in feet?",
+                                                                     "a":  "14 feet"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A family buys 3 tickets to a Texas museum. Each ticket costs $14.75. Parking costs $3.50. What is the total amount spent?",
+                                                                     "a":  "$47.75"
+                                                                 }
+                                                             ]
+                                            },
+                                            {
+                                                "heading":  "Part C: Challenge",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "A Houston science class begins with 3 liters of water. Students use 850 milliliters for one experiment and 725 milliliters for another. How many milliliters of water remain?",
+                                                                     "a":  "1,425 milliliters"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A family leaves Houston at 8:20 AM. They drive for 2 hours 15 minutes, stop for 45 minutes, and then drive another 1 hour 35 minutes. What time do they arrive?",
+                                                                     "a":  "12:55 PM"
+                                                                 }
+                                                             ]
+                                            }
+                                        ]
+                       },
+                       {
+                           "unit":  "TEKS 4.9",
+                           "title":  "Data Detective Island - Practice",
+                           "objective":  "I can organize and interpret data using frequency tables, dot plots, and stem-and-leaf plots with whole numbers, fractions, and decimals.",
+                           "warmup":  "Example: A frequency table shows apples: 5, oranges: 7, and pears: 3. Solution: 5 + 7 + 3 = 15 fruits in all.",
+                           "sections":  [
+                                            {
+                                                "heading":  "Part A: Skill Practice",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "A frequency table shows butterflies: 9, bees: 6, and dragonflies: 5. How many insects are recorded altogether?",
+                                                                     "a":  "20 insects"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A frequency table shows red: 15 votes and blue: 8 votes. How many more votes did red receive?",
+                                                                     "a":  "7 votes"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A dot plot has 2 dots above 1/4, 3 dots above 1/2, and 4 dots above 3/4. How many data points are represented?",
+                                                                     "a":  "9 data points"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A dot plot shows 2 dots above 1.5, 4 dots above 2.0, and 1 dot above 2.5. Which value appears most often?",
+                                                                     "a":  "2.0"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A stem-and-leaf plot shows 3 | 2 6 and 4 | 1 8. The key says 3 | 2 = 32. Write all four numbers in order.",
+                                                                     "a":  "32, 36, 41, 48"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A stem-and-leaf plot shows 3 | 7 and 4 | 0 5. The key says 3 | 7 = 37. What is the greatest value?",
+                                                                     "a":  "45"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Arrange the distances 1/8, 3/8, 1/2, and 5/8 mile from least to greatest.",
+                                                                     "a":  "1/8, 3/8, 1/2, 5/8"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A dot plot shows reading times of 1/4 hour: 2 dots, 1/2 hour: 4 dots, 3/4 hour: 3 dots, and 1 hour: 1 dot. How many students read for at least 3/4 hour?",
+                                                                     "a":  "4 students"
+                                                                 }
+                                                             ]
+                                            },
+                                            {
+                                                "heading":  "Part B: Word Problems",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "A Texas wildlife survey records deer: 7, armadillos: 12, rabbits: 9, and coyotes: 4. How many animals are recorded altogether?",
+                                                                     "a":  "32 animals"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A stem-and-leaf plot shows afternoon temperatures at a Texas park: 7 | 2 5 9 and 8 | 0 3. The key says 7 | 2 = 72 degrees. What is the difference between the highest and lowest temperatures?",
+                                                                     "a":  "11 degrees"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A dot plot shows the lengths of walking trails: 1/4 mile: 2 dots, 1/2 mile: 4 dots, and 3/4 mile: 3 dots. How many trails are at least 1/2 mile long?",
+                                                                     "a":  "7 trails"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A Houston weather station records daily rainfall in a dot plot: 0.3 inches: 2 dots, 0.5 inches: 4 dots, and 0.7 inches: 1 dot. How many days were recorded, and which rainfall amount occurred most often?",
+                                                                     "a":  "7 days; 0.5 inches"
+                                                                 }
+                                                             ]
+                                            },
+                                            {
+                                                "heading":  "Part C: Challenge",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "A stem-and-leaf plot records the number of pages students read. It shows 2 | 4 8, 3 | 1 5 9, and 4 | 2. The key says 2 | 4 = 24. How many students are represented, and what is the total number of pages read?",
+                                                                     "a":  "6 students; 199 pages"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A dot plot shows distances walked by students: 1/4 mile: 2 dots, 1/2 mile: 4 dots, and 3/4 mile: 3 dots. How many more students walked at least 1/2 mile than walked less than 1/2 mile?",
+                                                                     "a":  "5 more students; 7 - 2 = 5"
+                                                                 }
+                                                             ]
+                                            }
+                                        ]
+                       },
+                       {
+                           "unit":  "TEKS 4.10",
+                           "title":  "Money Master City - Practice",
+                           "objective":  "I can identify fixed and variable expenses, calculate profit, compare saving options, plan an allowance, and explain how banks help people.",
+                           "warmup":  "Example: A student sells crafts for $80 and spends $45 on supplies. Solution: Profit = revenue - costs = $80 - $45 = $35.",
+                           "sections":  [
+                                            {
+                                                "heading":  "Part A: Skill Practice",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "A family pays the same $1,200 rent every month. Is this a fixed or variable expense?",
+                                                                     "a":  "Fixed expense"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A family\u0027s electricity bill changes from month to month. Is this a fixed or variable expense?",
+                                                                     "a":  "Variable expense"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A student earns $185 from selling crafts and spends $120 on materials and other costs. What is the profit?",
+                                                                     "a":  "$65"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A business earns $70 in revenue but spends $82. Does it make a profit or a loss, and how much?",
+                                                                     "a":  "$12 loss"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A student receives a $28 weekly allowance and saves one-fourth of it. How much is saved?",
+                                                                     "a":  "$7"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Name one benefit of keeping savings in a bank savings account instead of a cash jar.",
+                                                                     "a":  "A bank savings account may earn interest"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A student pays $12 each month for a fixed-price subscription. How much is paid over 3 months?",
+                                                                     "a":  "$36"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A savings account has $125. The account owner withdraws $48. How much money remains?",
+                                                                     "a":  "$77"
+                                                                 }
+                                                             ]
+                                            },
+                                            {
+                                                "heading":  "Part B: Word Problems",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "A Texas farmer sells 15 jars of honey for $8 each. The total cost of producing and selling the honey is $77. What is the farmer\u0027s profit?",
+                                                                     "a":  "$43"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A Houston student receives a $40 weekly allowance. The student spends $16, saves $12, and donates $4 to charity. How much money remains?",
+                                                                     "a":  "$8"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A Texas food truck pays a fixed monthly rental fee of $300. It also spends $120 on ingredients one week and $145 the next week. Identify the fixed expense, identify the variable expenses, and find the total expenses listed.",
+                                                                     "a":  "Fixed: $300 rent; variable: $120 and $145 ingredients; total $565"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A student wants to save money for college. The student is deciding between keeping cash in a jar and depositing it into a bank savings account. Give one benefit of the bank account and one possible risk of keeping cash in a jar.",
+                                                                     "a":  "Bank account may earn interest; cash in a jar can be lost or stolen"
+                                                                 }
+                                                             ]
+                                            },
+                                            {
+                                                "heading":  "Part C: Challenge",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "A Texas student makes 28 bracelets and sells each one for $9. The total cost of materials, packaging, and selling is $174. What is the total revenue and profit?",
+                                                                     "a":  "Revenue $252; profit $78"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A student receives a $60 weekly allowance. The student saves one-fourth of the allowance, gives $6 to charity, and spends $18 on needs. How much money remains for wants?",
+                                                                     "a":  "$21; 60 - 15 - 6 - 18 = 21"
+                                                                 }
+                                                             ]
+                                            }
+                                        ]
+                       }
+                   ]
+}

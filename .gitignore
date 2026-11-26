@@ -1,2 +1,5 @@
 lms/server/data/
 node_modules/
+.venv/
+.venv-1/
+.openai/

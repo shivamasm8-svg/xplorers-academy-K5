@@ -1,0 +1,794 @@
+{
+  "worksheets": [
+    {
+      "unit": "TEKS 6.2",
+      "title": "Integer Island - Practice",
+      "objective": "I can classify, compare, order, and find opposites and absolute values of rational numbers.",
+      "warmup": "Example: Find the opposite and absolute value of -8. Solution: The opposite is 8. The absolute value is |-8| = 8.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "Classify -8 as a whole number, integer, or non-integer rational number. Give the most specific classification.",
+              "a": "Integer"
+            },
+            {
+              "q": "Is 0 a whole number, an integer, and a rational number?",
+              "a": "Yes, all three"
+            },
+            {
+              "q": "Find the opposite of -11.",
+              "a": "11"
+            },
+            {
+              "q": "Find the absolute value of -14.",
+              "a": "14"
+            },
+            {
+              "q": "Compare -3/4 and -0.6 using <, >, or =.",
+              "a": "-3/4 < -0.6"
+            },
+            {
+              "q": "Order these numbers from least to greatest: 0, -1.25, 3/4, -2.",
+              "a": "-2, -1.25, 0, 3/4"
+            },
+            {
+              "q": "Find a rational number exactly halfway between -4 and -3.",
+              "a": "-3.5"
+            },
+            {
+              "q": "Find the distance on a number line between -6 and 2.",
+              "a": "8 units"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "A Texas weather station records -3 degrees in the morning and 4 degrees in the afternoon. How many degrees warmer is the afternoon?",
+              "a": "7 degrees"
+            },
+            {
+              "q": "A diver in the Gulf of Mexico is 6 meters below sea level. Write the diver's elevation as an integer.",
+              "a": "-6 meters"
+            },
+            {
+              "q": "A Houston student owes a friend $12. The student earns $7 and uses it to repay part of the debt. What is the remaining balance, using a negative number for money still owed?",
+              "a": "-$5"
+            },
+            {
+              "q": "A Texas hiking trail has a viewpoint at an elevation of 8 meters and a cave entrance at -5 meters. What is the vertical distance between them?",
+              "a": "13 meters"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "Order these rational numbers from least to greatest: -1.8, -7/4, -1 2/3, -1.5.",
+              "a": "-1.8, -7/4, -1 2/3, -1.5"
+            },
+            {
+              "q": "Evaluate |-3.5| + |1.25|.",
+              "a": "4.75"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 6.3",
+      "title": "Operation Volcano - Practice",
+      "objective": "I can add, subtract, multiply, and divide rational numbers, including fractions, decimals, and negative numbers.",
+      "warmup": "Example: Divide 3/4 by 1/2. Solution: Multiply by the reciprocal. 3/4 x 2/1 = 6/4 = 1 1/2.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "Calculate -7 + 12.",
+              "a": "5"
+            },
+            {
+              "q": "Calculate -8 - (-3).",
+              "a": "-5"
+            },
+            {
+              "q": "Multiply -4 x 6.",
+              "a": "-24"
+            },
+            {
+              "q": "Divide -36 by -9.",
+              "a": "4"
+            },
+            {
+              "q": "Multiply 3/4 x 2/5. Simplify.",
+              "a": "3/10"
+            },
+            {
+              "q": "Divide 5/6 by 1/3. Simplify.",
+              "a": "2 1/2"
+            },
+            {
+              "q": "Multiply 2.4 x 0.35.",
+              "a": "0.84"
+            },
+            {
+              "q": "Divide 12.6 by 0.3.",
+              "a": "42"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "A Houston temperature is -5 degrees. It rises 9 degrees. What is the new temperature?",
+              "a": "4 degrees"
+            },
+            {
+              "q": "A Texas baker has 3/4 gallon of juice. Each bottle holds 1/8 gallon. How many full bottles can be filled?",
+              "a": "6 bottles"
+            },
+            {
+              "q": "A Houston walking trail is 7.5 miles long. Each lap is 0.5 mile. How many laps make 7.5 miles?",
+              "a": "15 laps"
+            },
+            {
+              "q": "At H-E-B, a student buys 4 notebooks costing $2.25 each. What is the total cost before tax?",
+              "a": "$9.00"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "Calculate (-3/4) divided by (-1/8).",
+              "a": "6"
+            },
+            {
+              "q": "Evaluate (-2.5 + 7.25) x (-2).",
+              "a": "-9.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 6.4 & 6.5",
+      "title": "Ratio Rainforest - Practice",
+      "objective": "I can solve ratio, rate, unit rate, and percent problems, including finding a part or a whole.",
+      "warmup": "Example: A car travels 150 miles in 3 hours. Find its unit rate. Solution: 150 divided by 3 = 50 miles per hour.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "Simplify the ratio 12:18.",
+              "a": "2:3"
+            },
+            {
+              "q": "Complete the equivalent ratio: 4:7 = 20:___.",
+              "a": "35"
+            },
+            {
+              "q": "A vehicle travels 144 miles in 3 hours. Find its unit rate.",
+              "a": "48 miles per hour"
+            },
+            {
+              "q": "Six notebooks cost $24. What is the cost per notebook?",
+              "a": "$4"
+            },
+            {
+              "q": "Convert 0.65 to a percent.",
+              "a": "65%"
+            },
+            {
+              "q": "Convert 3/4 to a percent.",
+              "a": "75%"
+            },
+            {
+              "q": "Find 15% of 200.",
+              "a": "30"
+            },
+            {
+              "q": "18 is 30% of what number?",
+              "a": "60"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "An H-E-B shopper buys taxable items costing $50. Assume an 8% sales tax. How much sales tax is charged?",
+              "a": "$4"
+            },
+            {
+              "q": "A Texas wildlife park has a lion-to-tiger ratio of 2:3. If there are 12 lions, how many tigers are there?",
+              "a": "18 tigers"
+            },
+            {
+              "q": "A Houston delivery truck travels 240 miles in 4 hours at a constant speed. What is its unit rate?",
+              "a": "60 miles per hour"
+            },
+            {
+              "q": "At a Houston school, 30% of 150 students choose basketball. How many students choose basketball?",
+              "a": "45 students"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "A Texas store offers a 25% discount on a $96 jacket. What is the sale price before tax?",
+              "a": "$72"
+            },
+            {
+              "q": "At a Texas school, 15 students represent 60% of a club. How many students are in the entire club?",
+              "a": "25 students"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 6.6",
+      "title": "Pattern Pyramid - Practice",
+      "objective": "I can identify independent and dependent quantities and use tables and equations to describe number patterns.",
+      "warmup": "Example: A museum charges $4 per ticket. Let x be the number of tickets and y be the total cost. Solution: y = 4x. For 3 tickets, y = $12.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "A ride costs $3 each time. The total cost depends on the number of rides. Which quantity is independent?",
+              "a": "Number of rides"
+            },
+            {
+              "q": "A ride costs $3 each time. Which quantity is dependent: number of rides or total cost?",
+              "a": "Total cost"
+            },
+            {
+              "q": "Use y = 5x. Find y when x = 2.",
+              "a": "10"
+            },
+            {
+              "q": "Use y = x + 3. Find y when x = 7.",
+              "a": "10"
+            },
+            {
+              "q": "A table shows x: 1, 2, 3 and y: 4, 8, 12. Write the equation.",
+              "a": "y = 4x"
+            },
+            {
+              "q": "A table shows x: 0, 1, 2 and y: 5, 6, 7. Write the equation.",
+              "a": "y = x + 5"
+            },
+            {
+              "q": "Does y = 3x describe a proportional relationship?",
+              "a": "Yes"
+            },
+            {
+              "q": "A proportional relationship contains the point (4,18). Find the constant of proportionality k.",
+              "a": "4.5"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "At a Texas fair, parking costs $4 per hour. Write an equation for total cost y after x hours. Then find the cost for 6 hours.",
+              "a": "y = 4x; $24"
+            },
+            {
+              "q": "A Houston game shop charges a $7 entry fee plus $1 per game. Write an equation for total cost y after x games. Find the cost for 5 games.",
+              "a": "y = x + 7; $12"
+            },
+            {
+              "q": "A Texas teacher puts 6 crayons in each box. If x is the number of boxes and y is the total crayons, write the equation and find y for 3 boxes.",
+              "a": "y = 6x; 18 crayons"
+            },
+            {
+              "q": "A Houston school has 8 students already waiting for a bus. One more student joins each minute. Let x be minutes and y be students waiting. Write the equation.",
+              "a": "y = x + 8"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "A table shows x: 1, 2, 3 and y: 7, 14, 21. Find the rule and predict y when x = 8.",
+              "a": "y = 7x; y = 56"
+            },
+            {
+              "q": "Two payment plans are y = 5x and y = x + 12. At what x-value do both plans have the same total cost? What is that cost?",
+              "a": "x = 3; cost = $15"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 6.7",
+      "title": "Expression Express - Practice",
+      "objective": "I can evaluate expressions, use exponents and prime factors, and rewrite expressions using the distributive property.",
+      "warmup": "Example: Evaluate 3 + 2 squared x 5. Solution: 2 squared = 4. Then 3 + 4 x 5 = 3 + 20 = 23.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "Evaluate 3 to the fourth power.",
+              "a": "81"
+            },
+            {
+              "q": "Evaluate 2 cubed x 5.",
+              "a": "40"
+            },
+            {
+              "q": "Write the prime factorization of 60 using exponents.",
+              "a": "2^2 x 3 x 5"
+            },
+            {
+              "q": "Evaluate 7 + 3 x (8 - 2).",
+              "a": "25"
+            },
+            {
+              "q": "Evaluate 40 - 2 cubed x 4.",
+              "a": "8"
+            },
+            {
+              "q": "Use the distributive property to rewrite 5(x + 4).",
+              "a": "5x + 20"
+            },
+            {
+              "q": "Combine like terms: 6x + 9x.",
+              "a": "15x"
+            },
+            {
+              "q": "Use the distributive property to rewrite 3(2x + 5).",
+              "a": "6x + 15"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "At a Houston museum, 4 students each buy a $3 ticket and a $2 snack. Write and evaluate an expression for the total cost.",
+              "a": "4(3 + 2) = $20"
+            },
+            {
+              "q": "A Texas school has 6 rows of 13 chairs. Use 6(10 + 3) to find the total number of chairs.",
+              "a": "78 chairs"
+            },
+            {
+              "q": "A Houston family buys 3 gift sets. Each contains an $8 book and a $2 pen. Find the total cost using the distributive property.",
+              "a": "3(8 + 2) = $30"
+            },
+            {
+              "q": "A Texas science display has 2 squared groups of 3 rocks. How many rocks are there?",
+              "a": "12 rocks"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "Evaluate [3 squared + 2(7 - 3)] squared.",
+              "a": "289"
+            },
+            {
+              "q": "Write the prime factorization of 84 using exponents.",
+              "a": "2^2 x 3 x 7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 6.8",
+      "title": "Geometry Galaxy - Practice",
+      "objective": "I can use triangle properties and calculate the areas of polygons and volumes of rectangular prisms.",
+      "warmup": "Example: A triangle has angles of 50 degrees and 60 degrees. Find the third angle. Solution: 180 - 50 - 60 = 70 degrees.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "A triangle has angles of 45 degrees and 75 degrees. Find its third angle.",
+              "a": "60 degrees"
+            },
+            {
+              "q": "Can lengths 4, 5, and 10 units form a triangle?",
+              "a": "No"
+            },
+            {
+              "q": "A triangle has angles of 30, 60, and 90 degrees. Which angle is opposite its longest side?",
+              "a": "90 degrees"
+            },
+            {
+              "q": "Find the area of a parallelogram with base 12 cm and perpendicular height 7 cm.",
+              "a": "84 square centimeters"
+            },
+            {
+              "q": "Find the area of a triangle with base 9 cm and height 6 cm.",
+              "a": "27 square centimeters"
+            },
+            {
+              "q": "Find the area of a trapezoid with bases 8 cm and 12 cm and height 5 cm.",
+              "a": "50 square centimeters"
+            },
+            {
+              "q": "Find the volume of a rectangular prism measuring 2.5 cm by 3 cm by 4 cm.",
+              "a": "30 cubic centimeters"
+            },
+            {
+              "q": "Find the volume of a rectangular prism measuring 1.5 m by 2 m by 6 m.",
+              "a": "18 cubic meters"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "A Houston school makes a triangular pennant with base 14 inches and perpendicular height 9 inches. What is its area?",
+              "a": "63 square inches"
+            },
+            {
+              "q": "A Texas farm has a trapezoid-shaped garden with parallel sides of 12 feet and 18 feet and perpendicular height 10 feet. Find its area.",
+              "a": "150 square feet"
+            },
+            {
+              "q": "A Texas shipping box measures 1.5 feet long, 2 feet wide, and 3 feet high. Find its volume.",
+              "a": "9 cubic feet"
+            },
+            {
+              "q": "A triangular sign in Houston has two angles measuring 60 degrees and 70 degrees. Find the third angle.",
+              "a": "50 degrees"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "Can a triangle have side lengths of 6 cm, 8 cm, and 13 cm? Explain briefly.",
+              "a": "Yes; 6 + 8 > 13"
+            },
+            {
+              "q": "A composite figure contains a parallelogram with base 10 cm and height 6 cm and a triangle with base 10 cm and height 4 cm. The shapes do not overlap. Find the total area.",
+              "a": "80 square centimeters"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 6.9 & 6.10",
+      "title": "Equation Fortress - Practice",
+      "objective": "I can write, solve, and graph one-step equations and inequalities.",
+      "warmup": "Example: Solve x + 7 = 19. Solution: Subtract 7 from both sides. x = 12.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "Solve x + 11 = 23.",
+              "a": "x = 12"
+            },
+            {
+              "q": "Solve 4x = 36.",
+              "a": "x = 9"
+            },
+            {
+              "q": "Solve y - 8 = -3.",
+              "a": "y = 5"
+            },
+            {
+              "q": "Solve x/5 = -4.",
+              "a": "x = -20"
+            },
+            {
+              "q": "Solve n + 6 <= 15.",
+              "a": "n <= 9"
+            },
+            {
+              "q": "Solve 3n > 12.",
+              "a": "n > 4"
+            },
+            {
+              "q": "Describe the number-line graph of x < -2.",
+              "a": "Open circle at -2; shade left"
+            },
+            {
+              "q": "Write an inequality for this statement: A classroom can hold at most 20 students. Let s be the number of students.",
+              "a": "s <= 20"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "A Houston school sells tickets for $4 each. The total collected is $36. Write and solve an equation for the number of tickets t.",
+              "a": "4t = 36; t = 9 tickets"
+            },
+            {
+              "q": "A Texas bus can carry no more than 45 students. Write an inequality for the number of students s.",
+              "a": "s <= 45"
+            },
+            {
+              "q": "A weather alert is issued when the temperature is below -1 degree. Write an inequality for temperature t.",
+              "a": "t < -1"
+            },
+            {
+              "q": "A Houston student has $18 after receiving $7 from a friend. How much money did the student have first? Write and solve an equation.",
+              "a": "x + 7 = 18; x = $11"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "Solve -3x >= 12. Describe its number-line graph.",
+              "a": "x <= -4; closed circle at -4, shade left"
+            },
+            {
+              "q": "Solve x/(-2) < 5. Describe its number-line graph.",
+              "a": "x > -10; open circle at -10, shade right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 6.11",
+      "title": "Coordinate Quest - Practice",
+      "objective": "I can locate and graph ordered pairs in all four quadrants of the coordinate plane.",
+      "warmup": "Example: Locate (-3,4). Solution: Move 3 units left and 4 units up from the origin. The point is in Quadrant II.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "Which quadrant contains (-4,5)?",
+              "a": "Quadrant II"
+            },
+            {
+              "q": "Which quadrant contains (7,-2)?",
+              "a": "Quadrant IV"
+            },
+            {
+              "q": "Which quadrant contains (-3,-8)?",
+              "a": "Quadrant III"
+            },
+            {
+              "q": "Which quadrant contains (5,3)?",
+              "a": "Quadrant I"
+            },
+            {
+              "q": "Which axis contains (0,-6)?",
+              "a": "y-axis"
+            },
+            {
+              "q": "From the origin, move 6 units left and 4 units up. Write the ordered pair.",
+              "a": "(-6,4)"
+            },
+            {
+              "q": "Points (-2,4) and (5,4) lie on a horizontal line. How far apart are they in grid units?",
+              "a": "7 units"
+            },
+            {
+              "q": "What is the x-coordinate of (-7,9)?",
+              "a": "-7"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "On a Houston treasure map, a student starts at (0,0), walks 5 units west and 2 units south. What are the new coordinates?",
+              "a": "(-5,-2)"
+            },
+            {
+              "q": "A Texas park map shows a playground at (3,-4). Describe its location from the origin.",
+              "a": "3 units right and 4 units down"
+            },
+            {
+              "q": "On a Houston museum map, a fountain is at (-1,6). Which quadrant contains the fountain?",
+              "a": "Quadrant II"
+            },
+            {
+              "q": "A Texas campground map shows a cabin at (-4,-3) and a lake at (-4,5). How far apart are they vertically?",
+              "a": "8 grid units"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "A point lies 8 units left of the origin and directly on the x-axis. Write its ordered pair and state whether it is in a quadrant.",
+              "a": "(-8,0); not in a quadrant"
+            },
+            {
+              "q": "Order these points from leftmost to rightmost on a coordinate plane: (3,-3), (-1,4), (-5,2), (0,0).",
+              "a": "(-5,2), (-1,4), (0,0), (3,-3)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 6.12 & 6.13",
+      "title": "Data Detective Island - Practice",
+      "objective": "I can organize numerical and categorical data and calculate measures of center and variability.",
+      "warmup": "Example: Find the mean of 2, 4, 6, and 8. Solution: Add the values to get 20. Divide by 4. Mean = 5.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "Is the number of books read by each student categorical or numerical data?",
+              "a": "Numerical"
+            },
+            {
+              "q": "Is each student's favorite Texas sports team categorical or numerical data?",
+              "a": "Categorical"
+            },
+            {
+              "q": "Find the mean of 3, 5, 7, and 9.",
+              "a": "6"
+            },
+            {
+              "q": "Find the median of 2, 4, 4, 9, and 11.",
+              "a": "4"
+            },
+            {
+              "q": "Find the mode of 1, 2, 2, 3, 3, and 3.",
+              "a": "3"
+            },
+            {
+              "q": "Find the range of 1.5, 2, 3.5, and 5.",
+              "a": "3.5"
+            },
+            {
+              "q": "Find the IQR of 2, 4, 6, 8, 10, 12, 14, and 16. Use the medians of the lower and upper halves for Q1 and Q3.",
+              "a": "8"
+            },
+            {
+              "q": "Find the mean absolute deviation of 2, 2, 4, and 4.",
+              "a": "1"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "A Houston wildlife survey dot plot shows rabbits: 5 dots, deer: 3 dots, and armadillos: 4 dots. Each dot represents one animal. How many animals were counted?",
+              "a": "12 animals"
+            },
+            {
+              "q": "A Texas weather stem-and-leaf plot shows 7 | 2 5 8 and 8 | 1 4. The key says 7 | 2 means 72 degrees. What is the temperature range?",
+              "a": "12 degrees"
+            },
+            {
+              "q": "A Houston class records reading times of 20, 30, 30, 40, and 50 minutes. What is the median reading time?",
+              "a": "30 minutes"
+            },
+            {
+              "q": "A Texas school survey records favorite snacks: apples: 8, bananas: 6, grapes: 10, and oranges: 4. How many students were surveyed?",
+              "a": "28 students"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "A data set is 1, 3, 5, 7. Find its mean and mean absolute deviation.",
+              "a": "Mean = 4; MAD = 2"
+            },
+            {
+              "q": "For the ordered data 2, 4, 4, 6, 8, 10, 12, 14, find the median and IQR. Use the medians of the lower and upper halves for Q1 and Q3.",
+              "a": "Median = 7; IQR = 7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 6.14",
+      "title": "Money Master City - Practice",
+      "objective": "I can compare payment methods, understand credit, and make informed decisions about college costs and future earnings.",
+      "warmup": "Example: A checking account has $300. A debit purchase costs $80. Solution: $300 - $80 = $220 remaining.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "What type of bank account is commonly used to deposit money and make everyday payments?",
+              "a": "Checking account"
+            },
+            {
+              "q": "Which card usually takes money directly from a linked checking account?",
+              "a": "Debit card"
+            },
+            {
+              "q": "Which card allows a person to borrow money that must be repaid?",
+              "a": "Credit card"
+            },
+            {
+              "q": "What financial record commonly shows credit accounts and payment history?",
+              "a": "Credit report"
+            },
+            {
+              "q": "A checking account has $450. A debit purchase costs $125. What is the remaining balance?",
+              "a": "$325"
+            },
+            {
+              "q": "A college program costs $6,000. A student receives a $2,500 scholarship. What amount remains to be paid?",
+              "a": "$3,500"
+            },
+            {
+              "q": "A worker earns $30,000 per year for 4 years. What is the total income over those years, assuming no changes?",
+              "a": "$120,000"
+            },
+            {
+              "q": "Do grants generally require repayment when their conditions are met?",
+              "a": "No"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "A Houston student has $600 in a checking account. The student spends $185 using a debit card. What is the new account balance?",
+              "a": "$415"
+            },
+            {
+              "q": "A Texas student receives a $2,000 college grant toward a $5,500 program. How much must the student cover from other sources?",
+              "a": "$3,500"
+            },
+            {
+              "q": "One Houston job pays $28,000 per year. Another pays $40,000 per year. If both salaries stay unchanged for 5 years, how much more does the second job pay over that period?",
+              "a": "$60,000"
+            },
+            {
+              "q": "A student misses several credit card payments. What part of the student's financial history may be negatively affected?",
+              "a": "Credit history"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "A Texas college program costs $8,000. A student receives a $2,000 grant and uses $1,500 in savings. How much funding is still needed?",
+              "a": "$4,500"
+            },
+            {
+              "q": "Two careers pay $35,000 and $50,000 per year. Assume each salary stays unchanged for 20 years. What is the difference in total income over those 20 years?",
+              "a": "$300,000"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

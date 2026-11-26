@@ -1,0 +1,636 @@
+{
+  "worksheets": [
+    {
+      "unit": "TEKS K.2",
+      "title": "Counting Castle - Practice",
+      "objective": "I can count to 20, name numbers, and find one more or one less.",
+      "warmup": "Example: Count the dots: ● ● ● ●. Solution: There are 4 dots.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "Count the dots: ● ● ●.",
+              "a": "3"
+            },
+            {
+              "q": "Count the stars: * * * * *.",
+              "a": "5"
+            },
+            {
+              "q": "Count the circles: O O O O O O O.",
+              "a": "7"
+            },
+            {
+              "q": "Write the number for the word nine.",
+              "a": "9"
+            },
+            {
+              "q": "Write the number word for 6.",
+              "a": "Six"
+            },
+            {
+              "q": "What number comes after 13?",
+              "a": "14"
+            },
+            {
+              "q": "What number comes before 18?",
+              "a": "17"
+            },
+            {
+              "q": "What is one more than 19?",
+              "a": "20"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "Mia sees 4 birds at a Houston park. How many birds does she see?",
+              "a": "4 birds"
+            },
+            {
+              "q": "A Texas farmer has 8 cows. One more cow comes. How many cows are there now?",
+              "a": "9 cows"
+            },
+            {
+              "q": "A teacher has 12 pencils. One pencil is taken away. How many pencils are left?",
+              "a": "11 pencils"
+            },
+            {
+              "q": "At a Texas garden, Sam counts 15 flowers. What number comes after 15?",
+              "a": "16"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "Fill in the missing numbers: 14, 15, ___, 17, ___, 19.",
+              "a": "16 and 18"
+            },
+            {
+              "q": "I am a number. One less than me is 16. One more than me is 18. What number am I?",
+              "a": "17"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS K.2",
+      "title": "Number Safari - Practice",
+      "objective": "I can tell which group has more, less, or the same and put numbers in order.",
+      "warmup": "Example: Dogs: 5. Cats: 3. Solution: Dogs have more because 5 is greater than 3.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "Which number is bigger: 4 or 7?",
+              "a": "7"
+            },
+            {
+              "q": "Which number is smaller: 9 or 6?",
+              "a": "6"
+            },
+            {
+              "q": "Which group has more? Apples: 5. Bananas: 8.",
+              "a": "Bananas"
+            },
+            {
+              "q": "Which group has less? Dogs: 3. Cats: 6.",
+              "a": "Dogs"
+            },
+            {
+              "q": "Are these groups the same? Stars: 7. Hearts: 7.",
+              "a": "Yes; both have 7"
+            },
+            {
+              "q": "Fill in >, <, or =: 5 ___ 9.",
+              "a": "<"
+            },
+            {
+              "q": "Fill in >, <, or =: 12 ___ 8.",
+              "a": ">"
+            },
+            {
+              "q": "Put these numbers in order from smallest to biggest: 8, 2, 6, 4.",
+              "a": "2, 4, 6, 8"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "At a Houston park, there are 6 ducks and 4 turtles. Which group has more?",
+              "a": "Ducks"
+            },
+            {
+              "q": "A Texas farm has 9 horses and 9 cows. Do the groups have the same number?",
+              "a": "Yes; both have 9"
+            },
+            {
+              "q": "A school has 14 red balls and 11 blue balls. Which color has fewer balls?",
+              "a": "Blue"
+            },
+            {
+              "q": "At a Texas garden, 18 butterflies and 15 bees are counted. Which group is bigger?",
+              "a": "Butterflies"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "Put these numbers in order from least to greatest: 20, 0, 15, 7.",
+              "a": "0, 7, 15, 20"
+            },
+            {
+              "q": "I am greater than 12 but less than 14. What number am I?",
+              "a": "13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS K.2",
+      "title": "Number Builder Village - Practice",
+      "objective": "I can make and break apart numbers up to 10.",
+      "warmup": "Example: I have 5 blocks. 3 are red and 2 are blue. Solution: 3 and 2 make 5.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "2 and 3 make what number?",
+              "a": "5"
+            },
+            {
+              "q": "4 and 2 make what number?",
+              "a": "6"
+            },
+            {
+              "q": "5 is made of 4 and what number?",
+              "a": "1"
+            },
+            {
+              "q": "7 is made of 3 and what number?",
+              "a": "4"
+            },
+            {
+              "q": "8 is made of 5 and what number?",
+              "a": "3"
+            },
+            {
+              "q": "What number goes in the blank? 6 = 2 + ___.",
+              "a": "4"
+            },
+            {
+              "q": "What number goes in the blank? 9 = 6 + ___.",
+              "a": "3"
+            },
+            {
+              "q": "What number goes in the blank? 10 = 7 + ___.",
+              "a": "3"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "A Texas farmer has 6 apples. 4 are red. The rest are green. How many are green?",
+              "a": "2 apples"
+            },
+            {
+              "q": "Mia has 8 flowers. 5 are bluebonnets. The rest are roses. How many are roses?",
+              "a": "3 roses"
+            },
+            {
+              "q": "A Houston child has 7 toy cars. 3 are blue. How many are not blue?",
+              "a": "4 cars"
+            },
+            {
+              "q": "A teacher has 10 crayons. 6 are in one box. The rest are in another box. How many are in the second box?",
+              "a": "4 crayons"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "Find three different pairs of numbers that make 8.",
+              "a": "1 + 7, 2 + 6, and 3 + 5"
+            },
+            {
+              "q": "I have 10 blocks. I put 4 in one group and 3 in another. How many blocks are left for a third group?",
+              "a": "3 blocks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS K.3",
+      "title": "Addition Garden - Practice",
+      "objective": "I can add and take away numbers up to 10.",
+      "warmup": "Example: There are 3 flowers. 2 more grow. Solution: 3 + 2 = 5 flowers.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "What is 2 + 3?",
+              "a": "5"
+            },
+            {
+              "q": "What is 4 + 4?",
+              "a": "8"
+            },
+            {
+              "q": "What is 6 + 2?",
+              "a": "8"
+            },
+            {
+              "q": "What is 5 - 2?",
+              "a": "3"
+            },
+            {
+              "q": "What is 9 - 4?",
+              "a": "5"
+            },
+            {
+              "q": "What is 10 - 6?",
+              "a": "4"
+            },
+            {
+              "q": "Fill in the missing number: 3 + ___ = 7.",
+              "a": "4"
+            },
+            {
+              "q": "Fill in the missing number: 8 - ___ = 5.",
+              "a": "3"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "At a Houston park, 3 birds sit in a tree. 4 more birds come. How many birds are there now?",
+              "a": "7 birds"
+            },
+            {
+              "q": "A Texas farmer has 8 carrots. A rabbit eats 3 carrots. How many are left?",
+              "a": "5 carrots"
+            },
+            {
+              "q": "Mia has 5 bluebonnets. She picks 2 more. How many flowers does she have?",
+              "a": "7 flowers"
+            },
+            {
+              "q": "A student has 10 stickers. The student gives away 4. How many stickers remain?",
+              "a": "6 stickers"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "There are 4 ducks in a pond. 3 more ducks come. Then 2 swim away. How many ducks are left?",
+              "a": "5 ducks"
+            },
+            {
+              "q": "A teacher has 9 pencils. She gives 3 to Sam and 2 to Mia. How many pencils does she have left?",
+              "a": "4 pencils"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS K.4",
+      "title": "Coin Treasure Cove - Practice",
+      "objective": "I can name pennies, nickels, dimes, and quarters.",
+      "warmup": "Example: Which coin is usually copper-colored? Solution: A penny.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "Name the coin that is usually copper-colored.",
+              "a": "Penny"
+            },
+            {
+              "q": "Name the coin worth 5 cents.",
+              "a": "Nickel"
+            },
+            {
+              "q": "Name the small silver-colored coin worth 10 cents.",
+              "a": "Dime"
+            },
+            {
+              "q": "Name the silver-colored coin that is bigger than a dime and a nickel.",
+              "a": "Quarter"
+            },
+            {
+              "q": "Which coin is worth 1 cent?",
+              "a": "Penny"
+            },
+            {
+              "q": "Which coin is worth more: a nickel or a dime?",
+              "a": "Dime"
+            },
+            {
+              "q": "Which coin is usually smaller: a dime or a nickel?",
+              "a": "Dime"
+            },
+            {
+              "q": "Count the coins: 3 pennies and 2 nickels. How many coins are there?",
+              "a": "5 coins"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "At a Houston store, Ben finds a copper-colored coin. What coin is it most likely to be?",
+              "a": "Penny"
+            },
+            {
+              "q": "A Texas student has a small silver-colored coin worth 10 cents. What is its name?",
+              "a": "Dime"
+            },
+            {
+              "q": "Mia puts 4 pennies and 3 nickels in a jar. How many coins are in the jar?",
+              "a": "7 coins"
+            },
+            {
+              "q": "At a Texas fair, Sam finds 2 quarters and 1 dime. How many coins does Sam find?",
+              "a": "3 coins"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "Name all four coins we learned. Start with the penny.",
+              "a": "Penny, nickel, dime, quarter"
+            },
+            {
+              "q": "I am a silver-colored coin. I am smaller than a nickel but worth more than a nickel. What coin am I?",
+              "a": "Dime"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS K.6",
+      "title": "Shape Safari - Practice",
+      "objective": "I can name flat and solid shapes and tell about their sides and corners.",
+      "warmup": "Example: A flat shape has 3 straight sides and 3 corners. Solution: It is a triangle.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "What flat shape is round with no straight sides?",
+              "a": "Circle"
+            },
+            {
+              "q": "What flat shape has 3 straight sides?",
+              "a": "Triangle"
+            },
+            {
+              "q": "What flat shape has 4 equal sides and 4 corners?",
+              "a": "Square"
+            },
+            {
+              "q": "What flat shape has 4 sides and 4 square corners?",
+              "a": "Rectangle"
+            },
+            {
+              "q": "What solid shape looks like a ball?",
+              "a": "Sphere"
+            },
+            {
+              "q": "What solid shape looks like a number die?",
+              "a": "Cube"
+            },
+            {
+              "q": "What solid shape looks like a soup can?",
+              "a": "Cylinder"
+            },
+            {
+              "q": "What solid shape has a round base and a pointed tip?",
+              "a": "Cone"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "A Texas road sign has 3 straight sides. What shape is the sign?",
+              "a": "Triangle"
+            },
+            {
+              "q": "A Houston child plays with a ball. What solid shape is the ball?",
+              "a": "Sphere"
+            },
+            {
+              "q": "A student has a square tile. How many corners does it have?",
+              "a": "4 corners"
+            },
+            {
+              "q": "At a Texas party, Sam wears a pointed party hat with a round base. What solid shape is the hat?",
+              "a": "Cone"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "A triangle has 3 corners. A square has 4 corners. Which has more corners, and how many more?",
+              "a": "Square; 1 more corner"
+            },
+            {
+              "q": "Name two solid shapes that have a flat round face.",
+              "a": "Cone and cylinder"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS K.7",
+      "title": "Measurement Mountain - Practice",
+      "objective": "I can compare how long, tall, heavy, or full things are.",
+      "warmup": "Example: A pencil is 6 blocks long. A crayon is 3 of the same blocks long. Solution: The pencil is longer.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "A red ribbon is 8 blocks long. A blue ribbon is 5 of the same blocks long. Which is longer?",
+              "a": "Red ribbon"
+            },
+            {
+              "q": "A pencil is 7 blocks long. An eraser is 2 of the same blocks long. Which is shorter?",
+              "a": "Eraser"
+            },
+            {
+              "q": "A tree is 9 blocks tall. A plant is 4 of the same blocks tall. Which is taller?",
+              "a": "Tree"
+            },
+            {
+              "q": "A chair is 5 blocks tall. A table is 8 of the same blocks tall. Which is shorter?",
+              "a": "Chair"
+            },
+            {
+              "q": "A balance scale shows a rock side down and a feather side up. Which is heavier?",
+              "a": "Rock"
+            },
+            {
+              "q": "A balance scale shows a book side down and a pencil side up. Which is lighter?",
+              "a": "Pencil"
+            },
+            {
+              "q": "A big bucket holds 10 cups of water. A small bucket holds 4 cups. Which holds more?",
+              "a": "Big bucket"
+            },
+            {
+              "q": "A cup holds 3 scoops of water. A jar holds 8 of the same scoops. Which holds less?",
+              "a": "Cup"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "At a Houston park, a tall tree is 12 blocks high. A small tree is 6 of the same blocks high. Which tree is taller?",
+              "a": "The 12-block tree"
+            },
+            {
+              "q": "A Texas farmer puts a pumpkin and an apple on a balance scale. The pumpkin side goes down. Which is heavier?",
+              "a": "Pumpkin"
+            },
+            {
+              "q": "Mia has a ribbon that is 7 blocks long. Sam has a ribbon that is 9 of the same blocks long. Whose ribbon is longer?",
+              "a": "Sam's ribbon"
+            },
+            {
+              "q": "At a Texas picnic, a big jug holds 10 cups of lemonade. A small jug holds 5 cups. Which jug holds less?",
+              "a": "Small jug"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "Three sticks are 3, 6, and 9 equal blocks long. Put their lengths in order from shortest to longest.",
+              "a": "3, 6, 9 blocks"
+            },
+            {
+              "q": "A red box holds 5 blocks. A blue box holds 8 blocks. A green box holds 3 blocks. Which box holds the most, and which holds the least?",
+              "a": "Blue holds the most; green holds the least"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS K.8-K.9",
+      "title": "Data and Money Town - Practice",
+      "objective": "I can sort things, read picture graphs, and learn about earning, spending, and saving money.",
+      "warmup": "Example: A picture graph shows cats: 3 and dogs: 5. Solution: Dogs have more because 5 is greater than 3.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "Sort the fruit by kind: apple, banana, apple, banana, apple. How many apples are there?",
+              "a": "3 apples"
+            },
+            {
+              "q": "A picture graph shows stars: 4 and hearts: 2. Which has more?",
+              "a": "Stars"
+            },
+            {
+              "q": "A class graph shows cats: 5 and dogs: 3. How many pets are there in all?",
+              "a": "8 pets"
+            },
+            {
+              "q": "A picture graph uses 1 star for 1 vote. There are 6 stars. How many votes are shown?",
+              "a": "6 votes"
+            },
+            {
+              "q": "Which is a need: clean water or an extra toy?",
+              "a": "Clean water"
+            },
+            {
+              "q": "Which is a want: food for dinner or a video game?",
+              "a": "Video game"
+            },
+            {
+              "q": "What do we call money people get from working?",
+              "a": "Income"
+            },
+            {
+              "q": "What does saving money mean?",
+              "a": "Keeping money for later"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "A Houston class sorts toy animals. Dogs: 4. Cats: 3. How many toy animals are there?",
+              "a": "7 animals"
+            },
+            {
+              "q": "At a Texas school, students vote for fruit. Apples: 5. Bananas: 3. Which fruit gets more votes?",
+              "a": "Apples"
+            },
+            {
+              "q": "A Texas farmer earns 8 dollars. The farmer spends 3 dollars. How many dollars are left?",
+              "a": "5 dollars"
+            },
+            {
+              "q": "Mia has 6 dollars. She saves 4 dollars. How many dollars can she spend?",
+              "a": "2 dollars"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "A picture graph shows dogs: 4, cats: 3, and fish: 2. How many pets are there in all? Which group has the fewest?",
+              "a": "9 pets; fish have the fewest"
+            },
+            {
+              "q": "Sam earns 10 dollars. He spends 4 dollars, saves 3 dollars, and gives 2 dollars to help animals. How many dollars are left?",
+              "a": "1 dollar"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

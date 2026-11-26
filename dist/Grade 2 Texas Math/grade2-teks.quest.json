@@ -1,0 +1,1265 @@
+{
+  "title": "Texas Math Quest: Grade 2",
+  "subtitle": "9 Amazing Math Worlds, 72 Challenges, and One Friendly Final Boss! Master the Texas Grade 2 TEKS!",
+  "hero": "🦸",
+  "theme": {
+    "primary": "#0b5394",
+    "accent": "#ffb300"
+  },
+  "shuffle": true,
+  "pages": [
+    {
+      "type": "lesson",
+      "title": "World 1: Number Kingdom",
+      "icon": "🏰",
+      "desc": "TEKS 2.2A-F Number Sense and Place Value",
+      "slides": [
+        {
+          "title": "Welcome to Number Kingdom!",
+          "media": "🏰",
+          "text": "Numbers are made of **thousands, hundreds, tens, and ones**!\n\nLook at **1,142**:\n1 thousand = 1,000\n1 hundred = 100\n4 tens = 40\n2 ones = 2\n\n**Expanded form:**\n1,000 + 100 + 40 + 2\n\nYou can build numbers all the way to **1,200**!\n\nDraw base-ten blocks to show your number."
+        },
+        {
+          "title": "Three Ways to Write Numbers",
+          "media": "✏️",
+          "text": "A number can be written in three ways.\n\n**Standard form:** 825\n**Word form:** eight hundred twenty-five\n**Expanded form:** 800 + 20 + 5\n\nYou can also break apart numbers in different ways.\n\n325 = 3 hundreds + 2 tens + 5 ones\n325 = 2 hundreds + 12 tens + 5 ones\n\nBoth ways make the same number!"
+        },
+        {
+          "title": "Compare and Order!",
+          "media": "🐊",
+          "text": "Compare numbers using place value.\n\n**>** means greater than.\n**<** means less than.\n**=** means equal to.\n\nExample:\n726 > 672\n\nCompare the hundreds first, then the tens and ones.\n\nTo order numbers, start with the smallest or largest number.\n\nYou can also find numbers that are greater or less than a given number."
+        },
+        {
+          "title": "Number Line Adventure",
+          "media": "🚂",
+          "text": "A **number line** helps us find and compare numbers.\n\nImagine a line marked:\n200, 300, 400, 500, 600\n\nThe number 450 belongs halfway between 400 and 500.\n\nMove right for greater numbers.\nMove left for smaller numbers.\n\n**10 more than 346 = 356**\n**100 less than 846 = 746**\n\nNumber Hero Tip: Each jump must match the number line scale!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 1: Number Castle",
+      "icon": "🔢",
+      "desc": "TEKS 2.2A-F Compose, decompose, represent, compare, order, and locate numbers to 1,200",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "A Texas school has 1 thousand, 1 hundred, 4 tens, and 2 ones in reward points. What number is this?",
+          "media": "🏫",
+          "options": [
+            "1,142",
+            "1,124",
+            "1,412",
+            "1,104"
+          ],
+          "answer": 0,
+          "explain": "1,000 + 100 + 40 + 2 = 1,142."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which is the expanded form of 706?",
+          "media": "🧱",
+          "options": [
+            "700 + 60",
+            "700 + 6",
+            "70 + 6",
+            "600 + 70"
+          ],
+          "answer": 1,
+          "explain": "706 has 7 hundreds, 0 tens, and 6 ones."
+        },
+        {
+          "type": "mc",
+          "prompt": "An Astros fan has 963 baseball cards. What number is 100 more than 963?",
+          "media": "⚾",
+          "options": [
+            "973",
+            "863",
+            "1,063",
+            "1,163"
+          ],
+          "answer": 2,
+          "explain": "963 + 100 = 1,063."
+        },
+        {
+          "type": "mc",
+          "prompt": "A number line has equally spaced marks labeled 600, 650, and 700. What number is at the middle mark?",
+          "media": "📏",
+          "options": [
+            "625",
+            "675",
+            "750",
+            "650"
+          ],
+          "answer": 3,
+          "explain": "650 is halfway between 600 and 700."
+        },
+        {
+          "type": "tf",
+          "prompt": "809 is greater than 890.",
+          "media": "🐊",
+          "answer": false,
+          "explain": "809 < 890 because 0 tens is less than 9 tens when both numbers have 8 hundreds."
+        },
+        {
+          "type": "input",
+          "prompt": "Write one thousand one hundred nineteen in standard form.",
+          "media": "✏️",
+          "answer": "1119|1,119",
+          "explain": "One thousand one hundred nineteen is 1,119."
+        },
+        {
+          "type": "order",
+          "prompt": "Put these numbers in order from least to greatest.",
+          "media": "📊",
+          "items": [
+            "998",
+            "1,002",
+            "1,102",
+            "1,120"
+          ],
+          "explain": "998 is less than 1,000. The other numbers are compared using their hundreds, tens, and ones."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each number form to its standard form.",
+          "media": "🔍",
+          "pairs": [
+            [
+              "600 + 20 + 7",
+              "627"
+            ],
+            [
+              "Nine hundred five",
+              "905"
+            ],
+            [
+              "1,000 + 80 + 4",
+              "1,084"
+            ],
+            [
+              "One thousand one hundred",
+              "1,100"
+            ]
+          ],
+          "explain": "Standard, word, and expanded forms can all represent the same number."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 2: Fraction Fiesta",
+      "icon": "🍕",
+      "desc": "TEKS 2.3A-D Equal Parts, Fractions, and Counting Beyond One Whole",
+      "slides": [
+        {
+          "title": "Let's Share Equally!",
+          "media": "🍕",
+          "text": "A fraction tells us about **equal parts** of a whole.\n\nCut a pizza into 2 equal pieces.\nEach piece is **one-half**.\n\nCut another pizza into 4 equal pieces.\nEach piece is **one-fourth**.\n\nCut a pizza into 8 equal pieces.\nEach piece is **one-eighth**.\n\nAll pieces must be equal in size to represent equal fractional parts!"
+        },
+        {
+          "title": "More Parts, Smaller Pieces!",
+          "media": "🧩",
+          "text": "Imagine three identical chocolate bars.\n\nBar 1 is divided into **2 equal parts**.\nBar 2 is divided into **4 equal parts**.\nBar 3 is divided into **8 equal parts**.\n\nOne-half is bigger than one-fourth.\nOne-fourth is bigger than one-eighth.\n\n**More equal parts make smaller pieces!**\n\nThe whole must be the same size when comparing."
+        },
+        {
+          "title": "Count Beyond One Whole",
+          "media": "🧁",
+          "text": "Fractions can count past one whole!\n\nOne whole pizza has **4 fourths**.\n\nCount:\nOne fourth\nTwo fourths\nThree fourths\nFour fourths = one whole\nFive fourths\nSix fourths\n\n**Six fourths = one whole and two fourths.**\n\nEight eighths also make one whole."
+        },
+        {
+          "title": "Equal or Not Equal?",
+          "media": "🔎",
+          "text": "Not every shape is divided into equal parts!\n\nImagine a rectangle cut into two pieces.\n\nIf the pieces are the same size, they can be called **halves**.\n\nIf one piece is much larger, they are **not halves**.\n\nA shape can be divided into equal fourths in different ways.\n\nFraction Hero Tip: Always check that the parts have equal size!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 2: Fraction Party",
+      "icon": "🍰",
+      "desc": "TEKS 2.3A-D Identify halves, fourths, eighths, equal parts, and fractional counts beyond one whole",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "A round cake is cut into 4 equal pieces. What is each piece called?",
+          "media": "🎂",
+          "options": [
+            "One-fourth",
+            "One-half",
+            "One-eighth",
+            "One whole"
+          ],
+          "answer": 0,
+          "explain": "Four equal pieces each represent one-fourth of the whole cake."
+        },
+        {
+          "type": "mc",
+          "prompt": "Two identical pizzas are cut into 4 and 8 equal slices. Which pizza has smaller slices?",
+          "media": "🍕",
+          "options": [
+            "The pizza with 4 slices",
+            "The pizza with 8 slices",
+            "Both have larger slices",
+            "Both have the same slice size"
+          ],
+          "answer": 1,
+          "explain": "Dividing the same-size pizza into more equal parts makes each part smaller."
+        },
+        {
+          "type": "mc",
+          "prompt": "Liam has 2 whole chocolate bars and one extra fourth of an identical bar. How many fourths does he have in all?",
+          "media": "🍫",
+          "options": [
+            "5 fourths",
+            "8 fourths",
+            "9 fourths",
+            "10 fourths"
+          ],
+          "answer": 2,
+          "explain": "Each whole has 4 fourths. Two wholes have 8 fourths. One more fourth makes 9 fourths."
+        },
+        {
+          "type": "mc",
+          "prompt": "A rectangle is divided into 2 pieces. One piece is much bigger than the other. Which statement is correct?",
+          "media": "📐",
+          "options": [
+            "Both pieces are halves",
+            "Each piece is one-fourth",
+            "The whole has disappeared",
+            "The pieces are not halves"
+          ],
+          "answer": 3,
+          "explain": "Halves must be two equal-size parts of the same whole."
+        },
+        {
+          "type": "tf",
+          "prompt": "Four eighths make one whole.",
+          "media": "🧩",
+          "answer": false,
+          "explain": "Eight eighths make one whole. Four eighths make one-half."
+        },
+        {
+          "type": "input",
+          "prompt": "How many eighths make exactly one whole?",
+          "media": "🍕",
+          "answer": "8|eight",
+          "explain": "Eight equal eighth-size parts make one whole."
+        },
+        {
+          "type": "order",
+          "prompt": "Put these equal parts of the same-size whole in order from smallest to largest.",
+          "media": "📊",
+          "items": [
+            "One-eighth",
+            "One-fourth",
+            "One-half",
+            "One whole"
+          ],
+          "explain": "More equal pieces mean smaller parts. One-eighth is smallest, and one whole is largest."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each description to the correct name.",
+          "media": "🔗",
+          "pairs": [
+            [
+              "2 equal parts",
+              "Halves"
+            ],
+            [
+              "4 equal parts",
+              "Fourths"
+            ],
+            [
+              "8 equal parts",
+              "Eighths"
+            ],
+            [
+              "2 unequal parts",
+              "Not halves"
+            ]
+          ],
+          "explain": "Halves, fourths, and eighths must be equal parts of a whole."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 3: Addition Adventure",
+      "icon": "🌋",
+      "desc": "TEKS 2.4A-D Addition, Subtraction, Mental Math, and Word Problems",
+      "slides": [
+        {
+          "title": "Addition Superpowers!",
+          "media": "➕",
+          "text": "Addition joins numbers together.\n\nPractice facts up to **20**.\n\n8 + 7 = 15\n9 + 6 = 15\n12 + 5 = 17\n\nUse **make 10** to help!\n\n8 + 7 = 8 + 2 + 5 = 15\n\nYou can add up to **four two-digit numbers**.\n\nAdd tens and ones carefully."
+        },
+        {
+          "title": "Subtraction Rescue!",
+          "media": "➖",
+          "text": "Subtraction means taking away or finding the difference.\n\n**15 - 7 = 8**\n\nTry a bigger number:\n**63 - 28**\n\n63 - 20 = 43\n43 - 8 = **35**\n\nUse place value, drawings, counting back, or an algorithm.\n\nRemember: Addition can help check subtraction!"
+        },
+        {
+          "title": "Big Number Builders",
+          "media": "🏗️",
+          "text": "Solve addition and subtraction problems within **1,000**.\n\nExample:\n346 + 125 = **471**\n\nBreak numbers into hundreds, tens, and ones.\n\nAdd or subtract each place value.\n\nSometimes you need to regroup.\n\nAlways check if your answer makes sense!"
+        },
+        {
+          "title": "Texas Story Problem Quest",
+          "media": "🤠",
+          "text": "A Texas school has 250 pencils.\nIt buys 125 more pencils.\nStudents use 80 pencils.\n\nStep 1: 250 + 125 = 375\nStep 2: 375 - 80 = **295**\n\nYou can also create a story for an equation.\n\nFor **24 + 13 = 37**, imagine 24 bluebonnets and 13 roses.\n\nSolve step by step and explain your answer!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 3: Operation Heroes",
+      "icon": "⚔️",
+      "desc": "TEKS 2.4A-D Recall facts, add four two-digit numbers, subtract, and solve problems within 1,000",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "What is 9 + 8?",
+          "media": "➕",
+          "options": [
+            "17",
+            "16",
+            "18",
+            "15"
+          ],
+          "answer": 0,
+          "explain": "9 + 8 = 17. Make 10 by adding 1 to 9, then add the remaining 7."
+        },
+        {
+          "type": "mc",
+          "prompt": "A class has 73 stickers. Students give away 28 stickers. How many remain?",
+          "media": "⭐",
+          "options": [
+            "55",
+            "45",
+            "35",
+            "51"
+          ],
+          "answer": 1,
+          "explain": "73 - 28 = 45."
+        },
+        {
+          "type": "mc",
+          "prompt": "Four groups collect 14, 23, 31, and 12 cans. How many cans do they collect altogether?",
+          "media": "🥫",
+          "options": [
+            "70",
+            "75",
+            "80",
+            "90"
+          ],
+          "answer": 2,
+          "explain": "14 + 23 + 31 + 12 = 80."
+        },
+        {
+          "type": "mc",
+          "prompt": "A Texas library has 400 books. It lends out 167 books and receives 250 new books. How many books does it have now?",
+          "media": "📚",
+          "options": [
+            "383",
+            "583",
+            "493",
+            "483"
+          ],
+          "answer": 3,
+          "explain": "400 - 167 = 233. Then 233 + 250 = 483."
+        },
+        {
+          "type": "tf",
+          "prompt": "19 - 7 = 12.",
+          "media": "✅",
+          "answer": true,
+          "explain": "19 - 7 = 12 because 12 + 7 = 19."
+        },
+        {
+          "type": "input",
+          "prompt": "What is 368 + 245?",
+          "media": "✏️",
+          "answer": "613",
+          "explain": "368 + 245 = 613. Regroup the ones and tens."
+        },
+        {
+          "type": "order",
+          "prompt": "Put these math expressions in order from smallest answer to largest answer.",
+          "media": "📈",
+          "items": [
+            "27 + 14",
+            "90 - 40",
+            "36 + 25",
+            "82 - 11"
+          ],
+          "explain": "The answers are 41, 50, 61, and 71."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each math problem to its answer.",
+          "media": "🎯",
+          "pairs": [
+            [
+              "18 - 9",
+              "9"
+            ],
+            [
+              "26 + 17",
+              "43"
+            ],
+            [
+              "80 - 35",
+              "45"
+            ],
+            [
+              "14 + 28",
+              "42"
+            ]
+          ],
+          "explain": "Use place value and basic addition and subtraction facts."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 4: Coin Treasure Cove",
+      "icon": "💰",
+      "desc": "TEKS 2.5A-B Coin Values, Counting Money, and Money Notation",
+      "slides": [
+        {
+          "title": "Meet the Coins!",
+          "media": "🪙",
+          "text": "Coins have different values.\n\n**Penny = 1 cent**\n**Nickel = 5 cents**\n**Dime = 10 cents**\n**Quarter = 25 cents**\n\nTwo quarters = 50 cents.\nFour quarters = 100 cents.\n\n**100 cents = 1 dollar.**\n\nCount coins carefully to discover your treasure!"
+        },
+        {
+          "title": "Count Your Treasure!",
+          "media": "🏴‍☠️",
+          "text": "Count larger-value coins first.\n\nExample:\n2 quarters = 50 cents\n1 dime = 10 cents\n3 pennies = 3 cents\n\nTotal = **63 cents**.\n\nTry skip counting by 25s, 10s, and 5s.\n\nRemember to add pennies at the end!"
+        },
+        {
+          "title": "Money Symbols",
+          "media": "💵",
+          "text": "We write money using special symbols.\n\n**¢** means cents.\n**$** means dollars.\n\n25 cents can be written:\n**25¢** or **$0.25**\n\n75 cents can be written:\n**75¢** or **$0.75**\n\nA decimal point separates dollars and cents.\n\n**$1.00 = 100¢**"
+        },
+        {
+          "title": "Shopping at H-E-B!",
+          "media": "🛒",
+          "text": "You have:\n1 quarter = 25¢\n2 dimes = 20¢\n1 nickel = 5¢\n\nTotal = **50¢**.\n\nA pencil costs 35¢.\n\n50¢ - 35¢ = **15¢** left.\n\nMoney Hero Tip: Count the coins, write the total, and check your answer!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 4: Coin Collector",
+      "icon": "🪙",
+      "desc": "TEKS 2.5A-B Determine coin values up to $1 and use cents, dollars, and decimal notation",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "You have 3 dimes and 2 nickels. How much money do you have?",
+          "media": "💰",
+          "options": [
+            "40¢",
+            "35¢",
+            "50¢",
+            "25¢"
+          ],
+          "answer": 0,
+          "explain": "Three dimes are 30 cents. Two nickels are 10 cents. The total is 40 cents."
+        },
+        {
+          "type": "mc",
+          "prompt": "You find 2 quarters, 1 dime, and 2 pennies. What is the total value?",
+          "media": "🪙",
+          "options": [
+            "52¢",
+            "62¢",
+            "72¢",
+            "61¢"
+          ],
+          "answer": 1,
+          "explain": "25 + 25 + 10 + 1 + 1 = 62 cents."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which is another way to write 75¢?",
+          "media": "✏️",
+          "options": [
+            "$7.50",
+            "$75.00",
+            "$0.75",
+            "$0.07"
+          ],
+          "answer": 2,
+          "explain": "75 cents is 75¢ or $0.75."
+        },
+        {
+          "type": "mc",
+          "prompt": "A snack costs 85¢. Which collection of coins has exactly enough money?",
+          "media": "🍎",
+          "options": [
+            "2 quarters and 2 dimes",
+            "3 quarters and 2 nickels and 1 penny",
+            "2 quarters and 3 nickels",
+            "3 quarters and 1 dime"
+          ],
+          "answer": 3,
+          "explain": "Three quarters equal 75 cents. One dime adds 10 cents. Total = 85 cents."
+        },
+        {
+          "type": "tf",
+          "prompt": "One nickel is worth 10 cents.",
+          "media": "🪙",
+          "answer": false,
+          "explain": "A nickel is worth 5 cents. A dime is worth 10 cents."
+        },
+        {
+          "type": "input",
+          "prompt": "What is the total value in cents of 1 quarter, 3 dimes, and 4 pennies?",
+          "media": "💰",
+          "answer": "59|59¢|$0.59",
+          "explain": "25 + 30 + 4 = 59 cents."
+        },
+        {
+          "type": "order",
+          "prompt": "Put these coins in order from least value to greatest value.",
+          "media": "📊",
+          "items": [
+            "Penny",
+            "Nickel",
+            "Dime",
+            "Quarter"
+          ],
+          "explain": "Their values are 1 cent, 5 cents, 10 cents, and 25 cents."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each coin to its value.",
+          "media": "🔗",
+          "pairs": [
+            [
+              "Penny",
+              "1¢"
+            ],
+            [
+              "Nickel",
+              "5¢"
+            ],
+            [
+              "Dime",
+              "10¢"
+            ],
+            [
+              "Quarter",
+              "25¢"
+            ]
+          ],
+          "explain": "Knowing coin values helps you count collections of money."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 5: Equal Groups Ranch",
+      "icon": "🐴",
+      "desc": "TEKS 2.6A-B Equal Groups, Repeated Addition, and Equal Sharing",
+      "slides": [
+        {
+          "title": "Welcome to the Texas Ranch!",
+          "media": "🐴",
+          "text": "A rancher has **3 pens**.\nEach pen has **4 horses**.\n\nAll the pens have the same number of horses.\n\nThese are called **equal groups**.\n\n4 + 4 + 4 = **12 horses**.\n\nYou can count equal groups using repeated addition!\n\nDraw a picture to show the groups."
+        },
+        {
+          "title": "Build an Array!",
+          "media": "🧱",
+          "text": "An **array** arranges objects in equal rows and columns.\n\nImagine 3 rows with 5 stars in each row.\n\nRow 1: 5 stars\nRow 2: 5 stars\nRow 3: 5 stars\n\n5 + 5 + 5 = **15 stars**.\n\nArrays help us see equal groups.\n\nThis prepares us for multiplication!"
+        },
+        {
+          "title": "Sharing Equally",
+          "media": "🍪",
+          "text": "Imagine 12 cookies shared among 3 children.\n\nEach child gets the same number.\n\nGive one cookie to each child again and again.\n\nEach child receives **4 cookies**.\n\nWhen objects are shared into equal groups, we are preparing for **division**.\n\nCheck that nobody gets more than anyone else!"
+        },
+        {
+          "title": "Repeated Subtraction Rescue",
+          "media": "🐮",
+          "text": "A farmer has 15 carrots.\nThe farmer puts 5 carrots into each basket.\n\nStart with 15.\nTake away 5: 10 remain.\nTake away 5: 5 remain.\nTake away 5: 0 remain.\n\nWe made **3 baskets**.\n\nRepeated subtraction helps us find the number of equal groups.\n\nEqual Group Hero Tip: Use drawings, counters, arrays, and number sentences!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 5: Ranch Roundup",
+      "icon": "🤠",
+      "desc": "TEKS 2.6A-B Model multiplication using equal groups and division using equal sharing",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "A Texas ranch has 3 pens with 4 goats in each pen. How many goats are there altogether?",
+          "media": "🐐",
+          "options": [
+            "12",
+            "7",
+            "9",
+            "16"
+          ],
+          "answer": 0,
+          "explain": "4 + 4 + 4 = 12 goats."
+        },
+        {
+          "type": "mc",
+          "prompt": "A teacher shares 16 crayons equally among 4 students. How many crayons does each student get?",
+          "media": "🖍️",
+          "options": [
+            "3",
+            "4",
+            "6",
+            "8"
+          ],
+          "answer": 1,
+          "explain": "Make 4 equal groups from 16 crayons. Each group has 4 crayons."
+        },
+        {
+          "type": "mc",
+          "prompt": "An array has 5 rows with 2 dots in each row. How many dots are in the array?",
+          "media": "🧱",
+          "options": [
+            "7",
+            "8",
+            "10",
+            "12"
+          ],
+          "answer": 2,
+          "explain": "2 + 2 + 2 + 2 + 2 = 10 dots."
+        },
+        {
+          "type": "mc",
+          "prompt": "A baker has 18 cupcakes. She places them equally into 3 boxes. How many cupcakes go in each box?",
+          "media": "🧁",
+          "options": [
+            "3",
+            "5",
+            "9",
+            "6"
+          ],
+          "answer": 3,
+          "explain": "18 cupcakes shared among 3 equal groups gives 6 cupcakes in each box."
+        },
+        {
+          "type": "tf",
+          "prompt": "Four equal groups of 3 objects can be represented by 3 + 3 + 3 + 3.",
+          "media": "✅",
+          "answer": true,
+          "explain": "There are 4 groups, and each group has 3 objects."
+        },
+        {
+          "type": "input",
+          "prompt": "There are 3 bags with 5 apples in each bag. How many apples are there in all?",
+          "media": "🍎",
+          "answer": "15",
+          "explain": "5 + 5 + 5 = 15 apples."
+        },
+        {
+          "type": "order",
+          "prompt": "Put these equal-group situations in order from least total objects to greatest total objects.",
+          "media": "📊",
+          "items": [
+            "2 groups of 2",
+            "3 groups of 2",
+            "2 groups of 4",
+            "3 groups of 3"
+          ],
+          "explain": "The totals are 4, 6, 8, and 9 objects."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each equal-group situation to its result.",
+          "media": "🔗",
+          "pairs": [
+            [
+              "2 groups of 5",
+              "10 objects"
+            ],
+            [
+              "3 groups of 4",
+              "12 objects"
+            ],
+            [
+              "12 shared into 6 groups",
+              "2 in each"
+            ],
+            [
+              "20 shared into 4 groups",
+              "5 in each"
+            ]
+          ],
+          "explain": "Use repeated addition to join equal groups and equal sharing to separate a set."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 6: Pattern Planet",
+      "icon": "🚀",
+      "desc": "TEKS 2.7A-C Odd and Even Numbers, Place Value Patterns, and Unknown Numbers",
+      "slides": [
+        {
+          "title": "Odd and Even Aliens!",
+          "media": "👽",
+          "text": "Even numbers can be divided into **pairs** with none left over.\n\nExamples: 2, 4, 6, 8, 10.\n\nOdd numbers have **one left over** when paired.\n\nExamples: 1, 3, 5, 7, 9.\n\nTry making pairs with 17 counters.\n\nYou will have 8 pairs and 1 extra counter.\n\nThat means **17 is odd**!\n\nPractice classifying numbers up to 40."
+        },
+        {
+          "title": "Jump by Tens and Hundreds!",
+          "media": "🔟",
+          "text": "Use place value to jump forward or backward.\n\nStart with **572**.\n\n10 more = 582\n10 less = 562\n100 more = 672\n100 less = 472\n\nThe value of a digit changes when you add or subtract a ten or a hundred.\n\nYou can use a hundreds chart or number line!"
+        },
+        {
+          "title": "Find the Missing Number!",
+          "media": "❓",
+          "text": "Sometimes an equation has a missing number.\n\n**15 + ? = 23**\nThe missing number is 8.\n\n**? - 12 = 18**\nThe missing number is 30.\n\n**40 - ? = 15**\nThe missing number is 25.\n\nThe unknown can be at the beginning, middle, or end.\n\nUse addition and subtraction to check!"
+        },
+        {
+          "title": "Pattern Machine",
+          "media": "🤖",
+          "text": "Number patterns follow rules.\n\nCount by 10s:\n145, 155, 165, 175\n\nCount backward by 100s:\n950, 850, 750, 650\n\nYou can make a pattern table.\n\nInput 20 becomes 30.\nInput 40 becomes 50.\nInput 60 becomes 70.\n\nThe rule is **add 10**.\n\nPattern Hero Tip: Discover the rule before finding the missing number!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 6: Robot Pattern Lab",
+      "icon": "🤖",
+      "desc": "TEKS 2.7A-C Identify odd and even numbers, find 10 or 100 more or less, and solve equations",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "Which number is even?",
+          "media": "🔢",
+          "options": [
+            "24",
+            "17",
+            "31",
+            "39"
+          ],
+          "answer": 0,
+          "explain": "24 can be divided into 12 pairs with nothing left over."
+        },
+        {
+          "type": "mc",
+          "prompt": "What number is 10 less than 605?",
+          "media": "🔟",
+          "options": [
+            "505",
+            "595",
+            "615",
+            "695"
+          ],
+          "answer": 1,
+          "explain": "605 - 10 = 595."
+        },
+        {
+          "type": "mc",
+          "prompt": "A Texas museum has 1,095 visitors. What number is 100 more than 1,095?",
+          "media": "🏛️",
+          "options": [
+            "1,005",
+            "1,105",
+            "1,195",
+            "995"
+          ],
+          "answer": 2,
+          "explain": "1,095 + 100 = 1,195."
+        },
+        {
+          "type": "mc",
+          "prompt": "Find the missing number: ? + 37 = 85.",
+          "media": "❓",
+          "options": [
+            "38",
+            "42",
+            "58",
+            "48"
+          ],
+          "answer": 3,
+          "explain": "85 - 37 = 48, so 48 + 37 = 85."
+        },
+        {
+          "type": "tf",
+          "prompt": "37 is an odd number.",
+          "media": "🔍",
+          "answer": true,
+          "explain": "37 makes 18 pairs with 1 left over."
+        },
+        {
+          "type": "input",
+          "prompt": "Find the missing number: 800 - ? = 365.",
+          "media": "✏️",
+          "answer": "435",
+          "explain": "800 - 365 = 435. Check: 800 - 435 = 365."
+        },
+        {
+          "type": "order",
+          "prompt": "Put these numbers in the correct order for a pattern that adds 10 each time.",
+          "media": "📈",
+          "items": [
+            "195",
+            "205",
+            "215",
+            "225"
+          ],
+          "explain": "Each number is 10 greater than the number before it."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each number pattern rule to its result.",
+          "media": "🎯",
+          "pairs": [
+            [
+              "10 more than 480",
+              "490"
+            ],
+            [
+              "100 less than 780",
+              "680"
+            ],
+            [
+              "10 less than 1,002",
+              "992"
+            ],
+            [
+              "100 more than 987",
+              "1,087"
+            ]
+          ],
+          "explain": "Use the values of the hundreds, tens, and ones to find each answer."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 7: Shape Safari",
+      "icon": "🔷",
+      "desc": "TEKS 2.8A-E Two-Dimensional Shapes, Three-Dimensional Solids, and Shape Composition",
+      "slides": [
+        {
+          "title": "Meet the Flat Shapes!",
+          "media": "🔺",
+          "text": "A **2D shape** is flat.\n\nTriangles have 3 sides and 3 vertices.\nQuadrilaterals have 4 sides and 4 vertices.\nPentagons have 5 sides.\nHexagons have 6 sides.\nOctagons have 8 sides.\nDecagons have 10 sides.\n\nA polygon has straight sides.\n\nYou can count the sides and vertices of polygons with up to **12 sides**!"
+        },
+        {
+          "title": "The 3D Shape Zoo",
+          "media": "🧊",
+          "text": "A **3D solid** takes up space.\n\n**Cube:** 6 square faces\n**Rectangular prism:** rectangular faces\n**Triangular prism:** 2 triangular bases\n**Cylinder:** 2 circular bases\n**Cone:** 1 circular base and a point\n**Sphere:** a curved surface with no flat faces\n\nUse words like faces, edges, vertices, and bases to describe solids.\n\nA cube is a special rectangular prism!"
+        },
+        {
+          "title": "Build New Shapes!",
+          "media": "🧩",
+          "text": "You can join shapes to make new shapes.\n\nJoin two equal squares side by side.\nYou can make a larger rectangle.\n\nJoin two matching right triangles along their longest sides.\nYou can make a rectangle when the triangles fit together correctly.\n\nCombine cubes to build a larger solid.\n\nThis is called **composing shapes**!"
+        },
+        {
+          "title": "Shape Cutting Challenge",
+          "media": "✂️",
+          "text": "You can also break one shape into smaller shapes.\n\nCut a square from one corner of a rectangle.\n\nDivide a rectangle along a diagonal.\nYou get **2 triangles**.\n\nDivide a rectangle into 4 equal smaller rectangles.\n\nThis is called **decomposing shapes**.\n\nShape Hero Tip: Count sides, vertices, faces, and edges to identify shapes!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 7: Shape Explorer",
+      "icon": "📐",
+      "desc": "TEKS 2.8A-E Create and classify polygons and solids, and compose and decompose shapes",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "A polygon has 6 straight sides and 6 vertices. What is its name?",
+          "media": "🔷",
+          "options": [
+            "Hexagon",
+            "Pentagon",
+            "Triangle",
+            "Octagon"
+          ],
+          "answer": 0,
+          "explain": "A hexagon has 6 sides and 6 vertices."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which 3D solid has 2 triangular bases and 3 rectangular faces?",
+          "media": "📦",
+          "options": [
+            "Cube",
+            "Triangular prism",
+            "Cylinder",
+            "Cone"
+          ],
+          "answer": 1,
+          "explain": "A triangular prism has two triangular bases and three rectangular side faces."
+        },
+        {
+          "type": "mc",
+          "prompt": "A rectangle is divided along one diagonal. What shapes are formed?",
+          "media": "✂️",
+          "options": [
+            "2 circles",
+            "2 squares",
+            "2 triangles",
+            "2 pentagons"
+          ],
+          "answer": 2,
+          "explain": "A diagonal from one corner to the opposite corner divides a rectangle into two triangles."
+        },
+        {
+          "type": "mc",
+          "prompt": "A polygon has 12 sides and 12 vertices. Which name describes it?",
+          "media": "🔷",
+          "options": [
+            "Hexagon",
+            "Octagon",
+            "Decagon",
+            "Dodecagon"
+          ],
+          "answer": 3,
+          "explain": "A 12-sided polygon is called a dodecagon."
+        },
+        {
+          "type": "tf",
+          "prompt": "A cube is a special type of rectangular prism.",
+          "media": "🧊",
+          "answer": true,
+          "explain": "A cube is a rectangular prism with six equal square faces."
+        },
+        {
+          "type": "input",
+          "prompt": "Draw a polygon with 11 straight sides. How many vertices should it have?",
+          "media": "✏️",
+          "answer": "11",
+          "explain": "A polygon with 11 sides has 11 vertices."
+        },
+        {
+          "type": "order",
+          "prompt": "Put these polygons in order from fewest sides to most sides.",
+          "media": "📊",
+          "items": [
+            "Triangle",
+            "Pentagon",
+            "Octagon",
+            "Decagon"
+          ],
+          "explain": "These polygons have 3, 5, 8, and 10 sides."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each solid to its correct description.",
+          "media": "🔗",
+          "pairs": [
+            [
+              "Cone",
+              "1 circular base and a point"
+            ],
+            [
+              "Cylinder",
+              "2 circular bases"
+            ],
+            [
+              "Sphere",
+              "No flat faces"
+            ],
+            [
+              "Cube",
+              "6 square faces"
+            ]
+          ],
+          "explain": "Classify 3D solids by their faces, bases, edges, vertices, and curved surfaces."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 8: Measurement Mountain",
+      "icon": "⛰️",
+      "desc": "TEKS 2.9A-G Length, Distance, Area, Clocks, and Time",
+      "slides": [
+        {
+          "title": "Length Explorer!",
+          "media": "📏",
+          "text": "Length tells us how long something is.\n\nWe can measure using:\n**Inches** for pencils\n**Feet** for doors\n**Yards** for playgrounds\n**Centimeters** for small objects\n**Meters** for longer objects\n\nUse a ruler, yardstick, meter stick, or measuring tape.\n\nMeasure from the starting mark to the ending mark.\n\nMake a good estimate before measuring!"
+        },
+        {
+          "title": "Small Units, Big Counts!",
+          "media": "🔍",
+          "text": "The smaller the unit, the more units you need to measure the same length.\n\nExample:\nA ribbon is **1 foot long**.\nIt is also **12 inches long**.\n\nThe ribbon did not change length!\n\nOn a number line, distance can begin at any point.\n\nFrom 30 to 38 is **8 units**.\n\nCount the equal spaces, not just the marks!"
+        },
+        {
+          "title": "Area Square Challenge",
+          "media": "🧱",
+          "text": "**Area** measures the space inside a flat shape.\n\nCover a rectangle with equal unit squares.\n\nDo not leave gaps or make overlaps.\n\nImagine 3 rows with 4 square tiles in each row.\n\nCount:\n4 + 4 + 4 = **12 square units**.\n\nArea is measured in square units, such as square centimeters."
+        },
+        {
+          "title": "Clock Tower Adventure",
+          "media": "⏰",
+          "text": "Read clocks to the **nearest minute**.\n\nThe short hand shows the hour.\nThe long hand shows the minutes.\n\nA digital clock can show **7:24**.\n\n**a.m.** means after midnight and before noon.\n**p.m.** means after noon and before midnight.\n\nSchool may begin at 8:00 a.m.\nDinner may happen at 6:30 p.m.\n\nClock Hero Tip: Count minute marks carefully!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 8: Measurement Masters",
+      "icon": "⏱️",
+      "desc": "TEKS 2.9A-G Measure length and distance, count square units, and read time to the minute",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "A pencil starts at the 2-inch mark and ends at the 9-inch mark on a ruler. How long is the pencil?",
+          "media": "📏",
+          "options": [
+            "7 inches",
+            "9 inches",
+            "11 inches",
+            "2 inches"
+          ],
+          "answer": 0,
+          "explain": "9 - 2 = 7 inches. Length is the distance between the two marks."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which customary unit is most useful for measuring the length of a football field?",
+          "media": "🏈",
+          "options": [
+            "Inches",
+            "Yards",
+            "Cents",
+            "Minutes"
+          ],
+          "answer": 1,
+          "explain": "A football field is long, so yards are an appropriate unit."
+        },
+        {
+          "type": "mc",
+          "prompt": "A rectangular floor is covered by 3 rows of 4 square tiles with no gaps or overlaps. What is its area?",
+          "media": "🧱",
+          "options": [
+            "7 square units",
+            "10 square units",
+            "12 square units",
+            "14 square units"
+          ],
+          "answer": 2,
+          "explain": "4 + 4 + 4 = 12 square units."
+        },
+        {
+          "type": "mc",
+          "prompt": "A school activity starts at 8:47 a.m. It lasts 15 minutes. What time does it end?",
+          "media": "⏰",
+          "options": [
+            "8:52 a.m.",
+            "9:12 a.m.",
+            "8:57 a.m.",
+            "9:02 a.m."
+          ],
+          "answer": 3,
+          "explain": "13 minutes takes us to 9:00 a.m. Two more minutes makes 9:02 a.m."
+        },
+        {
+          "type": "tf",
+          "prompt": "When measuring the same object, smaller units mean fewer units are needed.",
+          "media": "📏",
+          "answer": false,
+          "explain": "Smaller units mean more units are needed. One foot is the same length as 12 inches."
+        },
+        {
+          "type": "input",
+          "prompt": "An analog clock has its minute hand on the 17th minute mark after 12 and its hour hand just past 3. The clock shows afternoon time. What is the time?",
+          "media": "🕒",
+          "answer": "3:17 p.m.|3:17 PM|3:17 pm",
+          "explain": "The minute hand shows 17 minutes after 3. Afternoon time is p.m."
+        },
+        {
+          "type": "order",
+          "prompt": "Put these lengths in order from shortest to longest.",
+          "media": "📏",
+          "items": [
+            "2 inches",
+            "5 inches",
+            "9 inches",
+            "12 inches"
+          ],
+          "explain": "All lengths use inches, so compare the numbers."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each object or distance to a useful measurement unit.",
+          "media": "🎯",
+          "pairs": [
+            [
+              "Pencil",
+              "Inches"
+            ],
+            [
+              "Door height",
+              "Feet"
+            ],
+            [
+              "Classroom width (metric)",
+              "Meters"
+            ],
+            [
+              "Football field",
+              "Yards"
+            ]
+          ],
+          "explain": "Choose measurement units that fit the size of the object or distance."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 9: Data and Money City",
+      "icon": "🏙️",
+      "desc": "TEKS 2.10A-D and 2.11A-F Data Analysis and Personal Financial Literacy",
+      "slides": [
+        {
+          "title": "Become a Data Detective!",
+          "media": "📊",
+          "text": "Data helps us answer questions!\n\nImagine a survey at a Texas school:\n\nDogs: 6 votes\nCats: 4 votes\nBirds: 3 votes\nFish: 2 votes\n\nA **bar graph** uses bars to show amounts.\n\nA **pictograph** uses pictures to show amounts.\n\nGraphs can have up to four or more categories, but in Grade 2 we practice organizing up to **4 categories**.\n\nAlways read the graph key and scale!"
+        },
+        {
+          "title": "Graph Detective Clues",
+          "media": "🔎",
+          "text": "A pictograph key might say:\n**1 star = 2 votes**.\n\nThree stars represent 6 votes.\n\nA bar graph can count by 1s, 2s, or 5s.\n\nUse graph data to add, subtract, and compare.\n\nExample:\nBluebonnets: 8\nSunflowers: 5\n\n8 - 5 = **3 more bluebonnet votes**.\n\nGraphs also help us make predictions, but predictions are not always certain."
+        },
+        {
+          "title": "Save, Spend, Borrow, and Lend",
+          "media": "🏦",
+          "text": "**Saving** means keeping money for later instead of spending it now.\n\nSaving $4 each week for 3 weeks makes **$12**.\n\nA **deposit** puts money into an account.\nA **withdrawal** takes money out.\n\n**Borrowing** means receiving something with a promise to return it or repay it.\n\n**Lending** means allowing someone else to borrow.\n\nResponsible borrowers plan to repay what they owe.\n\nBefore lending, think about the benefits and risks!"
+        },
+        {
+          "title": "Producers and Consumers",
+          "media": "🛒",
+          "text": "A **producer** makes or provides goods or services.\n\nA **consumer** buys or uses goods or services.\n\nA baker makes cupcakes.\nA customer buys cupcakes.\n\nThe baker is the producer.\nThe customer is the consumer.\n\nMaking a craft costs:\nPaper: $3\nRibbon: $2\nGlue: $1\n\n**Total production cost = $6**.\n\nMoney Hero Tip: Think before spending, saving, borrowing, or lending!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 9: Data and Dollar Detectives",
+      "icon": "💵",
+      "desc": "TEKS 2.10A-D and 2.11A-F Interpret graphs, solve data problems, save, borrow, lend, and calculate production costs",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "A pictograph shows 3 stars for the number of students who chose baseball. Each star represents 2 students. How many students chose baseball?",
+          "media": "⭐",
+          "options": [
+            "6",
+            "3",
+            "5",
+            "8"
+          ],
+          "answer": 0,
+          "explain": "Each star represents 2 students. Three stars represent 2 + 2 + 2 = 6 students."
+        },
+        {
+          "type": "mc",
+          "prompt": "A Texas flower survey shows bluebonnets: 8, daisies: 5, and sunflowers: 6. How many votes were collected in all?",
+          "media": "🌻",
+          "options": [
+            "17",
+            "19",
+            "20",
+            "21"
+          ],
+          "answer": 1,
+          "explain": "8 + 5 + 6 = 19 votes."
+        },
+        {
+          "type": "mc",
+          "prompt": "Lena has $14 in her savings account. She makes a deposit of $6. How much money is now in her account?",
+          "media": "🏦",
+          "options": [
+            "$8",
+            "$18",
+            "$20",
+            "$26"
+          ],
+          "answer": 2,
+          "explain": "A deposit adds money. $14 + $6 = $20."
+        },
+        {
+          "type": "mc",
+          "prompt": "A student makes a craft to sell at a school fair. Paper costs $4, ribbon costs $3, and glue costs $2. What is the total production cost?",
+          "media": "🎨",
+          "options": [
+            "$7",
+            "$8",
+            "$10",
+            "$9"
+          ],
+          "answer": 3,
+          "explain": "$4 + $3 + $2 = $9. Production cost is the money spent making the item."
+        },
+        {
+          "type": "tf",
+          "prompt": "Responsible borrowing means making a plan to return or repay what was borrowed.",
+          "media": "💳",
+          "answer": true,
+          "explain": "Responsible borrowers plan to repay on time. A lender should also think about the benefits and costs of lending."
+        },
+        {
+          "type": "input",
+          "prompt": "Noah saves $3 each week for 5 weeks. How many dollars will he save altogether?",
+          "media": "💰",
+          "answer": "15|$15",
+          "explain": "3 + 3 + 3 + 3 + 3 = $15."
+        },
+        {
+          "type": "order",
+          "prompt": "A bar graph shows cactus: 2 votes, boots: 4 votes, hats: 6 votes, and stars: 8 votes. Order the categories from fewest votes to most votes.",
+          "media": "📊",
+          "items": [
+            "Cactus",
+            "Boots",
+            "Hats",
+            "Stars"
+          ],
+          "explain": "The vote counts from least to greatest are 2, 4, 6, and 8."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each financial word to its meaning.",
+          "media": "🔗",
+          "pairs": [
+            [
+              "Producer",
+              "Makes goods or provides services"
+            ],
+            [
+              "Consumer",
+              "Buys or uses goods and services"
+            ],
+            [
+              "Deposit",
+              "Money added to an account"
+            ],
+            [
+              "Withdrawal",
+              "Money taken from an account"
+            ]
+          ],
+          "explain": "Producers make or provide. Consumers buy or use. Deposits add money, and withdrawals remove money."
+        }
+      ]
+    },
+    {
+      "type": "boss",
+      "title": "FINAL BOSS: The Great Texas Math Dragon",
+      "icon": "🐉",
+      "desc": "BOSS BATTLE!",
+      "name": "Buddy the Friendly Math Dragon",
+      "emoji": "🐲",
+      "hp": 10,
+      "hearts": 3,
+      "timer": 30
+    }
+  ]
+}

@@ -1,0 +1,794 @@
+{
+  "worksheets": [
+    {
+      "unit": "TEKS 7.2 & 7.3",
+      "title": "Rational Number Reef - Practice",
+      "objective": "I can classify rational numbers and add, subtract, multiply, and divide positive and negative fractions and decimals.",
+      "warmup": "Example: Calculate -3/4 + 1/2. Solution: -3/4 + 2/4 = -1/4.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "Classify -3 as a whole number, integer, or non-integer rational number. Give the most specific classification.",
+              "a": "Integer"
+            },
+            {
+              "q": "Is 0.75 a rational number? Is it an integer?",
+              "a": "Rational; not an integer"
+            },
+            {
+              "q": "Calculate -3/4 + 1/2.",
+              "a": "-1/4"
+            },
+            {
+              "q": "Calculate -2.6 - 1.8.",
+              "a": "-4.4"
+            },
+            {
+              "q": "Multiply -4/5 by 5/2. Simplify.",
+              "a": "-2"
+            },
+            {
+              "q": "Divide -3.6 by -0.9.",
+              "a": "4"
+            },
+            {
+              "q": "Calculate 2 1/4 + (-3/4).",
+              "a": "1 1/2"
+            },
+            {
+              "q": "Divide -5/6 by 1/3. Simplify.",
+              "a": "-2 1/2"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "A Texas weather station records -4 degrees in the morning and 3 degrees in the afternoon. How many degrees did the temperature rise?",
+              "a": "7 degrees"
+            },
+            {
+              "q": "A Houston student has a bank balance of -$18. The student deposits $25. What is the new balance?",
+              "a": "$7"
+            },
+            {
+              "q": "A diver near the Texas Gulf Coast moves from 1.5 meters below sea level to 4.25 meters below sea level. How far downward does the diver move?",
+              "a": "2.75 meters"
+            },
+            {
+              "q": "A Houston sewing shop has 2 1/2 yards of fabric. A customer buys 3/4 yard. How much fabric remains?",
+              "a": "1 3/4 yards"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "Calculate (-2/3) divided by (4/9). Give the answer in simplest form.",
+              "a": "-1 1/2"
+            },
+            {
+              "q": "Evaluate -1.2 + (3/4 x -4).",
+              "a": "-4.2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 7.4",
+      "title": "Proportion Peaks - Practice",
+      "objective": "I can solve proportional relationships, unit rates, percent problems, simple interest, and measurement conversions.",
+      "warmup": "Example: A truck travels 180 miles in 3 hours. Solution: 180 divided by 3 = 60 miles per hour.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "A proportional table shows x: 2, 4, 6 and y: 6, 12, 18. Find the constant of proportionality k.",
+              "a": "3"
+            },
+            {
+              "q": "Simplify the ratio 12:20.",
+              "a": "3:5"
+            },
+            {
+              "q": "A vehicle travels 240 miles in 4 hours. Find its unit rate.",
+              "a": "60 miles per hour"
+            },
+            {
+              "q": "Find 15% of 80.",
+              "a": "12"
+            },
+            {
+              "q": "A product costs $50. Its price increases by a 12% markup. What is the new price?",
+              "a": "$56"
+            },
+            {
+              "q": "A jacket costs $120. It is discounted by 25%. What is the sale price?",
+              "a": "$90"
+            },
+            {
+              "q": "Find the simple interest on $500 at 4% annually for 3 years.",
+              "a": "$60"
+            },
+            {
+              "q": "Convert 2.5 meters to centimeters.",
+              "a": "250 centimeters"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "At a Houston restaurant, the bill is $48 before tip. Calculate a 15% tip.",
+              "a": "$7.20"
+            },
+            {
+              "q": "A Texas store sells taxable items costing $75. Assume an 8% sales tax. How much is the total bill?",
+              "a": "$81"
+            },
+            {
+              "q": "A Houston salesperson earns a 6% commission on $2,500 in sales. How much commission is earned?",
+              "a": "$150"
+            },
+            {
+              "q": "A Texas walking trail is 3 miles long. Convert its length to feet. Use 1 mile = 5,280 feet.",
+              "a": "15,840 feet"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "A store raises an $80 item's price by 20%. It then discounts the new price by 10%. What is the final price?",
+              "a": "$86.40"
+            },
+            {
+              "q": "A Texas school has 18 students in its robotics club. These students represent 12% of the sixth and seventh graders combined. How many students are in the combined group?",
+              "a": "150 students"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 7.5",
+      "title": "Similar Shapes Station - Practice",
+      "objective": "I can identify similar figures, calculate scale factors, solve scale drawings, and use pi to compare circumference and diameter.",
+      "warmup": "Example: A triangle side grows from 3 cm to 12 cm. Solution: Scale factor = 12 divided by 3 = 4.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "A side increases from 4 cm to 10 cm. Find the scale factor.",
+              "a": "2.5"
+            },
+            {
+              "q": "A side increases from 6 inches to 9 inches. Find the scale factor.",
+              "a": "1.5"
+            },
+            {
+              "q": "A rectangle measures 2 cm by 5 cm. It is enlarged by a scale factor of 3. Find its new dimensions.",
+              "a": "6 cm by 15 cm"
+            },
+            {
+              "q": "A shape has perimeter 24 cm. It is reduced by a scale factor of 1/2. Find its new perimeter.",
+              "a": "12 cm"
+            },
+            {
+              "q": "A figure has area 18 square units. It is enlarged by a scale factor of 3. Find its new area.",
+              "a": "162 square units"
+            },
+            {
+              "q": "A rectangle is 4 cm wide. Its similar image is 12 cm wide. If the original length is 5 cm, find the new length.",
+              "a": "15 cm"
+            },
+            {
+              "q": "A map uses 1 inch = 5 miles. What actual distance does 2.5 inches represent?",
+              "a": "12.5 miles"
+            },
+            {
+              "q": "A circle has diameter 8 cm. Find its circumference. Use 3.14 for pi.",
+              "a": "25.12 cm"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "A Texas highway map uses a scale of 1 cm = 12 km. Two towns are 4 cm apart. What is their actual distance?",
+              "a": "48 km"
+            },
+            {
+              "q": "A Katy artist enlarges a rectangular poster that is 0.3 meter wide into a mural that is 1.5 meters wide. What is the scale factor?",
+              "a": "5"
+            },
+            {
+              "q": "A Houston sign has triangular sides measuring 3, 4, and 5 feet. A similar sign is enlarged by a scale factor of 3. Find the new side lengths.",
+              "a": "9, 12, and 15 feet"
+            },
+            {
+              "q": "A Texas rodeo arena has a circular boundary with diameter 20 meters. Find its circumference. Use 3.14 for pi.",
+              "a": "62.8 meters"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "A triangle has sides of 6, 8, and 10 cm. It is enlarged by a scale factor of 1.5. Find the new perimeter.",
+              "a": "36 cm"
+            },
+            {
+              "q": "On a Texas map, 2.4 inches represents 18 miles. How many miles does 5.6 inches represent at the same scale?",
+              "a": "42 miles"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 7.6",
+      "title": "Probability Park - Practice",
+      "objective": "I can find theoretical and experimental probabilities, compound probabilities, complements, and predictions.",
+      "warmup": "Example: A fair number cube has 6 faces. Two faces show numbers greater than 4. Solution: Probability = 2/6 = 1/3.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "What is the probability of rolling an odd number on a fair six-sided number cube?",
+              "a": "1/2"
+            },
+            {
+              "q": "A spinner has 5 equal sections. Two are green. Find P(green).",
+              "a": "2/5"
+            },
+            {
+              "q": "The probability of rain is 0.3. Find the probability of no rain.",
+              "a": "0.7"
+            },
+            {
+              "q": "A fair coin and a fair six-sided number cube are used. Find P(heads and rolling a 6).",
+              "a": "1/12"
+            },
+            {
+              "q": "Two fair coins are flipped. What is the probability of two heads?",
+              "a": "1/4"
+            },
+            {
+              "q": "A spinner lands blue 18 times in 60 spins. Find the experimental probability of blue.",
+              "a": "0.3"
+            },
+            {
+              "q": "An event has an experimental probability of 0.2. Predict how many times it will happen in 150 more trials.",
+              "a": "30 times"
+            },
+            {
+              "q": "List the complete sample space for flipping two coins. Use H for heads and T for tails.",
+              "a": "HH, HT, TH, TT"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "At a Texas fair, a spinner lands red 7 times in 20 spins. Find the experimental probability of red.",
+              "a": "0.35"
+            },
+            {
+              "q": "A Houston weather report gives a 25% chance of rain. What is the probability of no rain?",
+              "a": "75%"
+            },
+            {
+              "q": "A Texas rodeo raffle has 80 equally likely tickets. Four tickets win prizes. What is the probability that one randomly selected ticket wins?",
+              "a": "1/20"
+            },
+            {
+              "q": "At a Houston carnival, a fair spinner has 3 equal colored sections, one red. A fair coin is also flipped. Find P(red and heads).",
+              "a": "1/6"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "Two fair six-sided number cubes are rolled. What is the probability that their sum is 7?",
+              "a": "1/6"
+            },
+            {
+              "q": "A bag contains 3 red and 2 blue marbles. A marble is drawn, replaced, and drawn again. What is the probability of drawing red both times?",
+              "a": "9/25"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 7.7",
+      "title": "Linear Lagoon - Practice",
+      "objective": "I can describe linear relationships using equations, tables, graphs, slopes, and starting values.",
+      "warmup": "Example: A taxi charges $5 plus $2 per mile. Solution: Let x be miles and y be cost. The equation is y = 2x + 5.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "Use y = 4x + 3. Find y when x = 5.",
+              "a": "23"
+            },
+            {
+              "q": "Find the slope of a line passing through (1,4) and (3,10).",
+              "a": "3"
+            },
+            {
+              "q": "A table shows x: 0, 1, 2 and y: 2, 5, 8. Write its linear equation.",
+              "a": "y = 3x + 2"
+            },
+            {
+              "q": "Find the y-intercept of y = -2x + 7.",
+              "a": "7"
+            },
+            {
+              "q": "Is y = 6x a proportional linear relationship?",
+              "a": "Yes"
+            },
+            {
+              "q": "A line passes through (0,0) and (2,10). Find its slope.",
+              "a": "5"
+            },
+            {
+              "q": "Find the slope of the line through (0,7) and (2,3).",
+              "a": "-2"
+            },
+            {
+              "q": "For y = 5x + 2, find x when y = 22.",
+              "a": "4"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "A Houston parking garage charges $8 to enter plus $2 per hour. What is the cost for 4 hours?",
+              "a": "$16"
+            },
+            {
+              "q": "A Houston rental service charges a $15 base fee plus $3 per mile. Write the total-cost equation and find the cost for 10 miles.",
+              "a": "y = 3x + 15; $45"
+            },
+            {
+              "q": "A Texas water tank begins with 75 gallons and loses 5 gallons each minute. How much water remains after 6 minutes?",
+              "a": "45 gallons"
+            },
+            {
+              "q": "A Houston cyclist travels 12 miles in 2 hours at a constant rate. What is the slope of the distance-time graph?",
+              "a": "6 miles per hour"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "A line passes through (-1,3) and (3,15). Write its equation in y = mx + b form. Find y when x = 5.",
+              "a": "y = 3x + 6; y = 21"
+            },
+            {
+              "q": "Gym A charges $10 to join plus $5 per class. Gym B charges $4 to join plus $7 per class. After how many classes are their total costs equal, and what is the cost?",
+              "a": "3 classes; $25"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 7.8 & 7.9",
+      "title": "Volume Valley - Practice",
+      "objective": "I can calculate prism and pyramid volumes and find lateral and total surface areas.",
+      "warmup": "Example: A prism has base area 20 square centimeters and height 6 cm. Solution: V = 20 x 6 = 120 cubic centimeters.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "A prism has base area 18 square centimeters and height 5 cm. Find its volume.",
+              "a": "90 cubic centimeters"
+            },
+            {
+              "q": "A triangular prism has a triangular base with base 6 cm and perpendicular height 4 cm. The prism length is 8 cm. Find its volume.",
+              "a": "96 cubic centimeters"
+            },
+            {
+              "q": "A pyramid has base area 60 square meters and perpendicular height 9 meters. Find its volume.",
+              "a": "180 cubic meters"
+            },
+            {
+              "q": "A square pyramid has base side 6 cm and perpendicular height 9 cm. Find its volume.",
+              "a": "108 cubic centimeters"
+            },
+            {
+              "q": "Find the total surface area of a rectangular prism measuring 3 cm by 4 cm by 5 cm.",
+              "a": "94 square centimeters"
+            },
+            {
+              "q": "A right rectangular prism has a 4 cm by 3 cm base and height 5 cm. Find its lateral surface area.",
+              "a": "70 square centimeters"
+            },
+            {
+              "q": "Find the total surface area of a rectangular prism measuring 2 cm by 3 cm by 4 cm.",
+              "a": "52 square centimeters"
+            },
+            {
+              "q": "A regular square pyramid has base side 4 cm and slant height 5 cm. Find its lateral surface area.",
+              "a": "40 square centimeters"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "A Houston shipping container measures 3 feet by 4 feet by 6 feet. Find its volume.",
+              "a": "72 cubic feet"
+            },
+            {
+              "q": "A Texas museum builds a square pyramid display with base side 8 feet and perpendicular height 9 feet. Find its volume.",
+              "a": "192 cubic feet"
+            },
+            {
+              "q": "A Katy camping tent is shaped like a triangular prism. Its triangular end has area 12 square feet. The tent is 10 feet long. Find its volume.",
+              "a": "120 cubic feet"
+            },
+            {
+              "q": "A Houston gift package is a rectangular prism measuring 5 inches by 3 inches by 4 inches. Find its total surface area.",
+              "a": "94 square inches"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "A regular square pyramid has base side 6 cm, perpendicular height 4 cm, and slant height 5 cm. Find its volume and total surface area.",
+              "a": "48 cubic centimeters; 96 square centimeters"
+            },
+            {
+              "q": "A right triangular prism has a triangular base with side lengths 6, 8, and 10 cm. The sides of lengths 6 and 8 cm are perpendicular. The prism is 7 cm long. Find its volume and total surface area.",
+              "a": "168 cubic centimeters; 216 square centimeters"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 7.8 & 7.9",
+      "title": "Circle City - Practice",
+      "objective": "I can find circle circumference and area and solve areas of composite figures.",
+      "warmup": "Example: A circle has radius 5 cm. Find its area. Use 3.14 for pi. Solution: A = 3.14 x 5 x 5 = 78.5 square centimeters.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "Find the circumference of a circle with radius 4 cm. Use 3.14 for pi.",
+              "a": "25.12 cm"
+            },
+            {
+              "q": "Find the circumference of a circle with diameter 10 meters. Use 3.14 for pi.",
+              "a": "31.4 meters"
+            },
+            {
+              "q": "Find the area of a circle with radius 3 cm. Use 3.14 for pi.",
+              "a": "28.26 square centimeters"
+            },
+            {
+              "q": "Find the area of a circle with diameter 12 inches. Use 3.14 for pi.",
+              "a": "113.04 square inches"
+            },
+            {
+              "q": "Find the area of a semicircle with radius 4 meters. Use 3.14 for pi.",
+              "a": "25.12 square meters"
+            },
+            {
+              "q": "Find the area of a quarter circle with radius 2 cm. Use 3.14 for pi.",
+              "a": "3.14 square centimeters"
+            },
+            {
+              "q": "A rectangle measures 8 cm by 6 cm. A semicircle of radius 3 cm is attached outside one 6 cm side with no overlap. Find the total area. Use 3.14 for pi.",
+              "a": "62.13 square centimeters"
+            },
+            {
+              "q": "Find the area of a trapezoid with parallel bases 6 cm and 10 cm and perpendicular height 4 cm.",
+              "a": "32 square centimeters"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "A circular plaza in Houston has diameter 20 meters. Find the distance around it. Use 3.14 for pi.",
+              "a": "62.8 meters"
+            },
+            {
+              "q": "A Texas garden is circular with radius 5 feet. Find its area. Use 3.14 for pi.",
+              "a": "78.5 square feet"
+            },
+            {
+              "q": "A Houston pool has a rectangular section measuring 12 feet by 8 feet. A semicircular section of radius 4 feet extends outside one 8-foot side without overlap. Find the total area. Use 3.14 for pi.",
+              "a": "121.12 square feet"
+            },
+            {
+              "q": "A circular running track in a Texas park has radius 14 meters. Find one lap's circumference. Use 3.14 for pi.",
+              "a": "87.92 meters"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "A composite shape contains a 10 m by 6 m rectangle and a semicircle of radius 3 m attached outside one 6 m side without overlap. Find the total area. Use 3.14 for pi.",
+              "a": "74.13 square meters"
+            },
+            {
+              "q": "A square garden measures 8 meters on each side. A quarter-circle flower bed of radius 4 meters is removed from one corner. Find the remaining area. Use 3.14 for pi.",
+              "a": "51.44 square meters"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 7.10 & 7.11",
+      "title": "Equation Fortress - Practice",
+      "objective": "I can solve and graph two-step equations and inequalities and use angle relationships.",
+      "warmup": "Example: Solve 3x + 4 = 19. Solution: Subtract 4 to get 3x = 15. Divide by 3. Therefore x = 5.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "Solve 3x + 5 = 20.",
+              "a": "x = 5"
+            },
+            {
+              "q": "Solve 5x - 4 = 26.",
+              "a": "x = 6"
+            },
+            {
+              "q": "Solve x/4 + 3 = 8.",
+              "a": "x = 20"
+            },
+            {
+              "q": "Solve 2x + 7 < 19.",
+              "a": "x < 6"
+            },
+            {
+              "q": "Solve -3x > 12.",
+              "a": "x < -4"
+            },
+            {
+              "q": "Two angles are supplementary. One measures 63 degrees. Find the other angle.",
+              "a": "117 degrees"
+            },
+            {
+              "q": "Two vertical angles are formed by intersecting lines. One measures 72 degrees. Find the other.",
+              "a": "72 degrees"
+            },
+            {
+              "q": "A triangle has angles of 45 degrees and 60 degrees. Find the third angle.",
+              "a": "75 degrees"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "A Houston club charges $6 to join plus $4 per event. A member pays $26 in total. Write and solve an equation for the number of events e.",
+              "a": "6 + 4e = 26; e = 5"
+            },
+            {
+              "q": "A Texas school has $50 for an activity. Admission costs $8, and each snack pack costs $6. Write and solve an inequality for the number of snack packs s that can be bought.",
+              "a": "8 + 6s <= 50; s <= 7"
+            },
+            {
+              "q": "A triangular road sign in Houston has an exterior angle. The two remote interior angles are 40 degrees and 75 degrees. Find the exterior angle.",
+              "a": "115 degrees"
+            },
+            {
+              "q": "Two parallel roads in Texas are crossed by a straight road. One interior angle measures 112 degrees. Find its alternate interior angle.",
+              "a": "112 degrees"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "Solve 5 - 2x <= 13. Describe the solution on a number line.",
+              "a": "x >= -4; closed circle at -4, shade right"
+            },
+            {
+              "q": "Two complementary angles measure (3x + 10) degrees and (x + 20) degrees. Find x and both angle measures.",
+              "a": "x = 15; 55 degrees and 35 degrees"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 7.12",
+      "title": "Data Detective Island - Practice",
+      "objective": "I can compare two data populations using centers, spreads, box plots, and random samples.",
+      "warmup": "Example: Group A has values 2, 4, 4, 6, 8. Group B has 4, 6, 6, 8, 10. Solution: Median A = 4 and Median B = 6. Group B has the higher center.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "Find the median of Group A: 2, 4, 4, 6, 8.",
+              "a": "4"
+            },
+            {
+              "q": "Find the median of Group B: 4, 6, 6, 8, 10.",
+              "a": "6"
+            },
+            {
+              "q": "Find the range of 2, 4, 4, 6, 8.",
+              "a": "6"
+            },
+            {
+              "q": "Find the IQR of 2, 4, 6, 8, 10, 12, 14, 16. Use the medians of the lower and upper halves for Q1 and Q3.",
+              "a": "8"
+            },
+            {
+              "q": "A dot plot shows frequencies: value 1 has 1 dot, value 2 has 2 dots, value 3 has 4 dots, and value 4 has 1 dot. Find the mode.",
+              "a": "3"
+            },
+            {
+              "q": "Which is a simple random sample: selecting names randomly from the full school roster or surveying only sports team members?",
+              "a": "Randomly selecting from the full roster"
+            },
+            {
+              "q": "In a random sample of 30 students, 12 prefer basketball. Predict how many of 500 similar students might prefer basketball.",
+              "a": "200 students"
+            },
+            {
+              "q": "Group A has 3, 5, 7. Group B has 5, 7, 9. Which group has the higher mean?",
+              "a": "Group B"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "Two Houston classes record reading times. Class A has median 12 minutes. Class B has median 15 minutes. Which class has the higher median?",
+              "a": "Class B"
+            },
+            {
+              "q": "A random sample at a Texas school finds that 25% of students prefer soccer. Predict how many of 80 similar students might prefer soccer.",
+              "a": "20 students"
+            },
+            {
+              "q": "A Houston sports survey asks only basketball team members about their favorite sport. Is this sample likely to be biased?",
+              "a": "Yes"
+            },
+            {
+              "q": "A Texas running club compares two groups. Group A has IQR 4 minutes and Group B has IQR 9 minutes. Which group has the greater spread in its middle half?",
+              "a": "Group B"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "Compare these populations: A = 3, 5, 5, 7, 10 and B = 4, 6, 8, 8, 9. Which has the higher median? Which has the greater range?",
+              "a": "Higher median: B; greater range: A"
+            },
+            {
+              "q": "A dot plot represents 2, 3, 3, 4, 18. Find the mean and median. Which measure better describes the typical value because of the outlier?",
+              "a": "Mean = 6; median = 3; median"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 7.13",
+      "title": "Money Master City - Practice",
+      "objective": "I can calculate taxes, create budgets, find net worth, compare interest, and evaluate college funding choices.",
+      "warmup": "Example: You have $5,000 in assets and owe $1,800. Solution: Net worth = $5,000 - $1,800 = $3,200.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "A taxable purchase costs $80. Assume an 8% sales tax. Find the tax.",
+              "a": "$6.40"
+            },
+            {
+              "q": "A property has a taxable value of $200,000. Assume a 1.5% annual property tax rate. Find the yearly tax.",
+              "a": "$3,000"
+            },
+            {
+              "q": "A monthly budget has $2,200 in net income. Planned amounts are rent $900, food $400, transportation $250, and savings $300. How much remains?",
+              "a": "$350"
+            },
+            {
+              "q": "A person has $8,500 in assets and $2,300 in liabilities. Find the net worth.",
+              "a": "$6,200"
+            },
+            {
+              "q": "Find the simple interest on $1,000 at 5% per year for 3 years.",
+              "a": "$150"
+            },
+            {
+              "q": "A savings account starts with $1,000 and earns 10% interest compounded annually. Find the balance after 2 years, assuming no other transactions.",
+              "a": "$1,210"
+            },
+            {
+              "q": "College tuition costs $9,000. A student receives a $4,000 scholarship. How much remains to pay?",
+              "a": "$5,000"
+            },
+            {
+              "q": "A $50 item is discounted by 10%. What is its sale price before tax?",
+              "a": "$45"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "A Houston family purchases taxable school supplies costing $60. Assume an 8% sales tax. What is the total bill?",
+              "a": "$64.80"
+            },
+            {
+              "q": "A Texas home has a taxable value of $250,000. Assume a 2% property tax rate. What is the yearly property tax?",
+              "a": "$5,000"
+            },
+            {
+              "q": "A Houston family has $4,000 in monthly net income. Its budget includes rent $1,400, groceries $600, transportation $400, and savings $500. How much remains?",
+              "a": "$1,100"
+            },
+            {
+              "q": "A Texas student borrows $2,000 at 6% simple annual interest for 2 years, with no payments during that period. What is the total amount owed at the end?",
+              "a": "$2,240"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "Compare simple and compound interest on $1,000 at 10% annually for 3 years. Interest compounds once each year, with no transactions. How much more does the compound-interest account have at the end?",
+              "a": "$31"
+            },
+            {
+              "q": "A Texas family owns $6,000 in cash and a car worth $9,000. It owes $8,000 on a loan and $1,200 on a credit card. Find its net worth.",
+              "a": "$5,800"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

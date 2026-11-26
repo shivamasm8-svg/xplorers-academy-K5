@@ -1,0 +1,1354 @@
+{
+  "title": "Texas Math Quest: Grade 6",
+  "subtitle": "10 Epic Math Worlds, 80 Challenges, and One Legendary Final Boss! Master the Texas Grade 6 TEKS!",
+  "hero": "🦸",
+  "theme": {
+    "primary": "#6a1b9a",
+    "accent": "#ffca28"
+  },
+  "shuffle": true,
+  "pages": [
+    {
+      "type": "lesson",
+      "title": "World 1: Integer Island",
+      "icon": "🏝️",
+      "desc": "TEKS 6.2 Rational Numbers, Integers, Opposites, Absolute Value, and Number Lines",
+      "slides": [
+        {
+          "title": "Welcome to Integer Island!",
+          "media": "🏝️🔢",
+          "text": "Numbers belong to different families!\n\n**Whole numbers:** 0, 1, 2, 3, ...\n\n**Integers:** Whole numbers and their negatives.\n\n**Rational numbers:** Numbers that can be written as a fraction of two integers, with a nonzero denominator.\n\nExamples: -4, 0, 3/5, 2.75.\n\nEvery integer is rational.\n\nWorked example:\n-6 = -6/1.\n\nSo **-6 is an integer and a rational number**."
+        },
+        {
+          "title": "Opposites and Absolute Value",
+          "media": "🌡️❄️",
+          "text": "**Opposites** are equally far from zero.\n\nThe opposite of 7 is -7.\n\nThe opposite of -4 is 4.\n\n**Absolute value** means distance from zero.\n\nDistances are never negative.\n\nWorked example:\n|-9| = 9.\n\nThe number -9 is 9 units from zero.\n\nAlso, |5| = 5."
+        },
+        {
+          "title": "Explore the Number Line!",
+          "media": "📏⚖️",
+          "text": "Numbers increase as you move right.\n\nNumbers decrease as you move left.\n\n**-5 < -2** because -5 is farther left.\n\nCompare negative fractions and decimals too!\n\nWorked example:\nOrder -1.5, -2, 0, and 1/2.\n\n**-2 < -1.5 < 0 < 1/2**.\n\nRemember: A negative number closer to zero is greater."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 1: Integer Island",
+      "icon": "🔢",
+      "desc": "TEKS 6.2 Classify, Compare, and Order Rational Numbers",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "Which number is an integer but not a whole number?",
+          "media": "🏝️🔢",
+          "options": [
+            "-4",
+            "0",
+            "3",
+            "1/2"
+          ],
+          "answer": 0,
+          "explain": "-4 is a negative integer. Whole numbers are 0, 1, 2, and so on."
+        },
+        {
+          "type": "mc",
+          "prompt": "What is the opposite of -9?",
+          "media": "↔️🔢",
+          "options": [
+            "-9",
+            "9",
+            "0",
+            "1/9"
+          ],
+          "answer": 1,
+          "explain": "Opposites are the same distance from zero in different directions. The opposite of -9 is 9."
+        },
+        {
+          "type": "mc",
+          "prompt": "What is the absolute value of -12?",
+          "media": "📏❄️",
+          "options": [
+            "-12",
+            "0",
+            "12",
+            "24"
+          ],
+          "answer": 2,
+          "explain": "Absolute value is distance from zero. |-12| = 12."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which number is the least?",
+          "media": "⚖️📉",
+          "options": [
+            "0",
+            "-1/2",
+            "-2",
+            "-2.5"
+          ],
+          "answer": 3,
+          "explain": "-2.5 is farthest left on the number line, so it is the least."
+        },
+        {
+          "type": "tf",
+          "prompt": "Every integer is also a rational number.",
+          "media": "✅🔢",
+          "answer": true,
+          "explain": "Every integer can be written as a fraction with denominator 1."
+        },
+        {
+          "type": "input",
+          "prompt": "How many units is -7 from zero?",
+          "media": "📏🎯",
+          "answer": "7|seven",
+          "explain": "|-7| = 7. The distance from -7 to zero is 7 units."
+        },
+        {
+          "type": "order",
+          "prompt": "Order these numbers from least to greatest.",
+          "media": "📊↔️",
+          "items": [
+            "-3",
+            "-1",
+            "0",
+            "2"
+          ],
+          "explain": "Moving right on the number line gives -3, -1, 0, then 2."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each description to its number.",
+          "media": "🔗🔢",
+          "pairs": [
+            [
+              "Whole number",
+              "0"
+            ],
+            [
+              "Negative integer",
+              "-4"
+            ],
+            [
+              "Non-integer rational",
+              "1/2"
+            ],
+            [
+              "Opposite of 6",
+              "-6"
+            ]
+          ],
+          "explain": "Whole numbers include zero. Negative integers are less than zero. Fractions and opposites are also rational numbers."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 2: Operation Volcano",
+      "icon": "🌋",
+      "desc": "TEKS 6.3 Fraction Division, Decimal Operations, and Integer Operations",
+      "slides": [
+        {
+          "title": "Fraction Division Power!",
+          "media": "🌋🍕",
+          "text": "To divide by a fraction, multiply by its **reciprocal**.\n\nThe reciprocal of 2/3 is 3/2.\n\n**Keep, change, flip!**\n\nWorked example:\n3/4 ÷ 1/2\n= 3/4 × 2/1\n= 6/4\n= **1 1/2**.\n\nCheck: 1 1/2 groups of 1/2 make 3/4."
+        },
+        {
+          "title": "Decimal Operation Mission",
+          "media": "💎➗",
+          "text": "Use place value when multiplying and dividing decimals.\n\n**Multiplication:** Estimate, multiply, then place the decimal.\n\n**Division:** Use equivalent calculations and check the quotient.\n\nWorked example:\n2.4 × 0.5\n= 24 × 5 ÷ 100\n= **1.2**.\n\nAnother example:\n7.2 ÷ 0.6 = **12**.\n\nCheck: 12 × 0.6 = 7.2."
+        },
+        {
+          "title": "Integer Operation Dragon",
+          "media": "🐉🌡️",
+          "text": "Integers can be positive or negative.\n\n**Adding:** Use a number line or positive and negative counters.\n\n**Multiplying and dividing:**\nSame signs give a positive result.\nDifferent signs give a negative result.\n\nWorked examples:\n-6 + 9 = **3**.\n\n-4 × 3 = **-12**.\n\n-15 ÷ -3 = **5**."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 2: Operation Arena",
+      "icon": "⚔️",
+      "desc": "TEKS 6.3 Multiply and Divide Rational Numbers and Calculate Integer Operations",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "What is 3/4 ÷ 1/2?",
+          "media": "🍕➗",
+          "options": [
+            "3/2",
+            "3/8",
+            "2/3",
+            "1/4"
+          ],
+          "answer": 0,
+          "explain": "Multiply by the reciprocal: 3/4 × 2/1 = 6/4 = 3/2."
+        },
+        {
+          "type": "mc",
+          "prompt": "A Houston store sells 0.5 kilogram of nuts at $2.40 per kilogram. What is the cost?",
+          "media": "🛒💰",
+          "options": [
+            "$0.12",
+            "$1.20",
+            "$2.90",
+            "$4.80"
+          ],
+          "answer": 1,
+          "explain": "0.5 × $2.40 = $1.20."
+        },
+        {
+          "type": "mc",
+          "prompt": "What is -6 + 9?",
+          "media": "🌡️➕",
+          "options": [
+            "-15",
+            "-3",
+            "3",
+            "15"
+          ],
+          "answer": 2,
+          "explain": "Start at -6 and move 9 units right. You reach 3."
+        },
+        {
+          "type": "mc",
+          "prompt": "What is -4 × 3?",
+          "media": "✖️❄️",
+          "options": [
+            "12",
+            "-7",
+            "-1",
+            "-12"
+          ],
+          "answer": 3,
+          "explain": "A negative multiplied by a positive gives a negative. 4 × 3 = 12, so the result is -12."
+        },
+        {
+          "type": "tf",
+          "prompt": "The quotient of -15 ÷ -3 is positive 5.",
+          "media": "✅➗",
+          "answer": true,
+          "explain": "Dividing two negative numbers gives a positive result. 15 ÷ 3 = 5."
+        },
+        {
+          "type": "input",
+          "prompt": "Calculate 5/6 ÷ 2/3.",
+          "media": "✏️🍕",
+          "answer": "5/4|1 1/4|1.25",
+          "explain": "Multiply by the reciprocal: 5/6 × 3/2 = 15/12 = 5/4."
+        },
+        {
+          "type": "order",
+          "prompt": "Order these expressions by value, least to greatest.",
+          "media": "📊🔥",
+          "items": [
+            "-2 × 3",
+            "-3 + 1",
+            "8 ÷ 4",
+            "2.5 + 1"
+          ],
+          "explain": "Their values are -6, -2, 2, and 3.5."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each operation to its answer.",
+          "media": "🔗🌋",
+          "pairs": [
+            [
+              "-3 × 4",
+              "-12"
+            ],
+            [
+              "1/2 ÷ 1/4",
+              "2"
+            ],
+            [
+              "0.6 × 0.3",
+              "0.18"
+            ],
+            [
+              "-9 + 5",
+              "-4"
+            ]
+          ],
+          "explain": "Use integer sign rules, reciprocals, and decimal place value."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 3: Ratio Rainforest",
+      "icon": "🌴",
+      "desc": "TEKS 6.4 and 6.5 Ratios, Rates, Unit Rates, Equivalent Ratios, and Percents",
+      "slides": [
+        {
+          "title": "Explore Ratios!",
+          "media": "🌴🍎🍊",
+          "text": "A **ratio** compares two quantities.\n\nA basket has 3 apples and 5 oranges.\n\nApples to oranges = **3:5**.\n\nEquivalent ratios describe the same relationship.\n\nWorked example:\n3:5 = 6:10.\n\nMultiply both parts by 2.\n\nA ratio table helps us find more equivalent ratios."
+        },
+        {
+          "title": "Rate and Unit Rate Adventure",
+          "media": "🚗⏱️",
+          "text": "A **rate** compares quantities with different units.\n\nA **unit rate** tells the amount for one unit.\n\nWorked example:\nA car travels 180 miles in 3 hours.\n\n180 ÷ 3 = **60 miles per hour**.\n\nAt the same speed, the car travels 120 miles in 2 hours.\n\nUnit rates help compare prices and speeds."
+        },
+        {
+          "title": "Percent Treasure!",
+          "media": "💯💎",
+          "text": "**Percent** means per 100.\n\n25% = 25/100 = 0.25 = 1/4.\n\nTo find a percent of a number, multiply.\n\nWorked example:\n25% of 80\n= 0.25 × 80\n= **20**.\n\nTo find the whole, divide the part by the decimal percent.\n\nIf 30 is 15% of a number:\n30 ÷ 0.15 = **200**."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 3: Ratio Rainforest",
+      "icon": "🌴",
+      "desc": "TEKS 6.4 and 6.5 Ratios, Equivalent Rates, Percents, and Proportional Relationships",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "A Texas basket has 3 red apples and 5 green apples. What is the ratio of red to green?",
+          "media": "🍎🍏",
+          "options": [
+            "3:5",
+            "5:3",
+            "3:8",
+            "8:3"
+          ],
+          "answer": 0,
+          "explain": "There are 3 red apples for every 5 green apples. The ratio is 3:5."
+        },
+        {
+          "type": "mc",
+          "prompt": "A truck travels 180 miles in 3 hours. What is its unit rate?",
+          "media": "🚚⏱️",
+          "options": [
+            "30 miles per hour",
+            "60 miles per hour",
+            "90 miles per hour",
+            "180 miles per hour"
+          ],
+          "answer": 1,
+          "explain": "Divide distance by time: 180 ÷ 3 = 60 miles per hour."
+        },
+        {
+          "type": "mc",
+          "prompt": "What is 25% of 80?",
+          "media": "💯🎯",
+          "options": [
+            "15",
+            "25",
+            "20",
+            "40"
+          ],
+          "answer": 2,
+          "explain": "25% = 1/4. One-fourth of 80 is 20."
+        },
+        {
+          "type": "mc",
+          "prompt": "Thirty students represent 15% of a school group. How many students are in the whole group?",
+          "media": "🏫💯",
+          "options": [
+            "45",
+            "150",
+            "180",
+            "200"
+          ],
+          "answer": 3,
+          "explain": "30 ÷ 0.15 = 200 students."
+        },
+        {
+          "type": "tf",
+          "prompt": "The decimal 0.4 is equivalent to 40%.",
+          "media": "✅💯",
+          "answer": true,
+          "explain": "0.4 × 100% = 40%."
+        },
+        {
+          "type": "input",
+          "prompt": "At a Houston school, 18 of 60 students choose basketball. What percent is that?",
+          "media": "🏀🏫",
+          "answer": "30|30%",
+          "explain": "18 ÷ 60 = 0.30. Convert to a percent: 30%."
+        },
+        {
+          "type": "order",
+          "prompt": "Order these values from least to greatest.",
+          "media": "📊💯",
+          "items": [
+            "1/5",
+            "1/4",
+            "0.4",
+            "3/5"
+          ],
+          "explain": "The values are 20%, 25%, 40%, and 60%."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each number to its equivalent percent.",
+          "media": "🔗💯",
+          "pairs": [
+            [
+              "1/2",
+              "50%"
+            ],
+            [
+              "0.25",
+              "25%"
+            ],
+            [
+              "3/4",
+              "75%"
+            ],
+            [
+              "0.1",
+              "10%"
+            ]
+          ],
+          "explain": "Convert fractions or decimals to an equivalent amount per 100."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 4: Pattern Pyramid",
+      "icon": "🔺",
+      "desc": "TEKS 6.6 Independent and Dependent Quantities, Tables, Graphs, and Equations",
+      "slides": [
+        {
+          "title": "Independent and Dependent!",
+          "media": "🔺🤖",
+          "text": "Two quantities can be connected.\n\nThe **independent variable** is the input.\n\nThe **dependent variable** changes based on the input.\n\nWorked example:\nTickets cost $4 each.\n\nLet x = tickets.\nLet y = total cost.\n\n**y = 4x**.\n\nFor 3 tickets:\ny = 4 × 3 = **$12**."
+        },
+        {
+          "title": "Multiplicative Pattern Machines",
+          "media": "⚙️📊",
+          "text": "A **multiplicative relationship** can follow y = kx.\n\nThe number k is a constant multiplier.\n\nWorked example:\n**y = 3x**.\n\nInput 1 gives 3.\nInput 2 gives 6.\nInput 3 gives 9.\n\nThe ordered pairs are:\n(1,3), (2,6), (3,9).\n\nPlot the pairs on a coordinate plane."
+        },
+        {
+          "title": "Additive Pattern Pyramid",
+          "media": "📈✨",
+          "text": "An **additive relationship** can follow y = x + b.\n\nThe number b is a fixed amount added.\n\nWorked example:\n**y = x + 5**.\n\nInput 1 gives 6.\nInput 2 gives 7.\nInput 3 gives 8.\n\nThe graph contains (1,6), (2,7), and (3,8).\n\nCompare: y = 3x multiplies. y = x + 5 adds."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 4: Pattern Pyramid",
+      "icon": "🤖",
+      "desc": "TEKS 6.6 Tables, Graphs, Independent Variables, and Dependent Relationships",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "A pattern follows y = 5x. What is y when x = 3?",
+          "media": "🤖✖️",
+          "options": [
+            "15",
+            "8",
+            "12",
+            "53"
+          ],
+          "answer": 0,
+          "explain": "Substitute x = 3. Then y = 5 × 3 = 15."
+        },
+        {
+          "type": "mc",
+          "prompt": "A pattern follows y = x + 7. What is y when x = 4?",
+          "media": "🔺➕",
+          "options": [
+            "28",
+            "11",
+            "7",
+            "3"
+          ],
+          "answer": 1,
+          "explain": "Substitute x = 4. Then y = 4 + 7 = 11."
+        },
+        {
+          "type": "mc",
+          "prompt": "Houston museum tickets cost $3 each. Which quantity is independent?",
+          "media": "🎟️🏛️",
+          "options": [
+            "Total cost",
+            "Money spent",
+            "Number of tickets",
+            "Final bill"
+          ],
+          "answer": 2,
+          "explain": "The total cost depends on how many tickets are purchased. The number of tickets is independent."
+        },
+        {
+          "type": "mc",
+          "prompt": "A table shows x: 1, 2, 3 and y: 4, 8, 12. Which rule matches?",
+          "media": "📊🔍",
+          "options": [
+            "y = x + 4",
+            "y = 2x",
+            "y = x + 3",
+            "y = 4x"
+          ],
+          "answer": 3,
+          "explain": "Every output is four times its input, so y = 4x."
+        },
+        {
+          "type": "tf",
+          "prompt": "In the equation y = 2x, the value of y depends on x.",
+          "media": "✅📈",
+          "answer": true,
+          "explain": "The input x determines the output y."
+        },
+        {
+          "type": "input",
+          "prompt": "Use y = x + 6. Find y when x = 9.",
+          "media": "✏️🤖",
+          "answer": "15|fifteen",
+          "explain": "9 + 6 = 15."
+        },
+        {
+          "type": "order",
+          "prompt": "For y = 3x, order these points from least input to greatest input.",
+          "media": "📊📍",
+          "items": [
+            "(1, 3)",
+            "(2, 6)",
+            "(3, 9)",
+            "(4, 12)"
+          ],
+          "explain": "The x-coordinates increase from 1 to 4, and each y-coordinate equals 3 times x."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each rule and input to its output.",
+          "media": "🔗⚙️",
+          "pairs": [
+            [
+              "y = 2x, x = 3",
+              "6"
+            ],
+            [
+              "y = x + 4, x = 3",
+              "7"
+            ],
+            [
+              "y = 3x, x = 3",
+              "9"
+            ],
+            [
+              "y = x + 8, x = 3",
+              "11"
+            ]
+          ],
+          "explain": "Substitute the given x-value into each equation."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 5: Expression Express",
+      "icon": "🚂",
+      "desc": "TEKS 6.7 Exponents, Prime Factorization, Order of Operations, and Equivalent Expressions",
+      "slides": [
+        {
+          "title": "The Exponent Express!",
+          "media": "🚂🔢",
+          "text": "**Exponents** show repeated multiplication.\n\n2³ means 2 × 2 × 2.\n\n2³ = **8**.\n\nA **prime factorization** writes a whole number as a product of prime numbers.\n\nWorked example:\n24 = 2 × 2 × 2 × 3.\n\nUsing exponents:\n**24 = 2³ × 3**."
+        },
+        {
+          "title": "Order of Operations Station",
+          "media": "🧠🚉",
+          "text": "Follow the **order of operations**.\n\n1. Grouping symbols.\n2. Exponents.\n3. Multiplication and division, left to right.\n4. Addition and subtraction, left to right.\n\nWorked example:\n3 + 2² × 5\n= 3 + 4 × 5\n= 3 + 20\n= **23**.\n\nAlways calculate exponents before multiplication."
+        },
+        {
+          "title": "Distributive Property Power!",
+          "media": "📦✨",
+          "text": "The **distributive property** helps rewrite expressions.\n\n**a(b + c) = ab + ac**.\n\nWorked example:\n4(x + 3)\n= 4x + 12.\n\nThe two expressions are **equivalent**.\n\nCheck using x = 2:\n4(2 + 3) = 20.\n4 × 2 + 12 = 20.\n\nBoth have the same value!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 5: Expression Express",
+      "icon": "🚂",
+      "desc": "TEKS 6.7 Exponents, Prime Factors, Grouping Symbols, and Equivalent Expressions",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "What is 2 to the fourth power?",
+          "media": "🔢⚡",
+          "options": [
+            "16",
+            "8",
+            "6",
+            "24"
+          ],
+          "answer": 0,
+          "explain": "2⁴ = 2 × 2 × 2 × 2 = 16."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which is the prime factorization of 30?",
+          "media": "🔍🔢",
+          "options": [
+            "3 × 10",
+            "2 × 3 × 5",
+            "2 × 15",
+            "5 × 6"
+          ],
+          "answer": 1,
+          "explain": "2, 3, and 5 are all prime numbers. Their product is 30."
+        },
+        {
+          "type": "mc",
+          "prompt": "Evaluate 8 + 3 × 4.",
+          "media": "🧠➕",
+          "options": [
+            "44",
+            "32",
+            "20",
+            "28"
+          ],
+          "answer": 2,
+          "explain": "Multiply first: 3 × 4 = 12. Then 8 + 12 = 20."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which expression is equivalent to 4(x + 3)?",
+          "media": "📦✖️",
+          "options": [
+            "4x + 3",
+            "x + 12",
+            "7x",
+            "4x + 12"
+          ],
+          "answer": 3,
+          "explain": "Distribute 4 to both terms: 4 × x + 4 × 3 = 4x + 12."
+        },
+        {
+          "type": "tf",
+          "prompt": "The expression 3² + 4 equals 13.",
+          "media": "✅🔢",
+          "answer": true,
+          "explain": "3² = 9. Then 9 + 4 = 13."
+        },
+        {
+          "type": "input",
+          "prompt": "Evaluate 5² - (8 + 7).",
+          "media": "✏️🧠",
+          "answer": "10|ten",
+          "explain": "5² = 25 and 8 + 7 = 15. Then 25 - 15 = 10."
+        },
+        {
+          "type": "order",
+          "prompt": "Order these expressions from smallest value to greatest value.",
+          "media": "📊🚂",
+          "items": [
+            "2²",
+            "3 + 3",
+            "2³",
+            "5 × 2"
+          ],
+          "explain": "The values are 4, 6, 8, and 10."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each expression to its value.",
+          "media": "🔗⚡",
+          "pairs": [
+            [
+              "2³",
+              "8"
+            ],
+            [
+              "3²",
+              "9"
+            ],
+            [
+              "2(4 + 2)",
+              "12"
+            ],
+            [
+              "5²",
+              "25"
+            ]
+          ],
+          "explain": "Evaluate exponents and grouping symbols before completing other operations."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 6: Geometry Galaxy",
+      "icon": "🌌",
+      "desc": "TEKS 6.8 Triangle Properties, Area of Polygons, and Volume of Rectangular Prisms",
+      "slides": [
+        {
+          "title": "Triangle Galaxy!",
+          "media": "🌌🔺",
+          "text": "The angles inside a triangle total **180°**.\n\nThe longest side is opposite the largest angle.\n\n**Triangle inequality:** The sum of any two side lengths must be greater than the third side.\n\nWorked example:\nAngles: 50°, 60°, and x°.\n\nx = 180 - 50 - 60\nx = **70°**.\n\nSides 3, 4, and 5 make a triangle.\nSides 3, 4, and 8 do not."
+        },
+        {
+          "title": "Area Formula Space Station",
+          "media": "📐🚀",
+          "text": "Use the correct **area formula**.\n\nParallelogram: **A = bh**.\n\nTriangle: **A = 1/2 bh**.\n\nTrapezoid: **A = 1/2 (b1 + b2)h**.\n\nHere b means base, and h means perpendicular height.\n\nWorked example:\nTrapezoid bases: 6 cm and 10 cm.\nHeight: 3 cm.\n\nA = 1/2(6 + 10) × 3\n= **24 square centimeters**."
+        },
+        {
+          "title": "Fractional Volume Mission",
+          "media": "📦🪐",
+          "text": "Volume measures space inside a solid.\n\nFor a rectangular prism:\n\n**V = length × width × height**.\n\nFractional dimensions work too!\n\nWorked example:\nLength = 1.5 cm.\nWidth = 2 cm.\nHeight = 0.5 cm.\n\nV = 1.5 × 2 × 0.5\n= **1.5 cubic centimeters**.\n\nVolume uses cubic units."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 6: Geometry Galaxy",
+      "icon": "📐",
+      "desc": "TEKS 6.8 Triangle Angles, Triangle Inequality, Polygon Areas, and Prism Volumes",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "A triangle has angles of 40° and 65°. What is its third angle?",
+          "media": "🔺📐",
+          "options": [
+            "75°",
+            "65°",
+            "85°",
+            "105°"
+          ],
+          "answer": 0,
+          "explain": "Triangle angles total 180°. The missing angle is 180 - 40 - 65 = 75°."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which set of side lengths can form a triangle?",
+          "media": "📏🔺",
+          "options": [
+            "2, 3, 5",
+            "3, 4, 5",
+            "4, 4, 8",
+            "1, 2, 4"
+          ],
+          "answer": 1,
+          "explain": "For 3, 4, and 5, each pair of sides has a sum greater than the third side."
+        },
+        {
+          "type": "mc",
+          "prompt": "A parallelogram has base 9 cm and perpendicular height 4 cm. What is its area?",
+          "media": "📐🌵",
+          "options": [
+            "26 square centimeters",
+            "18 square centimeters",
+            "36 square centimeters",
+            "72 square centimeters"
+          ],
+          "answer": 2,
+          "explain": "Area = base × height = 9 × 4 = 36 square centimeters."
+        },
+        {
+          "type": "mc",
+          "prompt": "A trapezoid has bases of 6 m and 10 m, with height 3 m. What is its area?",
+          "media": "🏡📏",
+          "options": [
+            "48 square meters",
+            "16 square meters",
+            "30 square meters",
+            "24 square meters"
+          ],
+          "answer": 3,
+          "explain": "Area = (6 + 10) × 3 ÷ 2 = 24 square meters."
+        },
+        {
+          "type": "tf",
+          "prompt": "The longest side of a triangle is opposite its largest angle.",
+          "media": "✅🔺",
+          "answer": true,
+          "explain": "In a triangle, larger angles are opposite longer sides."
+        },
+        {
+          "type": "input",
+          "prompt": "A rectangular prism measures 1.5 cm by 2 cm by 0.5 cm. Find its volume in cubic centimeters.",
+          "media": "📦✏️",
+          "answer": "1.5|1.50|3/2|1 1/2",
+          "explain": "Multiply the three dimensions: 1.5 × 2 × 0.5 = 1.5 cubic centimeters."
+        },
+        {
+          "type": "order",
+          "prompt": "Order these shapes from smallest area to greatest area.",
+          "media": "📊📐",
+          "items": [
+            "Triangle: b=4, h=3",
+            "Parallelogram: b=4, h=2",
+            "Trapezoid: bases=3 and 5, h=3",
+            "Triangle: b=8, h=4"
+          ],
+          "explain": "The areas are 6, 8, 12, and 16 square units."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each shape and dimensions to its area or volume.",
+          "media": "🔗📏",
+          "pairs": [
+            [
+              "Triangle: b=6, h=4",
+              "12"
+            ],
+            [
+              "Parallelogram: b=5, h=3",
+              "15"
+            ],
+            [
+              "Trapezoid: bases=4 and 8, h=3",
+              "18"
+            ],
+            [
+              "Prism: 2 × 3 × 4",
+              "24"
+            ]
+          ],
+          "explain": "Use 1/2 bh for triangles, bh for parallelograms, 1/2(b1+b2)h for trapezoids, and lwh for prisms."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 7: Equation Fortress",
+      "icon": "🏰",
+      "desc": "TEKS 6.9 and 6.10 One-Step Equations, Inequalities, and Number-Line Solutions",
+      "slides": [
+        {
+          "title": "Unlock the Equation Fortress!",
+          "media": "🏰🔐",
+          "text": "An **equation** shows two equal amounts.\n\nA variable stands for an unknown number.\n\nUse **inverse operations** to solve.\n\nWorked example:\n**x + 7 = 19**.\n\nSubtract 7 from both sides.\n\nx = 19 - 7\nx = **12**.\n\nCheck: 12 + 7 = 19."
+        },
+        {
+          "title": "Inequality Gate!",
+          "media": "⚖️🚪",
+          "text": "An **inequality** compares values.\n\n> means greater than.\n< means less than.\n≥ means greater than or equal to.\n≤ means less than or equal to.\n\nWorked example:\nAt least 10 students are needed.\n\nLet s be the students.\n\n**s ≥ 10**.\n\nThe value 10 is allowed, and so are greater values."
+        },
+        {
+          "title": "Graph the Mystery!",
+          "media": "📏🕵️",
+          "text": "Show inequality solutions on a number line.\n\n**Open circle:** Endpoint is not included.\n\n**Closed circle:** Endpoint is included.\n\nWorked example:\n**x > 3**.\n\nDraw an open circle at 3.\nShade to the right.\n\nFor **x ≤ 3**:\nDraw a closed circle at 3.\nShade to the left.\n\nEvery shaded point is a solution!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 7: Equation Fortress",
+      "icon": "🔐",
+      "desc": "TEKS 6.9 and 6.10 Solve and Graph One-Step Equations and Inequalities",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "Solve x + 8 = 20.",
+          "media": "🔐➕",
+          "options": [
+            "12",
+            "28",
+            "8",
+            "10"
+          ],
+          "answer": 0,
+          "explain": "Subtract 8 from both sides. x = 20 - 8 = 12."
+        },
+        {
+          "type": "mc",
+          "prompt": "Solve 3x = 21.",
+          "media": "✖️🏰",
+          "options": [
+            "18",
+            "7",
+            "63",
+            "24"
+          ],
+          "answer": 1,
+          "explain": "Divide both sides by 3. x = 7."
+        },
+        {
+          "type": "mc",
+          "prompt": "A Houston club needs at least 10 students. Which inequality represents this?",
+          "media": "🏫⚖️",
+          "options": [
+            "s < 10",
+            "s > 10",
+            "s ≥ 10",
+            "s ≤ 10"
+          ],
+          "answer": 2,
+          "explain": "At least 10 includes 10 and every number greater than 10."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which number is a solution to x < 4?",
+          "media": "📏🔍",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "3"
+          ],
+          "answer": 3,
+          "explain": "3 is less than 4. The other choices are not less than 4."
+        },
+        {
+          "type": "tf",
+          "prompt": "The inequality x ≥ 2 includes x = 2.",
+          "media": "✅⚖️",
+          "answer": true,
+          "explain": "The symbol ≥ means greater than or equal to. The endpoint 2 is included."
+        },
+        {
+          "type": "input",
+          "prompt": "Solve y - 9 = 16.",
+          "media": "✏️🔐",
+          "answer": "25|twenty-five",
+          "explain": "Add 9 to both sides. y = 16 + 9 = 25."
+        },
+        {
+          "type": "order",
+          "prompt": "These numbers all solve x > -2. Order them from least to greatest.",
+          "media": "📊📏",
+          "items": [
+            "-1",
+            "0",
+            "1",
+            "2"
+          ],
+          "explain": "Each number is greater than -2. Their correct order is -1, 0, 1, 2."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each equation to its solution.",
+          "media": "🔗🔢",
+          "pairs": [
+            [
+              "x + 5 = 11",
+              "6"
+            ],
+            [
+              "x - 4 = 5",
+              "9"
+            ],
+            [
+              "3x = 12",
+              "4"
+            ],
+            [
+              "x ÷ 2 = 5",
+              "10"
+            ]
+          ],
+          "explain": "Use the opposite operation to isolate x."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 8: Coordinate Quest",
+      "icon": "🗺️",
+      "desc": "TEKS 6.11 Coordinate Plane, Ordered Pairs, and Four Quadrants",
+      "slides": [
+        {
+          "title": "Explore the Coordinate Plane!",
+          "media": "🗺️📍",
+          "text": "A coordinate plane has two number lines.\n\nThe horizontal line is the **x-axis**.\n\nThe vertical line is the **y-axis**.\n\nThey meet at the **origin (0,0)**.\n\nAn ordered pair is written **(x,y)**.\n\nWorked example:\nFor (4,3), move right 4 units.\nThen move up 3 units.\n\nYou have reached **(4,3)**!"
+        },
+        {
+          "title": "Meet the Four Quadrants!",
+          "media": "🧭➕➖",
+          "text": "The axes divide the plane into four **quadrants**.\n\n**Quadrant I:** (+,+)\n**Quadrant II:** (-,+)\n**Quadrant III:** (-,-)\n**Quadrant IV:** (+,-)\n\nWorked example:\nThe point **(-3,4)** has negative x and positive y.\n\nSo it lies in **Quadrant II**.\n\nPoints on the axes are not inside a quadrant."
+        },
+        {
+          "title": "Houston Coordinate Treasure!",
+          "media": "🏙️🎯",
+          "text": "Imagine a Houston treasure map.\n\nThe origin marks the starting spot.\n\nRight means positive x.\nLeft means negative x.\nUp means positive y.\nDown means negative y.\n\nWorked example:\nMove left 6 and down 3.\n\nThe treasure is at **(-6,-3)**.\n\nThat point lies in **Quadrant III**."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 8: Coordinate Explorer",
+      "icon": "🧭",
+      "desc": "TEKS 6.11 Plot, Locate, and Interpret Ordered Pairs in Four Quadrants",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "Which quadrant contains (-3,4)?",
+          "media": "🗺️📍",
+          "options": [
+            "Quadrant II",
+            "Quadrant I",
+            "Quadrant III",
+            "Quadrant IV"
+          ],
+          "answer": 0,
+          "explain": "Negative x and positive y place the point in Quadrant II."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which quadrant contains (5,-2)?",
+          "media": "🧭📍",
+          "options": [
+            "Quadrant I",
+            "Quadrant IV",
+            "Quadrant II",
+            "Quadrant III"
+          ],
+          "answer": 1,
+          "explain": "Positive x and negative y place the point in Quadrant IV."
+        },
+        {
+          "type": "mc",
+          "prompt": "What are the coordinates of the origin?",
+          "media": "🎯➕",
+          "options": [
+            "(1,1)",
+            "(0,1)",
+            "(0,0)",
+            "(1,0)"
+          ],
+          "answer": 2,
+          "explain": "The x-axis and y-axis meet at the origin (0,0)."
+        },
+        {
+          "type": "mc",
+          "prompt": "From the origin, move 6 units left and 3 units down. What point do you reach?",
+          "media": "🏙️🗺️",
+          "options": [
+            "(6,3)",
+            "(-3,-6)",
+            "(-6,3)",
+            "(-6,-3)"
+          ],
+          "answer": 3,
+          "explain": "Left gives x = -6. Down gives y = -3. The point is (-6,-3)."
+        },
+        {
+          "type": "tf",
+          "prompt": "The point (0,5) lies on the y-axis.",
+          "media": "✅📍",
+          "answer": true,
+          "explain": "A point with x = 0 lies on the y-axis."
+        },
+        {
+          "type": "input",
+          "prompt": "Which quadrant contains the point (-4,-7)? Enter its quadrant number.",
+          "media": "✏️🧭",
+          "answer": "3|III|Quadrant III|Quadrant 3",
+          "explain": "Both coordinates are negative, so the point lies in Quadrant III."
+        },
+        {
+          "type": "order",
+          "prompt": "Order these points from smallest x-coordinate to greatest x-coordinate.",
+          "media": "📊📍",
+          "items": [
+            "(-5,2)",
+            "(-2,-1)",
+            "(1,4)",
+            "(4,-3)"
+          ],
+          "explain": "The x-coordinates are -5, -2, 1, and 4."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each quadrant to an ordered pair.",
+          "media": "🔗🗺️",
+          "pairs": [
+            [
+              "Quadrant I",
+              "(2,3)"
+            ],
+            [
+              "Quadrant II",
+              "(-2,3)"
+            ],
+            [
+              "Quadrant III",
+              "(-2,-3)"
+            ],
+            [
+              "Quadrant IV",
+              "(2,-3)"
+            ]
+          ],
+          "explain": "Use the signs of x and y to identify each quadrant."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 9: Data Detective Island",
+      "icon": "🏝️",
+      "desc": "TEKS 6.12 and 6.13 Statistical Displays, Measures of Center, and Measures of Variability",
+      "slides": [
+        {
+          "title": "Meet the Data Detectives!",
+          "media": "🕵️📊",
+          "text": "Data can be **categorical** or **numerical**.\n\nCategorical data names groups, like favorite sports.\n\nNumerical data gives counts or measurements.\n\nUse these displays:\n**Dot plot:** Dots above values.\n**Stem-and-leaf plot:** Keeps individual numbers.\n**Histogram:** Groups numbers into intervals.\n**Scatterplot:** Shows paired numerical data.\n\nWorked example:\nFavorite teams: Astros 6, Rangers 4.\n\nThese are **categorical counts**."
+        },
+        {
+          "title": "Mean, Median, Mode, and Range",
+          "media": "📈🔢",
+          "text": "**Mean:** Add values and divide by their count.\n\n**Median:** Middle value when ordered.\n\n**Mode:** Most frequent value.\n\n**Range:** Greatest minus least.\n\nWorked example:\nData: 2, 4, 4, 6, 9.\n\nMean = 25 ÷ 5 = **5**.\nMedian = **4**.\nMode = **4**.\nRange = 9 - 2 = **7**."
+        },
+        {
+          "title": "Box Plot and Variability Mission",
+          "media": "📦📉",
+          "text": "A **box plot** uses five numbers: minimum, Q1, median, Q3, and maximum.\n\n**IQR = Q3 - Q1**.\n\n**MAD** is the mean of the absolute distances from the mean.\n\nWorked example:\nData: 2, 4, 6, 8, 10, 12, 14, 16.\n\nQ1 = 5 and Q3 = 13.\nIQR = **8**.\n\nFor data 2, 2, 4, 4:\nMean = 3.\nEach distance from 3 is 1.\nMAD = **1**."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 9: Data Detective",
+      "icon": "📊",
+      "desc": "TEKS 6.12 and 6.13 Graphical Displays, Mean, Median, Mode, Range, IQR, and MAD",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "A Houston class records scores of 2, 4, 6, and 8. What is the mean?",
+          "media": "🏫📊",
+          "options": [
+            "5",
+            "4",
+            "6",
+            "20"
+          ],
+          "answer": 0,
+          "explain": "Add the scores: 2 + 4 + 6 + 8 = 20. Divide by 4 to get 5."
+        },
+        {
+          "type": "mc",
+          "prompt": "Find the median of 3, 5, 9, 11, and 13.",
+          "media": "📈🔍",
+          "options": [
+            "5",
+            "9",
+            "11",
+            "13"
+          ],
+          "answer": 1,
+          "explain": "The ordered data has five values. The middle value is 9."
+        },
+        {
+          "type": "mc",
+          "prompt": "What is the range of 2, 7, 10, and 12?",
+          "media": "📏📊",
+          "options": [
+            "12",
+            "7",
+            "10",
+            "5"
+          ],
+          "answer": 2,
+          "explain": "Range = greatest - least = 12 - 2 = 10."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which example is categorical data?",
+          "media": "🐴⚾",
+          "options": [
+            "Student heights",
+            "Daily temperatures",
+            "Running distances",
+            "Favorite Texas animal"
+          ],
+          "answer": 3,
+          "explain": "Favorite Texas animal names categories. The other examples are numerical measurements."
+        },
+        {
+          "type": "tf",
+          "prompt": "A histogram groups numerical data into intervals.",
+          "media": "✅📊",
+          "answer": true,
+          "explain": "Histograms use bars to show frequencies for numerical intervals."
+        },
+        {
+          "type": "input",
+          "prompt": "The data are 2, 2, 4, 4. The mean is 3. What is the MAD?",
+          "media": "✏️📉",
+          "answer": "1|one",
+          "explain": "Every value is 1 unit from the mean. The mean absolute deviation is 1."
+        },
+        {
+          "type": "order",
+          "prompt": "Order this box plot's values from least to greatest.",
+          "media": "📦📊",
+          "items": [
+            "Minimum: 2",
+            "Q1: 4",
+            "Median: 6",
+            "Q3: 8",
+            "Maximum: 10"
+          ],
+          "explain": "A box plot's five-number summary goes from minimum to Q1, median, Q3, and maximum."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each data display to its purpose.",
+          "media": "🔗📊",
+          "pairs": [
+            [
+              "Dot plot",
+              "Dots for counts"
+            ],
+            [
+              "Stem-and-leaf",
+              "Splits number digits"
+            ],
+            [
+              "Histogram",
+              "Bars for intervals"
+            ],
+            [
+              "Box plot",
+              "Five-number summary"
+            ]
+          ],
+          "explain": "Each display organizes numerical information in a different way."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 10: Money Master City",
+      "icon": "💰",
+      "desc": "TEKS 6.14 Checking Accounts, Debit and Credit, Credit Reports, College Costs, and Lifetime Earnings",
+      "slides": [
+        {
+          "title": "Checking, Debit, and Credit!",
+          "media": "🏦💳",
+          "text": "A **checking account** helps manage deposits and payments.\n\nA **debit card** usually uses money from your bank account.\n\nA **credit card** lets you borrow money that must be repaid.\n\nWorked example:\nChecking balance = $200.\nDebit purchase = $75.\n\nNew balance = 200 - 75\n= **$125**.\n\nCredit cards may charge interest if balances are not paid as required."
+        },
+        {
+          "title": "Credit Report Detective",
+          "media": "📋🔍",
+          "text": "A **credit report** records important borrowing information.\n\nIt may show credit accounts, balances, and payment history.\n\nPaying bills on time can help build good credit.\n\nMissed payments can hurt your credit history.\n\nWorked example:\nA bill is $60.\nYou pay $60 by its due date.\n\nThe unpaid amount is **$0**.\n\nResponsible borrowing means planning for repayment."
+        },
+        {
+          "title": "College and Future Income",
+          "media": "🎓💰",
+          "text": "College and career training can affect future earnings.\n\nWays to pay include **savings, scholarships, grants, work, and student loans**.\n\nLoans usually require repayment.\n\nScholarships and grants generally do not.\n\nEducation often affects **lifetime income**, but earnings are not guaranteed.\n\nWorked example:\nTraining costs $2,000.\nA grant provides $800.\n\nRemaining cost = 2,000 - 800\n= **$1,200**.\n\nCompare costs, careers, and earnings carefully!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 10: Money Master",
+      "icon": "🪙",
+      "desc": "TEKS 6.14 Financial Accounts, Credit, College Funding, and Education-Related Earnings",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "Which payment method usually takes money directly from a checking account?",
+          "media": "💳🏦",
+          "options": [
+            "Debit card",
+            "Credit card",
+            "Student loan",
+            "Gift card"
+          ],
+          "answer": 0,
+          "explain": "A debit card usually deducts the purchase amount from a linked bank account."
+        },
+        {
+          "type": "mc",
+          "prompt": "What happens when someone uses a credit card to make a purchase?",
+          "media": "💳💰",
+          "options": [
+            "The purchase is always free",
+            "Money is borrowed and must be repaid",
+            "The bank gives unlimited money",
+            "No payment is ever needed"
+          ],
+          "answer": 1,
+          "explain": "A credit card uses borrowed money. The cardholder is responsible for repayment."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which information commonly appears on a credit report?",
+          "media": "📋🔍",
+          "options": [
+            "Favorite food",
+            "School lunch choice",
+            "Payment history",
+            "Favorite vacation spot"
+          ],
+          "answer": 2,
+          "explain": "Credit reports commonly include information about borrowing and payment history."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which way of paying for college generally does not require repayment?",
+          "media": "🎓🏦",
+          "options": [
+            "Student loan",
+            "Credit card borrowing",
+            "Personal loan",
+            "College grant"
+          ],
+          "answer": 3,
+          "explain": "College grants generally do not require repayment when their conditions are met."
+        },
+        {
+          "type": "tf",
+          "prompt": "People with more education always earn more money than everyone with less education.",
+          "media": "🎓❓",
+          "answer": false,
+          "explain": "More education is often associated with higher earnings, but individual incomes vary."
+        },
+        {
+          "type": "input",
+          "prompt": "A student has $200 in a checking account and spends $75 using a debit card. How many dollars remain?",
+          "media": "🏦✏️",
+          "answer": "125|$125",
+          "explain": "Subtract the purchase: $200 - $75 = $125."
+        },
+        {
+          "type": "order",
+          "prompt": "These are example yearly earnings. Order them from least to greatest.",
+          "media": "📊💰",
+          "items": [
+            "Job A: $28,000",
+            "Job B: $37,000",
+            "Job C: $49,000",
+            "Job D: $62,000"
+          ],
+          "explain": "The example earnings increase from $28,000 to $62,000. Actual earnings vary by job and person."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each financial term to its meaning.",
+          "media": "🔗🏦",
+          "pairs": [
+            [
+              "Checking account",
+              "Deposits and payments"
+            ],
+            [
+              "Debit card",
+              "Uses account funds"
+            ],
+            [
+              "Credit card",
+              "Borrow then repay"
+            ],
+            [
+              "Credit report",
+              "Borrowing history"
+            ]
+          ],
+          "explain": "Checking accounts manage money, debit uses account funds, credit involves borrowing, and reports track credit history."
+        }
+      ]
+    },
+    {
+      "type": "boss",
+      "title": "FINAL BOSS: The Grade 6 Math Guardian",
+      "icon": "🐉",
+      "desc": "BOSS BATTLE!",
+      "name": "Blaze the Friendly Math Dragon",
+      "emoji": "🐲",
+      "hp": 14,
+      "hearts": 3,
+      "timer": 30
+    }
+  ]
+}

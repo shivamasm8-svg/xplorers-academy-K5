@@ -1,0 +1,794 @@
+{
+    "worksheets":  [
+                       {
+                           "unit":  "TEKS 5.2",
+                           "title":  "Decimal Kingdom - Practice",
+                           "objective":  "I can represent, compare, order, and round decimals through thousandths using place value, expanded notation, and number lines.",
+                           "warmup":  "Example: Write 6.482 in expanded notation. Solution: 6 + 0.4 + 0.08 + 0.002.",
+                           "sections":  [
+                                            {
+                                                "heading":  "Part A: Skill Practice",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "Write 43.706 in expanded notation.",
+                                                                     "a":  "40 + 3 + 0.7 + 0.006"
+                                                                 },
+                                                                 {
+                                                                     "q":  "What is the value of the digit 8 in 12.084?",
+                                                                     "a":  "0.08 or 8 hundredths"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Write 0.609 as a fraction with a denominator of 1,000.",
+                                                                     "a":  "609/1,000"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Write the decimal represented by 5 ones, 3 tenths, 0 hundredths, and 7 thousandths.",
+                                                                     "a":  "5.307"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Compare 8.507 and 8.570 using \u003e, \u003c, or =.",
+                                                                     "a":  "8.507 \u003c 8.570"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Arrange these decimals from least to greatest: 0.805, 0.085, 0.850, 0.508.",
+                                                                     "a":  "0.085, 0.508, 0.805, 0.850"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Round 14.867 to the nearest tenth.",
+                                                                     "a":  "14.9"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Round 3.746 to the nearest hundredth.",
+                                                                     "a":  "3.75"
+                                                                 }
+                                                             ]
+                                            },
+                                            {
+                                                "heading":  "Part B: Word Problems",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "A Houston weather station records 1.375 inches of rain on Monday and 1.257 inches on Tuesday. Which day has more rain, and by how much?",
+                                                                     "a":  "Monday; 0.118 inches more"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A Texas hiking trail is 2.685 kilometers long. Round its length to the nearest hundredth of a kilometer.",
+                                                                     "a":  "2.69 kilometers"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Two items at H-E-B cost $1.09 and $1.90. Which item costs more, and what is the difference?",
+                                                                     "a":  "$1.90 item; $0.81 more"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A Texas student builds a model using 1,000 identical small cubes. The student colors 347 cubes. What decimal represents the colored part of the whole model?",
+                                                                     "a":  "0.347"
+                                                                 }
+                                                             ]
+                                            },
+                                            {
+                                                "heading":  "Part C: Challenge",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "A number line from 5.406 to 5.408 is divided into 2 equal intervals. What decimal is exactly halfway between the endpoints? Explain using thousandths.",
+                                                                     "a":  "5.407; one thousandth above 5.406"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Use the digits 2, 4, and 7 exactly once after the decimal point to make the greatest and smallest possible decimals less than 1. Find their difference.",
+                                                                     "a":  "0.742 and 0.247; difference 0.495"
+                                                                 }
+                                                             ]
+                                            }
+                                        ]
+                       },
+                       {
+                           "unit":  "TEKS 5.3",
+                           "title":  "Multiplication Volcano - Practice",
+                           "objective":  "I can multiply three-digit numbers by two-digit numbers, divide whole numbers by two-digit divisors, estimate products and quotients, and interpret remainders.",
+                           "warmup":  "Example: Multiply 135 x 24. Solution: 135 x 20 = 2,700 and 135 x 4 = 540. Add 2,700 + 540 = 3,240.",
+                           "sections":  [
+                                            {
+                                                "heading":  "Part A: Skill Practice",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "Multiply 248 x 35.",
+                                                                     "a":  "8,680"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Multiply 376 x 24.",
+                                                                     "a":  "9,024"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Multiply 509 x 18.",
+                                                                     "a":  "9,162"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Divide 864 by 24.",
+                                                                     "a":  "36"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Divide 2,592 by 36.",
+                                                                     "a":  "72"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Divide 4,185 by 45.",
+                                                                     "a":  "93"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Divide 1,907 by 16. Write the quotient and remainder.",
+                                                                     "a":  "119 R3"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Estimate 612 x 29 by rounding 612 to 600 and 29 to 30.",
+                                                                     "a":  "18,000"
+                                                                 }
+                                                             ]
+                                            },
+                                            {
+                                                "heading":  "Part B: Word Problems",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "A Texas school library receives 134 boxes containing 28 books in each box. How many books arrive altogether?",
+                                                                     "a":  "3,752 books"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A Houston rodeo has 3,850 wristbands. Volunteers put 24 wristbands in each complete package. How many complete packages can they make, and how many wristbands remain?",
+                                                                     "a":  "160 complete packages; 10 wristbands remain"
+                                                                 },
+                                                                 {
+                                                                     "q":  "An Astros stadium section has 216 seats. If there are 37 identical sections, how many seats are there altogether?",
+                                                                     "a":  "7,992 seats"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A Texas school district needs to transport 4,536 students. Each bus can carry 42 students. How many buses are needed?",
+                                                                     "a":  "108 buses"
+                                                                 }
+                                                             ]
+                                            },
+                                            {
+                                                "heading":  "Part C: Challenge",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "A Texas school orders 175 pencils for each of 32 classrooms. Students use 1,840 pencils during the semester. How many unused pencils remain?",
+                                                                     "a":  "3,760 pencils; 175 x 32 - 1,840 = 3,760"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A Texas farmer harvests 4,025 oranges and packs them in boxes holding 28 oranges each. What is the minimum number of boxes needed to pack every orange? Explain how the remainder affects the answer.",
+                                                                     "a":  "144 boxes; 143 full boxes with 21 oranges remaining require one more box"
+                                                                 }
+                                                             ]
+                                            }
+                                        ]
+                       },
+                       {
+                           "unit":  "TEKS 5.3",
+                           "title":  "Decimal Operations Ocean - Practice",
+                           "objective":  "I can add, subtract, multiply, and divide decimals using place value, models, standard algorithms, and estimation.",
+                           "warmup":  "Example: Multiply 2.5 x 1.4. Solution: 25 x 14 = 350. Both factors have one decimal place, so 2.5 x 1.4 = 3.50.",
+                           "sections":  [
+                                            {
+                                                "heading":  "Part A: Skill Practice",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "Add 35.67 + 28.49.",
+                                                                     "a":  "64.16"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Subtract 80.00 - 26.85.",
+                                                                     "a":  "53.15"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Multiply 2.4 x 1.3.",
+                                                                     "a":  "3.12"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Multiply 3.75 x 4.",
+                                                                     "a":  "15.00"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Multiply 4.2 x 0.6.",
+                                                                     "a":  "2.52"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Divide 76.8 by 12.",
+                                                                     "a":  "6.4"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Divide 92.4 by 7.",
+                                                                     "a":  "13.2"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Divide 105.84 by 12.",
+                                                                     "a":  "8.82"
+                                                                 }
+                                                             ]
+                                            },
+                                            {
+                                                "heading":  "Part B: Word Problems",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "At H-E-B, a shopper buys fruit for $28.75, vegetables for $14.68, and bread for $9.50. What is the total cost?",
+                                                                     "a":  "$52.93"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A Texas farmer sells 12 bags of vegetables for $3.45 each. How much money does the farmer collect?",
+                                                                     "a":  "$41.40"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A Houston science teacher divides 95.04 liters of water equally among 12 containers. How many liters go into each container?",
+                                                                     "a":  "7.92 liters"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A Texas weather station records 2.45 inches of rain. Another station records 0.78 inches less. How much rain does the second station record?",
+                                                                     "a":  "1.67 inches"
+                                                                 }
+                                                             ]
+                                            },
+                                            {
+                                                "heading":  "Part C: Challenge",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "A Texas aquarium begins with 125.60 liters of water. Workers fill 8 buckets with 12.75 liters each. How much water remains in the aquarium?",
+                                                                     "a":  "23.60 liters; 125.60 - (8 x 12.75) = 23.60"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A Houston craft shop sells 16 gift baskets for $14.25 each. The total cost of materials is $78.40. How much money remains after paying for the materials?",
+                                                                     "a":  "$149.60; (16 x 14.25) - 78.40 = 149.60"
+                                                                 }
+                                                             ]
+                                            }
+                                        ]
+                       },
+                       {
+                           "unit":  "TEKS 5.3",
+                           "title":  "Fraction Heroes Fortress - Practice",
+                           "objective":  "I can add and subtract fractions with unlike denominators, multiply whole numbers by fractions, and divide whole numbers and unit fractions.",
+                           "warmup":  "Example: Add 1/2 + 1/3. Solution: 1/2 = 3/6 and 1/3 = 2/6. Add 3/6 + 2/6 = 5/6.",
+                           "sections":  [
+                                            {
+                                                "heading":  "Part A: Skill Practice",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "Add 3/4 + 1/6. Give the answer in simplest form.",
+                                                                     "a":  "11/12"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Subtract 7/8 - 1/3.",
+                                                                     "a":  "13/24"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Add 2/5 + 3/10.",
+                                                                     "a":  "7/10"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Add 1 2/3 + 2 1/6.",
+                                                                     "a":  "3 5/6"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Subtract 3 1/4 - 1 3/4.",
+                                                                     "a":  "1 1/2"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Multiply 5 x 3/8. Give the answer as a mixed number.",
+                                                                     "a":  "1 7/8"
+                                                                 },
+                                                                 {
+                                                                     "q":  "How many one-sixth-size pieces are contained in 4 wholes? Write the division equation and answer.",
+                                                                     "a":  "4 divided by 1/6 = 24"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Divide 1/3 equally among 4 people. What fraction of the original whole does each person receive?",
+                                                                     "a":  "1/12"
+                                                                 }
+                                                             ]
+                                            },
+                                            {
+                                                "heading":  "Part B: Word Problems",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "A Texas hiker walks 3/5 mile in the morning and 1/4 mile in the afternoon. What is the total distance walked?",
+                                                                     "a":  "17/20 mile"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A Houston bakery has 2 1/2 cups of flour. It uses 3/4 cup for a recipe. How much flour remains?",
+                                                                     "a":  "1 3/4 cups"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A Texas rancher uses 2/3 of a bag of feed each day. How many bags of feed are used in 6 days?",
+                                                                     "a":  "4 bags"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A student has 1/2 gallon of lemonade and shares it equally among 5 containers. What fraction of a gallon goes into each container?",
+                                                                     "a":  "1/10 gallon"
+                                                                 }
+                                                             ]
+                                            },
+                                            {
+                                                "heading":  "Part C: Challenge",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "A Texas rancher has 3 1/4 bales of feed and receives another 5/6 bale. The rancher then uses 1 1/2 bales. How much feed remains?",
+                                                                     "a":  "2 7/12 bales"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A Texas baker has 5 cups of milk. Each batch of muffins requires 1/4 cup. After making 12 batches, how many more complete batches can the baker make?",
+                                                                     "a":  "8 more batches; 5 divided by 1/4 = 20 total batches"
+                                                                 }
+                                                             ]
+                                            }
+                                        ]
+                       },
+                       {
+                           "unit":  "TEKS 5.4",
+                           "title":  "Algebra Galaxy - Practice",
+                           "objective":  "I can identify prime and composite numbers, use the order of operations, write numerical expressions, solve equations, and find number pattern rules.",
+                           "warmup":  "Example: Evaluate 36 - [4 x (3 + 2)]. Solution: 3 + 2 = 5, then 4 x 5 = 20, then 36 - 20 = 16.",
+                           "sections":  [
+                                            {
+                                                "heading":  "Part A: Skill Practice",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "Is 31 prime or composite? Explain using its factors.",
+                                                                     "a":  "Prime; its only positive factors are 1 and 31"
+                                                                 },
+                                                                 {
+                                                                     "q":  "List all positive factors of 36.",
+                                                                     "a":  "1, 2, 3, 4, 6, 9, 12, 18, 36"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Is 27 prime or composite? Give two factor pairs.",
+                                                                     "a":  "Composite; 1 x 27 and 3 x 9"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Evaluate 48 - [2 x (7 + 5)].",
+                                                                     "a":  "24"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Evaluate 6 + 4 x 8 using the correct order of operations.",
+                                                                     "a":  "38"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Write a numerical expression for \u00277 more than 3 times 12.\u0027 Do not evaluate it.",
+                                                                     "a":  "3 x 12 + 7"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Solve the equation 5 x n + 9 = 54.",
+                                                                     "a":  "n = 9"
+                                                                 },
+                                                                 {
+                                                                     "q":  "An input-output table follows y = 4 x x + 3, where the second x means multiplication by the input x. What is y when x = 6?",
+                                                                     "a":  "27"
+                                                                 }
+                                                             ]
+                                            },
+                                            {
+                                                "heading":  "Part B: Word Problems",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "An H-E-B employee arranges 8 shelves with 15 cans on each shelf. There are 12 extra cans. Write a numerical expression for the total number of cans without evaluating it.",
+                                                                     "a":  "(8 x 15) + 12"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A Houston school has 37 students in a math club. Is 37 prime or composite? Explain.",
+                                                                     "a":  "Prime; its only positive factors are 1 and 37"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A Texas fundraiser sells 4 boxes with 16 cookies in each box. After selling 25 cookies, how many cookies remain?",
+                                                                     "a":  "39 cookies; (4 x 16) - 25 = 39"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A Texas museum uses a ticket-number machine. Input 2 produces 11, input 3 produces 15, and input 4 produces 19. Find the rule and the output for input 9.",
+                                                                     "a":  "Multiply the input by 4 and add 3; output 39"
+                                                                 }
+                                                             ]
+                                            },
+                                            {
+                                                "heading":  "Part C: Challenge",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "Evaluate 150 - [6 x (4 + 9)] + 12. Show the order in which the operations are completed.",
+                                                                     "a":  "84; 4 + 9 = 13, 6 x 13 = 78, then 150 - 78 + 12 = 84"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Solve 3 x (n + 8) = 72. Explain how you find n and check your answer.",
+                                                                     "a":  "n = 16; 72 divided by 3 = 24, then 24 - 8 = 16"
+                                                                 }
+                                                             ]
+                                            }
+                                        ]
+                       },
+                       {
+                           "unit":  "TEKS 5.4 \u0026 5.6",
+                           "title":  "Volume Fortress - Practice",
+                           "objective":  "I can calculate the volume of rectangular prisms using unit cubes and formulas, find missing dimensions, and distinguish area, perimeter, and volume.",
+                           "warmup":  "Example: A rectangular prism is 6 cm long, 4 cm wide, and 3 cm high. Solution: V = 6 x 4 x 3 = 72 cubic centimeters.",
+                           "sections":  [
+                                            {
+                                                "heading":  "Part A: Skill Practice",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "A rectangular prism is 4 units long, 3 units wide, and 5 units high. Find its volume.",
+                                                                     "a":  "60 cubic units"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A prism contains 6 layers with 24 unit cubes in each layer. What is its total volume?",
+                                                                     "a":  "144 cubic units"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Find the volume of a prism measuring 12 cm by 5 cm by 4 cm.",
+                                                                     "a":  "240 cubic centimeters"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A rectangular prism has a base area of 45 square inches and a height of 7 inches. Find its volume.",
+                                                                     "a":  "315 cubic inches"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A prism has a volume of 216 cubic units. Its length is 9 units and its width is 4 units. Find its height.",
+                                                                     "a":  "6 units"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A cube has edges measuring 6 meters. Find its volume.",
+                                                                     "a":  "216 cubic meters"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A rectangle is 13 units long and 8 units wide. Find its area.",
+                                                                     "a":  "104 square units"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Find the perimeter of a rectangle measuring 13 units by 8 units.",
+                                                                     "a":  "42 units"
+                                                                 }
+                                                             ]
+                                            },
+                                            {
+                                                "heading":  "Part B: Word Problems",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "An H-E-B storage box is 3 feet long, 4 feet wide, and 7 feet high. What is its volume?",
+                                                                     "a":  "84 cubic feet"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A Houston aquarium has a rectangular inside space that is 8 feet long, 5 feet wide, and 6 feet high. What is its volume?",
+                                                                     "a":  "240 cubic feet"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A Texas farm storage bin has a rectangular base area of 32 square feet and a height of 9 feet. What is its volume?",
+                                                                     "a":  "288 cubic feet"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A Texas school builds a rectangular display using unit cubes. Each layer has 10 rows of 4 cubes, and the display is 3 layers high. How many cubes are used?",
+                                                                     "a":  "120 unit cubes"
+                                                                 }
+                                                             ]
+                                            },
+                                            {
+                                                "heading":  "Part C: Challenge",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "A rectangular shipping box has a volume of 540 cubic centimeters. Its length is 15 cm and its width is 6 cm. Find its height.",
+                                                                     "a":  "6 cm; 540 divided by (15 x 6) = 6"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A Texas garden has a rectangular base measuring 14 feet by 9 feet. A rectangular-prism soil bed with this base is filled to a height of 3 feet. Find the base area, base perimeter, and soil-bed volume.",
+                                                                     "a":  "Area: 126 square feet; perimeter: 46 feet; volume: 378 cubic feet"
+                                                                 }
+                                                             ]
+                                            }
+                                        ]
+                       },
+                       {
+                           "unit":  "TEKS 5.5",
+                           "title":  "Geometry Hierarchy City - Practice",
+                           "objective":  "I can classify triangles and quadrilaterals by their attributes and explain how geometric shapes belong to larger and smaller groups.",
+                           "warmup":  "Example: A quadrilateral has four equal sides and four right angles. Solution: It is a square. It is also a rectangle, rhombus, parallelogram, and quadrilateral.",
+                           "sections":  [
+                                            {
+                                                "heading":  "Part A: Skill Practice",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "A quadrilateral has four equal sides and four right angles. What is its most specific name?",
+                                                                     "a":  "Square"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Every rectangle belongs to what larger quadrilateral group with two pairs of parallel sides?",
+                                                                     "a":  "Parallelograms"
+                                                                 },
+                                                                 {
+                                                                     "q":  "An equilateral triangle has three equal sides. Can it also be classified as isosceles when isosceles means at least two equal sides?",
+                                                                     "a":  "Yes"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A triangle has side lengths of 6 cm, 6 cm, and 10 cm. Classify it by its sides.",
+                                                                     "a":  "Isosceles triangle"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A triangle has side lengths of 4 cm, 5 cm, and 6 cm. Classify it by its sides.",
+                                                                     "a":  "Scalene triangle"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A triangle has angles of 38 degrees, 52 degrees, and 90 degrees. Classify it by its angles.",
+                                                                     "a":  "Right triangle"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A triangle has angles of 110 degrees, 35 degrees, and 35 degrees. Classify it by its angles and sides.",
+                                                                     "a":  "Obtuse isosceles triangle"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A quadrilateral has four right angles and two different lengths for adjacent sides. What is its most specific name?",
+                                                                     "a":  "Rectangle that is not a square"
+                                                                 }
+                                                             ]
+                                            },
+                                            {
+                                                "heading":  "Part B: Word Problems",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "A Texas school uses square floor tiles. Name three larger shape groups to which each square tile belongs.",
+                                                                     "a":  "Rectangles, rhombuses, and parallelograms"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A Texas quilt maker uses a quadrilateral with four equal sides but no right angles. What is the shape\u0027s most specific name?",
+                                                                     "a":  "Rhombus"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A triangular garden at a Houston school has sides measuring 9 meters, 9 meters, and 9 meters. Classify the garden by its sides.",
+                                                                     "a":  "Equilateral triangle; also isosceles"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A Texas park has a triangular sign with angles of 100 degrees, 40 degrees, and 40 degrees. Classify it by its angles and by its sides.",
+                                                                     "a":  "Obtuse isosceles triangle"
+                                                                 }
+                                                             ]
+                                            },
+                                            {
+                                                "heading":  "Part C: Challenge",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "A quadrilateral has two pairs of parallel opposite sides and four equal sides, but none of its angles are right angles. Name its most specific shape and two larger shape groups to which it belongs.",
+                                                                     "a":  "Rhombus; also a parallelogram and quadrilateral"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A student says, \u0027Every rectangle is a square, and every square is a rectangle.\u0027 Which statement is correct? Explain using side lengths and angles.",
+                                                                     "a":  "Every square is a rectangle, but not every rectangle is a square; squares have four equal sides and four right angles"
+                                                                 }
+                                                             ]
+                                            }
+                                        ]
+                       },
+                       {
+                           "unit":  "TEKS 5.7 \u0026 5.8",
+                           "title":  "Coordinate Quest - Practice",
+                           "objective":  "I can convert measurements within the same system, graph ordered pairs in the first quadrant, and use input-output patterns to find coordinates.",
+                           "warmup":  "Example: Plot the point (4, 3). Solution: Start at (0, 0), move 4 units right along the x-axis, then 3 units up along the y-axis.",
+                           "sections":  [
+                                            {
+                                                "heading":  "Part A: Skill Practice",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "Convert 3.75 meters into centimeters.",
+                                                                     "a":  "375 centimeters"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Convert 2.4 kilograms into grams.",
+                                                                     "a":  "2,400 grams"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Convert 4.25 liters into milliliters.",
+                                                                     "a":  "4,250 milliliters"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Convert 5 1/2 yards into feet.",
+                                                                     "a":  "16 1/2 feet"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Convert 3 miles into feet. Use 1 mile = 5,280 feet.",
+                                                                     "a":  "15,840 feet"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Start at the origin of a coordinate plane. Move 6 units right and 2 units up. Write the ordered pair.",
+                                                                     "a":  "(6, 2)"
+                                                                 },
+                                                                 {
+                                                                     "q":  "For the point (4, 9), identify the x-coordinate and y-coordinate.",
+                                                                     "a":  "x = 4; y = 9"
+                                                                 },
+                                                                 {
+                                                                     "q":  "An input-output rule is y = 2 x x + 3, meaning multiply input x by 2 and add 3. What ordered pair is produced when x = 5?",
+                                                                     "a":  "(5, 13)"
+                                                                 }
+                                                             ]
+                                            },
+                                            {
+                                                "heading":  "Part B: Word Problems",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "A Houston runner completes a race measuring 2.75 kilometers. How many meters does the runner travel?",
+                                                                     "a":  "2,750 meters"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A Texas science class begins with 3.5 liters of water. Students use 850 milliliters. How many milliliters remain?",
+                                                                     "a":  "2,650 milliliters"
+                                                                 },
+                                                                 {
+                                                                     "q":  "On a coordinate map of a Texas park, a picnic area is at (2, 4) and a playground is at (7, 4). How far apart are they horizontally, measured in grid units?",
+                                                                     "a":  "5 grid units"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A school uses the pattern y = 3 x x + 1, meaning multiply the input x by 3 and add 1. What point should be graphed when x = 4?",
+                                                                     "a":  "(4, 13)"
+                                                                 }
+                                                             ]
+                                            },
+                                            {
+                                                "heading":  "Part C: Challenge",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "A Texas hiker walks 2.5 miles and then another 1,320 feet. How many miles does the hiker walk altogether? Use 5,280 feet = 1 mile.",
+                                                                     "a":  "2.75 miles"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A number machine uses the rule y = 2 x x + 3, meaning double the input and add 3. Make ordered pairs for x = 1, 2, and 3. Then find the horizontal and vertical changes from the first point to the third point.",
+                                                                     "a":  "(1, 5), (2, 7), (3, 9); horizontal change 2 units, vertical change 4 units"
+                                                                 }
+                                                             ]
+                                            }
+                                        ]
+                       },
+                       {
+                           "unit":  "TEKS 5.9",
+                           "title":  "Data Detective Island - Practice",
+                           "objective":  "I can organize and interpret data using frequency tables, dot plots, stem-and-leaf plots, and scatterplots, and solve one-step and two-step data problems.",
+                           "warmup":  "Example: A dot plot has 3 dots above 2, 5 dots above 3, and 2 dots above 4. Solution: There are 10 data values in all, and the mode is 3.",
+                           "sections":  [
+                                            {
+                                                "heading":  "Part A: Skill Practice",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "A frequency table shows apples: 7, oranges: 9, bananas: 5, and pears: 3. How many fruits are counted altogether?",
+                                                                     "a":  "24 fruits"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A dot plot shows 2 dots above 1, 4 dots above 2, and 3 dots above 3. How many observations are recorded?",
+                                                                     "a":  "9 observations"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A dot plot shows 0.5: 2 dots, 0.75: 5 dots, and 1.0: 3 dots. What is the mode?",
+                                                                     "a":  "0.75"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A stem-and-leaf plot shows 2 | 3 6 and 3 | 1 5. The key says 2 | 3 = 23. List all values from least to greatest.",
+                                                                     "a":  "23, 26, 31, 35"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A decimal stem-and-leaf plot shows 1 | 2 5 and 2 | 1 4. The key says 1 | 2 = 1.2. What is the greatest value?",
+                                                                     "a":  "2.4"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A scatterplot contains the points (1, 4), (2, 7), (3, 10), and (4, 13). As x increases, what happens to y?",
+                                                                     "a":  "y increases by 3 each time x increases by 1"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A dot plot shows reading times of 1/4 hour: 2 dots, 1/2 hour: 3 dots, and 3/4 hour: 1 dot. How many students are represented?",
+                                                                     "a":  "6 students"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A data set contains 2.3, 2.8, 3.1, and 3.5. What is the range?",
+                                                                     "a":  "1.2"
+                                                                 }
+                                                             ]
+                                            },
+                                            {
+                                                "heading":  "Part B: Word Problems",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "A Texas wildlife survey shows deer: 14, armadillos: 9, rabbits: 18, and coyotes: 7. How many more deer and rabbits combined were counted than armadillos and coyotes combined?",
+                                                                     "a":  "16 more animals"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A Houston weather dot plot records rainfall amounts: 0.25 inches: 2 dots, 0.50 inches: 4 dots, and 0.75 inches: 3 dots. How many days had at least 0.50 inches of rain?",
+                                                                     "a":  "7 days"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A stem-and-leaf plot records afternoon temperatures in Austin. It shows 7 | 4 8 and 8 | 1 3 7. The key says 7 | 4 = 74 degrees. What is the temperature range?",
+                                                                     "a":  "13 degrees"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A scatterplot of practice hours and successful basketball shots contains (1, 6), (2, 9), (3, 12), and (4, 15). Describe the association between practice hours and successful shots in this data.",
+                                                                     "a":  "Positive association; more practice hours are associated with more successful shots"
+                                                                 }
+                                                             ]
+                                            },
+                                            {
+                                                "heading":  "Part C: Challenge",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "A Texas class records reading time in a dot plot: 1/4 hour: 3 dots, 1/2 hour: 4 dots, and 3/4 hour: 2 dots. How many students are represented, and what is their combined reading time?",
+                                                                     "a":  "9 students; 4 1/4 hours total"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A scatterplot shows the pairs (1, 6), (2, 9), (3, 12), and (4, 15). Find a rule that fits all the points. If the pattern continues, predict y when x = 6.",
+                                                                     "a":  "Multiply x by 3 and add 3; y = 21"
+                                                                 }
+                                                             ]
+                                            }
+                                        ]
+                       },
+                       {
+                           "unit":  "TEKS 5.10",
+                           "title":  "Money Master City - Practice",
+                           "objective":  "I can identify types of taxes, calculate gross and net income, compare payment methods, create balanced budgets, and use financial records to make smart decisions.",
+                           "warmup":  "Example: A worker earns $900 before deductions. Taxes and other deductions total $145. Solution: Net income = $900 - $145 = $755.",
+                           "sections":  [
+                                            {
+                                                "heading":  "Part A: Skill Practice",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "What type of tax is commonly taken from wages to help fund Social Security and Medicare?",
+                                                                     "a":  "Payroll tax"
+                                                                 },
+                                                                 {
+                                                                     "q":  "What type of tax is added to the price of many taxable purchases?",
+                                                                     "a":  "Sales tax"
+                                                                 },
+                                                                 {
+                                                                     "q":  "What type of tax is based on the taxable value of a home or other real property?",
+                                                                     "a":  "Property tax"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A worker earns $850 in gross pay. Taxes and other deductions total $135. What is the net pay?",
+                                                                     "a":  "$715"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A purchase costs $50 before tax. The sales tax is 6 cents for every dollar spent. How much sales tax is charged?",
+                                                                     "a":  "$3"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Which payment method usually takes money directly from a linked checking account: credit card or debit card?",
+                                                                     "a":  "Debit card"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A family has $1,000 in monthly net income. It budgets $400 for rent, $350 for other expenses, and $150 for saving. How much remains unallocated?",
+                                                                     "a":  "$100"
+                                                                 },
+                                                                 {
+                                                                     "q":  "Name two financial records that can help a family track spending.",
+                                                                     "a":  "Receipts and bank statements"
+                                                                 }
+                                                             ]
+                                            },
+                                            {
+                                                "heading":  "Part B: Word Problems",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "A Houston worker earns $1,450 in gross pay for a pay period. Federal income tax, payroll tax, and other deductions total $230. What is the worker\u0027s net pay?",
+                                                                     "a":  "$1,220"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A shopper at H-E-B buys taxable goods costing $80 before tax. For this problem, the sales tax is 8 cents for every dollar spent. How much sales tax is charged, and what is the final total?",
+                                                                     "a":  "Sales tax: $6.40; total: $86.40"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A Texas student sells handmade items for $280. Supplies cost $120, booth rental costs $45, and packaging costs $35. What is the profit?",
+                                                                     "a":  "$80"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A family reviews receipts for purchases of $22.75, $14.25, and $8.50. What is the total amount recorded on the receipts?",
+                                                                     "a":  "$45.50"
+                                                                 }
+                                                             ]
+                                            },
+                                            {
+                                                "heading":  "Part C: Challenge",
+                                                "problems":  [
+                                                                 {
+                                                                     "q":  "A Houston family has $2,400 in monthly net income. Its planned expenses are rent: $980, food: $460, transportation: $260, utilities: $185, and savings: $300. How much remains for other expenses? Does the plan stay within the family\u0027s income?",
+                                                                     "a":  "$215 remains; yes, planned expenses and savings total $2,185"
+                                                                 },
+                                                                 {
+                                                                     "q":  "A Texas student has a part-time job paying $275 in gross wages each week. Assume federal income tax withholding is $22 per week and payroll tax withholding is $21 per week, with no other deductions. Find weekly net pay and total net pay for four weeks.",
+                                                                     "a":  "Weekly net pay: $232; four-week net pay: $928"
+                                                                 }
+                                                             ]
+                                            }
+                                        ]
+                       }
+                   ]
+}

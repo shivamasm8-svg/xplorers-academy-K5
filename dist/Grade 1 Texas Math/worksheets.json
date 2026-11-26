@@ -1,0 +1,636 @@
+{
+  "worksheets": [
+    {
+      "unit": "TEKS 1.2",
+      "title": "Number Castle - Practice",
+      "objective": "I can count, build, compare, and order numbers up to 120 using tens and ones.",
+      "warmup": "Example: What number has 5 tens and 3 ones? Solution: 50 + 3 = 53.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "How many tens and ones are in 47?",
+              "a": "4 tens and 7 ones"
+            },
+            {
+              "q": "Write the number made of 6 tens and 2 ones.",
+              "a": "62"
+            },
+            {
+              "q": "Write 91 as tens and ones using addition.",
+              "a": "90 + 1"
+            },
+            {
+              "q": "What number is made of 10 tens?",
+              "a": "100"
+            },
+            {
+              "q": "What number is 1 more than 109?",
+              "a": "110"
+            },
+            {
+              "q": "What number is 1 less than 70?",
+              "a": "69"
+            },
+            {
+              "q": "Fill in the correct sign: 84 ___ 48. Use >, <, or =.",
+              "a": ">"
+            },
+            {
+              "q": "Put these numbers in order from smallest to biggest: 107, 70, 117, 101.",
+              "a": "70, 101, 107, 117"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "A Houston teacher has 5 bundles of 10 pencils and 3 single pencils. How many pencils are there?",
+              "a": "53 pencils"
+            },
+            {
+              "q": "At a Texas rodeo, one game has 98 players. Another game has 89 players. Which game has more players?",
+              "a": "The game with 98 players"
+            },
+            {
+              "q": "A Texas school has 120 chairs. Ten chairs are moved to another room. How many chairs remain?",
+              "a": "110 chairs"
+            },
+            {
+              "q": "A number line has marks at 60, 70, a missing number, and 90. The marks are equally spaced. What is the missing number?",
+              "a": "80"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "A mystery number has 8 tens and 12 ones. What is the number?",
+              "a": "92"
+            },
+            {
+              "q": "One number has 9 tens and 12 ones. Another has 10 tens and 1 one. Which number is greater?",
+              "a": "102 is greater than 101"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 1.3",
+      "title": "Addition Forest - Practice",
+      "objective": "I can add and subtract numbers within 20, make 10, and solve math stories.",
+      "warmup": "Example: Solve 8 + 6 by making 10. Solution: 8 + 2 = 10. Add 4 more. 10 + 4 = 14.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "Add 8 + 5.",
+              "a": "13"
+            },
+            {
+              "q": "Subtract 16 - 7.",
+              "a": "9"
+            },
+            {
+              "q": "Add 9 + 6.",
+              "a": "15"
+            },
+            {
+              "q": "Subtract 18 - 9.",
+              "a": "9"
+            },
+            {
+              "q": "Add all three numbers: 4 + 6 + 7.",
+              "a": "17"
+            },
+            {
+              "q": "Find the missing number: 7 + ___ = 13.",
+              "a": "6"
+            },
+            {
+              "q": "How many more do you need to make 10? 5 + ___ = 10.",
+              "a": "5"
+            },
+            {
+              "q": "Are these equal? 8 + 4 and 6 + 6.",
+              "a": "Yes; both equal 12"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "At a Houston park, Mia sees 7 blue birds and 6 red birds. How many birds does she see?",
+              "a": "13 birds"
+            },
+            {
+              "q": "A Texas farmer has 16 apples. He gives away 8 apples. How many apples are left?",
+              "a": "8 apples"
+            },
+            {
+              "q": "A class plants 5 bluebonnets, 4 roses, and 3 sunflowers. How many flowers do they plant?",
+              "a": "12 flowers"
+            },
+            {
+              "q": "Sam has 6 stickers. His friend gives him some more. Now Sam has 15 stickers. How many stickers did his friend give him?",
+              "a": "9 stickers"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "A Texas classroom has 19 crayons. Students use 7 red crayons and 5 blue crayons. How many crayons are left?",
+              "a": "7 crayons"
+            },
+            {
+              "q": "A Houston child collects 8 shells in the morning and 6 in the afternoon. Then the child gives away 9 shells. How many shells remain?",
+              "a": "5 shells"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 1.4",
+      "title": "Coin Treasure Island - Practice",
+      "objective": "I can name coins, find their values, and skip count by 2s, 5s, and 10s.",
+      "warmup": "Example: You have 2 nickels and 3 pennies. Solution: 5 + 5 + 1 + 1 + 1 = 13 cents.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "How many cents is one penny worth?",
+              "a": "1 cent"
+            },
+            {
+              "q": "How many cents is one dime worth?",
+              "a": "10 cents"
+            },
+            {
+              "q": "How many cents is one quarter worth?",
+              "a": "25 cents"
+            },
+            {
+              "q": "What is the value of 2 nickels?",
+              "a": "10 cents"
+            },
+            {
+              "q": "What is the value of 3 dimes?",
+              "a": "30 cents"
+            },
+            {
+              "q": "What is the value of 1 quarter and 1 nickel?",
+              "a": "30 cents"
+            },
+            {
+              "q": "Count by 2s. Fill in the missing number: 2, 4, 6, 8, ___.",
+              "a": "10"
+            },
+            {
+              "q": "Count by 5s. Fill in the missing number: 5, 10, 15, 20, ___.",
+              "a": "25"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "At a Houston school, Leo has 1 dime, 1 nickel, and 2 pennies. How many cents does he have?",
+              "a": "17 cents"
+            },
+            {
+              "q": "At a Texas fair, Anna finds 2 dimes and 1 quarter. How many cents does she find?",
+              "a": "45 cents"
+            },
+            {
+              "q": "A student saves 4 nickels in a piggy bank. How many cents are saved?",
+              "a": "20 cents"
+            },
+            {
+              "q": "At a school store, Ben has 2 quarters and 3 pennies. How many cents does he have?",
+              "a": "53 cents"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "You have 1 quarter, 2 dimes, 1 nickel, and 3 pennies. What is the total value?",
+              "a": "53 cents"
+            },
+            {
+              "q": "Find two different ways to make exactly 20 cents using only dimes and nickels.",
+              "a": "2 dimes; or 4 nickels"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 1.5",
+      "title": "Pattern Planet - Practice",
+      "objective": "I can find number patterns, add or subtract 10, and solve equations with missing numbers.",
+      "warmup": "Example: Find the missing number in 6 + ___ = 14. Solution: 14 - 6 = 8. The missing number is 8.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "Complete the pattern: 2, 4, 6, 8, ___.",
+              "a": "10"
+            },
+            {
+              "q": "Complete the pattern: 5, 10, 15, 20, ___.",
+              "a": "25"
+            },
+            {
+              "q": "Complete the pattern: 40, 50, 60, 70, ___.",
+              "a": "80"
+            },
+            {
+              "q": "What is 10 more than 57?",
+              "a": "67"
+            },
+            {
+              "q": "What is 10 less than 92?",
+              "a": "82"
+            },
+            {
+              "q": "Find the missing number: 8 + ___ = 12.",
+              "a": "4"
+            },
+            {
+              "q": "Find the missing number: ___ - 5 = 9.",
+              "a": "14"
+            },
+            {
+              "q": "Is this equation true or false? 7 + 4 = 6 + 5.",
+              "a": "True; both sides equal 11"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "A Houston school has 45 books. The teacher brings 10 more books. How many books are there now?",
+              "a": "55 books"
+            },
+            {
+              "q": "At a Texas rodeo, 70 hats are ready to sell. Ten hats are sold. How many hats remain?",
+              "a": "60 hats"
+            },
+            {
+              "q": "A student collects some bluebonnet stickers. The student has 7 stickers and wants 13 stickers. How many more are needed?",
+              "a": "6 stickers"
+            },
+            {
+              "q": "At a Texas fair, one team scores 8 + 5 points. Another team scores 10 + 3 points. Do both teams have the same score?",
+              "a": "Yes; both teams have 13 points"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "Find the next two numbers in this pattern: 28, 38, 48, ___, ___.",
+              "a": "58, 68"
+            },
+            {
+              "q": "Find the missing number to make the equation true: 9 + 4 = 7 + ___.",
+              "a": "6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 1.6",
+      "title": "Shape Safari - Practice",
+      "objective": "I can name flat and solid shapes, describe their parts, and find halves and fourths.",
+      "warmup": "Example: A flat shape has 3 straight sides and 3 corners. Solution: It is a triangle.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "How many straight sides does a triangle have?",
+              "a": "3 sides"
+            },
+            {
+              "q": "How many corners does a square have?",
+              "a": "4 corners"
+            },
+            {
+              "q": "How many straight sides does a circle have?",
+              "a": "0 straight sides"
+            },
+            {
+              "q": "What solid shape looks like a ball?",
+              "a": "Sphere"
+            },
+            {
+              "q": "What solid shape looks like a soup can?",
+              "a": "Cylinder"
+            },
+            {
+              "q": "What solid shape looks like a party hat?",
+              "a": "Cone"
+            },
+            {
+              "q": "A rectangle is cut from one corner to the opposite corner. What 2 shapes are made?",
+              "a": "2 triangles"
+            },
+            {
+              "q": "Draw a rectangle. Divide it into 4 equal parts. What fraction is one part?",
+              "a": "1/4 or one-fourth"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "A Texas quilt maker has a square piece of cloth. It is cut into 2 equal parts. What is each part called?",
+              "a": "One-half"
+            },
+            {
+              "q": "At a Houston school, a student joins 2 equal square tiles side by side. What larger shape is made?",
+              "a": "Rectangle"
+            },
+            {
+              "q": "A Texas flag is shaped like a rectangle. How many corners does it have?",
+              "a": "4 corners"
+            },
+            {
+              "q": "At a Texas fair, an ice cream cone has a pointed top and one round, flat base. What solid shape is it?",
+              "a": "Cone"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "A square is divided into 4 equal smaller squares. Two parts are colored. How many fourths are colored? Is that also one-half?",
+              "a": "2/4; yes, it is also 1/2"
+            },
+            {
+              "q": "Two matching triangles are made by cutting a square from one corner to the opposite corner. The triangles are joined back together along the cut. What shape do they make?",
+              "a": "Square"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 1.7",
+      "title": "Measurement Mountain - Practice",
+      "objective": "I can compare and measure lengths with equal units and tell time to the hour and half hour.",
+      "warmup": "Example: A pencil is 5 blocks long. A crayon is 3 of the same blocks long. Solution: The pencil is 2 blocks longer because 5 - 3 = 2.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "A ribbon is 7 blocks long. Another ribbon is 9 of the same blocks long. Which ribbon is longer?",
+              "a": "The 9-block ribbon"
+            },
+            {
+              "q": "A book is 12 paper clips long. A pencil is 8 of the same paper clips long. How many paper clips longer is the book?",
+              "a": "4 paper clips"
+            },
+            {
+              "q": "Should you leave gaps between blocks when measuring length?",
+              "a": "No"
+            },
+            {
+              "q": "A clock's short hand points to 4. Its long hand points to 12. What time is it?",
+              "a": "4:00"
+            },
+            {
+              "q": "A clock's long hand points to 6. Its short hand is halfway between 6 and 7. What time is it?",
+              "a": "6:30"
+            },
+            {
+              "q": "How many minutes are in half an hour?",
+              "a": "30 minutes"
+            },
+            {
+              "q": "Which time comes first: 2:00 or 2:30?",
+              "a": "2:00"
+            },
+            {
+              "q": "Two pencils are each 8 equal blocks long. Are they the same length?",
+              "a": "Yes; same length"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "At a Houston school, Maya measures a pencil using 7 blocks. She measures an eraser using 5 of the same blocks. How many blocks longer is the pencil?",
+              "a": "2 blocks"
+            },
+            {
+              "q": "An Astros game starts at 9:00 in the morning. A student arrives at 9:30. Which time is later?",
+              "a": "9:30 AM"
+            },
+            {
+              "q": "A Texas class has reading time at 10:00 AM and lunch at 12:00 PM. Which activity happens first?",
+              "a": "Reading time"
+            },
+            {
+              "q": "A Texas flag is 10 equal paper clips long. A small banner is 6 of the same paper clips long. How many paper clips longer is the flag?",
+              "a": "4 paper clips"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "A ribbon is 12 equal blocks long. It is cut into 2 equal pieces. How many blocks long is each piece?",
+              "a": "6 blocks"
+            },
+            {
+              "q": "A Texas school activity starts at 8:30 AM. Half an hour passes. Then another half hour passes. What time is it now?",
+              "a": "9:30 AM"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 1.8",
+      "title": "Data Detective Island - Practice",
+      "objective": "I can read and make T-charts, picture graphs, and bar graphs and answer questions about data.",
+      "warmup": "Example: A pet chart shows cats: 4 and dogs: 6. Solution: 4 + 6 = 10 pets in all. Dogs have 2 more votes than cats.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "A T-chart shows cats: 4 and dogs: 6. How many pets are counted altogether?",
+              "a": "10 pets"
+            },
+            {
+              "q": "A chart shows dogs: 6 and cats: 4. How many more dogs than cats?",
+              "a": "2 more dogs"
+            },
+            {
+              "q": "A picture graph uses 1 star for 1 vote. The ducks row has 3 stars. How many votes does it show?",
+              "a": "3 votes"
+            },
+            {
+              "q": "A bar graph shows roses: 5 and tulips: 2. Which flower has more votes?",
+              "a": "Roses"
+            },
+            {
+              "q": "A T-chart shows birds: 3, fish: 2, and turtles: 1. How many animals are counted?",
+              "a": "6 animals"
+            },
+            {
+              "q": "A pet graph shows cats: 7, dogs: 5, and birds: 2. Which pet has the fewest votes?",
+              "a": "Birds"
+            },
+            {
+              "q": "What kind of chart uses two columns to list names and numbers?",
+              "a": "T-chart"
+            },
+            {
+              "q": "A bar graph has a bar for apples that reaches the number 4. How many apples does the bar show?",
+              "a": "4 apples"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "A Houston class votes for favorite sports. Astros baseball gets 8 votes. Soccer gets 5 votes. How many more votes does baseball get?",
+              "a": "3 more votes"
+            },
+            {
+              "q": "A Texas flower graph shows bluebonnets: 6, roses: 4, and tulips: 3. How many votes are there in all?",
+              "a": "13 votes"
+            },
+            {
+              "q": "A Texas animal survey shows horses: 2, cows: 4, and goats: 5. How many animals are counted?",
+              "a": "11 animals"
+            },
+            {
+              "q": "A Houston school T-chart shows soccer: 7 and baseball: 6. How many students voted altogether?",
+              "a": "13 students"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "An Austin class votes for colors. The chart shows blue: 5, red: 3, green: 4, yellow: 2. How many votes are there in all? Which color has the fewest votes?",
+              "a": "14 votes; yellow has the fewest"
+            },
+            {
+              "q": "A Texas farm graph shows horses: 7, cows: 5, and goats: 3. How many more horses and cows together are there than goats?",
+              "a": "9 more; 7 + 5 - 3 = 9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 1.9",
+      "title": "Money Hero City - Practice",
+      "objective": "I can explain earning, spending, saving, needs, wants, and giving money to help others.",
+      "warmup": "Example: You earn $10 and save $4. Solution: $10 - $4 = $6 left to spend or give.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "Which is a need: clean water or an extra toy?",
+              "a": "Clean water"
+            },
+            {
+              "q": "Which is a want: food for dinner or a video game?",
+              "a": "Video game"
+            },
+            {
+              "q": "A teacher receives money for working. What is this money called?",
+              "a": "Income"
+            },
+            {
+              "q": "What does saving money mean?",
+              "a": "Keeping money for later"
+            },
+            {
+              "q": "A student gives money to a food bank. What is this called?",
+              "a": "Charitable giving"
+            },
+            {
+              "q": "You earn $10 and spend $4. How many dollars remain?",
+              "a": "$6"
+            },
+            {
+              "q": "You save $3 and give $2 to help others. How many dollars is that altogether?",
+              "a": "$5"
+            },
+            {
+              "q": "You have $8. You spend $3, save $4, and give $1. How much money is left?",
+              "a": "$0"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "A Houston child earns $7 for helping with chores. The child spends $3 on a pencil case. How much money remains?",
+              "a": "$4"
+            },
+            {
+              "q": "A Texas student has $10. The student saves $4 and gives $2 to an animal shelter. How much money remains for spending?",
+              "a": "$4"
+            },
+            {
+              "q": "A student earns $6 from helping at a family yard sale. The student saves $3. How much money remains?",
+              "a": "$3"
+            },
+            {
+              "q": "A Houston child has $8 and gives $2 to help animals at a shelter. How much money does the child have left?",
+              "a": "$6"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "A Texas student earns $15. The student spends $5, saves $6, and gives $4 to charity. How much money remains?",
+              "a": "$0; 15 - 5 - 6 - 4 = 0"
+            },
+            {
+              "q": "A student wants a game that costs $12. The student already has $4 and saves $2 each week for 4 weeks. Will the student have enough money to buy the game?",
+              "a": "Yes; $4 + $2 + $2 + $2 + $2 = $12"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

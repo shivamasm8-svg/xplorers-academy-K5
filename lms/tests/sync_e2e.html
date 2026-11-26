@@ -1,0 +1,51 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>sync e2e</title></head><body>
+<div id="app"></div><pre id="out"></pre>
+<script>window.alert=()=>{};window.confirm=()=>true;</script>
+<script src="../data/content.js"></script><script src="../js/store.js"></script><script src="../js/sync-core.js"></script><script src="../js/sync.js"></script>
+<script src="../js/player.js"></script><script src="../js/app.js"></script><script src="../js/teacher.js"></script><script src="../js/student.js"></script>
+<script src="../js/auth-ui.js"></script>
+<script>
+/* Two-device test against the signed-in school server. Use a TEST copy of the data, never the real school.
+   Open in two separate browser profiles:
+     ?step=a&em=TEACHER_EMAIL&pw=TEACHER_PASSWORD   (device A: teacher adds a student + live-game key)
+     ?step=b&em=TEACHER_EMAIL&pw=TEACHER_PASSWORD   (device B: sees it, student PIN login works, xp change syncs)
+   Credentials come from the URL only; nothing is stored in this file. */
+const q=new URLSearchParams(location.search),step=q.get('step');const R=[];const ok=(n,c,x)=>R.push((c?'PASS ':'FAIL ')+n+(c?'':' :: '+(x||'')));
+const done=()=>{document.getElementById('out').textContent=R.join('\n')+'\nE2E-DONE';};
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+const raw=async(p,b)=>{const r=await fetch(p,b===undefined?{}:{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});return r.status};
+(async()=>{try{
+  await XPSync.ready;
+  ok(step+': auto-detected school server',XPSync.mode==='server',XPSync.mode);
+  ok(step+': auth mode on',XPSync.auth===true);
+  ok(step+': no school data before sign-in',!(DB.data.users||[]).some(u=>u.role==='student'));
+  ok(step+': /api/doc refuses anonymous',await raw('/api/doc')===401);
+  ok(step+': wrong password rejected',await raw('/api/login',{kind:'teacher',email:q.get('em'),password:'definitely-wrong-'+Date.now()})===401);
+  await XPSync.signIn(await XPSync.api('/api/login',{kind:'teacher',email:q.get('em'),password:q.get('pw')}));
+  for(let i=0;i<50&&XPSync.state!=='ok';i++)await wait(100);
+  ok(step+': signed in + synced',XPSync.state==='ok'&&!!XPSync.token,XPSync.state+' '+XPSync.error);
+  ok(step+': pill shown',!!document.getElementById('xpSyncPill'));
+  ok(step+': no plaintext PINs in local data',!(DB.data.users||[]).some(u=>u.pin));
+  if(step==='a'){
+    const c=DB.data.classes[0];const u={id:'sE2E',role:'student',name:'E2E Kid',avatar:'\u{1F916}',grade:c.grade,xp:0,streak:0,lastDay:'',badges:[],familyCode:'ZZZZZZ',acc:{}};
+    DB.data.users.push(u);c.studentIds.push(u.id);DB.save();
+    await XPSync.api('/api/setpin',{userId:'sE2E',pin:'9999'});
+    localStorage.setItem('xpLive.424242.state',JSON.stringify({status:'lobby',quizId:'G3-Q1'}));
+    for(let i=0;i<40&&XPSync.pending;i++)await wait(100);
+    ok('a: changes pushed',XPSync.pending===0&&XPSync.state==='ok',XPSync.pending+' '+XPSync.state);
+    await wait(600);
+  }else{
+    const u=DB.user('sE2E');ok('b: sees student created on device A',!!u&&!u.pin);
+    ok('b: class roster merged',DB.data.classes[0].studentIds.includes('sE2E'));
+    const code=DB.data.classes[0].joinCode;
+    ok('b: new student can sign in with PIN set on A',await raw('/api/login',{kind:'student',code,userId:'sE2E',pin:'9999'})===200);
+    for(let i=0;i<40&&!localStorage.getItem('xpLive.424242.state');i++)await wait(250);
+    ok('b: live game lobby visible',!!localStorage.getItem('xpLive.424242.state'));
+    DB.user('sE2E').xp=77;DB.save();for(let i=0;i<40&&XPSync.pending;i++)await wait(100);
+    const r=await XPSync.api('/api/doc');ok('b: xp change reached server',r.doc.users.find(x=>x.id==='sE2E').xp===77);
+    App.render();ok('b: app renders on synced data',/Xplorers LMS/.test(document.getElementById('app').textContent));
+  }
+  XPSync.signOut();await wait(300);
+  ok(step+': sign-out wipes local data',!(DB.data.users||[]).some(u=>u.role==='student')&&!XPSync.token);
+}catch(e){ok('exception',false,e.stack)}done()})();
+</script></body></html>

@@ -1,0 +1,382 @@
+{
+  "worksheets": [
+    {
+      "unit": "PK V.A",
+      "title": "Counting Castle - Practice",
+      "objective": "I can count objects from 0 to 10.",
+      "warmup": "Example: Count the dots: ● ● ●. Solution: 3 dots.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "Count the dots: ● ●.",
+              "a": "2"
+            },
+            {
+              "q": "Count the stars: ★ ★ ★ ★.",
+              "a": "4"
+            },
+            {
+              "q": "Count the squares: ■ ■ ■ ■ ■.",
+              "a": "5"
+            },
+            {
+              "q": "Count the circles: ● ● ● ● ● ●.",
+              "a": "6"
+            },
+            {
+              "q": "Circle the number for seven: 5, 7, 9.",
+              "a": "7"
+            },
+            {
+              "q": "Draw 3 dots.",
+              "a": "● ● ●"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "A Texas farmer has 4 cows. How many?",
+              "a": "4 cows"
+            },
+            {
+              "q": "Mia sees 8 birds. Say the number.",
+              "a": "8"
+            },
+            {
+              "q": "A Houston teacher has 9 crayons. How many?",
+              "a": "9 crayons"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "Count carefully: ● ● ● ● ● ● ● ● ● ●.",
+              "a": "10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "PK V.A",
+      "title": "Number Safari - Practice",
+      "objective": "I can compare groups and recognize numbers.",
+      "warmup": "Example: Dogs: 4. Cats: 2. Which has more? Solution: Dogs.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "Which group has more? ● ● ● or ● ●.",
+              "a": "First group"
+            },
+            {
+              "q": "Which number is smaller: 3 or 6?",
+              "a": "3"
+            },
+            {
+              "q": "Which number is bigger: 5 or 8?",
+              "a": "8"
+            },
+            {
+              "q": "Are these groups the same? ★ ★ and ● ●.",
+              "a": "Yes"
+            },
+            {
+              "q": "Circle the number for zero: 0, 2, 4.",
+              "a": "0"
+            },
+            {
+              "q": "Put these numbers in order: 4, 1, 3.",
+              "a": "1, 3, 4"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "Dogs: 5. Cats: 3. Which group has fewer?",
+              "a": "Cats"
+            },
+            {
+              "q": "A Texas farm has 7 ducks and 4 chickens. Which group has more?",
+              "a": "Ducks"
+            },
+            {
+              "q": "Mia has 6 blocks. Sam has 6 blocks. Same?",
+              "a": "Yes"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "Put these numbers from smallest to biggest: 10, 2, 7, 0.",
+              "a": "0, 2, 7, 10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "PK V.B",
+      "title": "Little Math Garden - Practice",
+      "objective": "I can add and take away up to 5.",
+      "warmup": "Example: Two apples join one apple. How many? Solution: 2 + 1 = 3.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "Count all the dots: ● ● and ●.",
+              "a": "3"
+            },
+            {
+              "q": "What is 1 + 3?",
+              "a": "4"
+            },
+            {
+              "q": "What is 2 + 2?",
+              "a": "4"
+            },
+            {
+              "q": "What is 5 - 1?",
+              "a": "4"
+            },
+            {
+              "q": "What is 4 - 2?",
+              "a": "2"
+            },
+            {
+              "q": "Three stars get two more. How many?",
+              "a": "5"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "Two birds sit in a tree. Two more come. How many?",
+              "a": "4 birds"
+            },
+            {
+              "q": "Five ducks swim. Three swim away. How many stay?",
+              "a": "2 ducks"
+            },
+            {
+              "q": "Mia has 3 flowers. She gets 1 more. How many?",
+              "a": "4 flowers"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "Four frogs play. One leaves. One comes back. How many now?",
+              "a": "4 frogs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "PK V.C",
+      "title": "Shape and Position Town - Practice",
+      "objective": "I can name shapes and tell positions.",
+      "warmup": "Example: A shape has 3 straight sides. Solution: Triangle.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "What shape is round with no corners?",
+              "a": "Circle"
+            },
+            {
+              "q": "What shape has 3 straight sides?",
+              "a": "Triangle"
+            },
+            {
+              "q": "What shape has 4 equal sides?",
+              "a": "Square"
+            },
+            {
+              "q": "Name a door's flat shape.",
+              "a": "Rectangle"
+            },
+            {
+              "q": "A bear sits atop a box. Where?",
+              "a": "On"
+            },
+            {
+              "q": "A cat sleeps beneath a table. Where?",
+              "a": "Under"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "A bird flies over a Texas tree. Where?",
+              "a": "Above"
+            },
+            {
+              "q": "A puppy sits beside a chair. Where?",
+              "a": "Next to"
+            },
+            {
+              "q": "A toy rests below a shelf. Where?",
+              "a": "Below"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "Draw a circle above a square.",
+              "a": "A circle above a square"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "PK V.D",
+      "title": "Measurement Mountain - Practice",
+      "objective": "I can compare size, length, weight, and fullness.",
+      "warmup": "Example: A ribbon is 5 blocks long. Another is 2 blocks long. Solution: The 5-block ribbon is longer.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "Which is usually bigger: an elephant or mouse?",
+              "a": "Elephant"
+            },
+            {
+              "q": "Which is shorter: 3 blocks or 6 blocks?",
+              "a": "3 blocks"
+            },
+            {
+              "q": "Which is taller: a 7-block tree or 2-block plant?",
+              "a": "Tree"
+            },
+            {
+              "q": "Which is usually lighter: a rock or feather?",
+              "a": "Feather"
+            },
+            {
+              "q": "Which cup is empty? A: full. B: no water.",
+              "a": "Cup B"
+            },
+            {
+              "q": "Which holds more: 8 scoops or 4 scoops?",
+              "a": "8 scoops"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "A Texas tree is tall. A flower is short. Which is taller?",
+              "a": "Tree"
+            },
+            {
+              "q": "Mia has a long ribbon. Sam has a short ribbon. Whose is longer?",
+              "a": "Mia's ribbon"
+            },
+            {
+              "q": "A bucket holds 9 cups. A jug holds 5 cups. Which holds less?",
+              "a": "Jug"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "Ribbons are 2, 5, and 8 blocks long. Which is shortest? Which is longest?",
+              "a": "Shortest: 2 blocks; longest: 8 blocks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "PK V.E",
+      "title": "Sorting and Pattern Parade - Practice",
+      "objective": "I can sort objects and finish patterns.",
+      "warmup": "Example: Finish the pattern: A B A B ___. Solution: A.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "Finish the pattern: ● ■ ● ■ ___.",
+              "a": "●"
+            },
+            {
+              "q": "Finish the pattern: A B B A ___.",
+              "a": "B"
+            },
+            {
+              "q": "Finish the pattern: ★ ● ★ ● ___.",
+              "a": "★"
+            },
+            {
+              "q": "Count the circles: ● ■ ● ● ■.",
+              "a": "3"
+            },
+            {
+              "q": "Count the squares: ■ ● ■ ■ ●.",
+              "a": "3"
+            },
+            {
+              "q": "Sort by color: red, blue, red, red. How many red?",
+              "a": "3"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "Mia sorts toys. Cars: 4. Bears: 2. Which has more?",
+              "a": "Cars"
+            },
+            {
+              "q": "A Texas class sorts blocks. Red: 3. Blue: 5. Which has fewer?",
+              "a": "Red blocks"
+            },
+            {
+              "q": "Sam makes a pattern: big, small, big, small. What comes next?",
+              "a": "Big"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "Finish both spaces: ● ■ ■ ● ___ ___.",
+              "a": "■ ■"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

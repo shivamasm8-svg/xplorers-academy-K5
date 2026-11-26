@@ -1,0 +1,821 @@
+{
+    "title":  "Texas Math Quest: Pre-K",
+    "subtitle":  "6 Happy Math Worlds, 48 Little Challenges, and One Friendly Dragon!",
+    "hero":  "🌈",
+    "theme":  {
+                  "primary":  "#80CBC4",
+                  "accent":  "#FFD180"
+              },
+    "shuffle":  true,
+    "pages":  [
+                  {
+                      "type":  "lesson",
+                      "title":  "World 1: Counting Castle",
+                      "icon":  "🏰",
+                      "desc":  "PK V.A Number Sense: Counting Objects to 10",
+                      "slides":  [
+                                     {
+                                         "title":  "Let\u0027s Count Apples!",
+                                         "media":  "🍎🍎🍎",
+                                         "text":  "Look at the red apples.\n\nCount them one by one.\n\n1, 2, 3!\n\nWe have 3 apples!\n\nCounting is so much fun!"
+                                     },
+                                     {
+                                         "title":  "Count to 10!",
+                                         "media":  "⭐⭐⭐⭐⭐ ⭐⭐⭐⭐⭐",
+                                         "text":  "Let\u0027s count all the stars!\n\n1, 2, 3, 4, 5.\n\n6, 7, 8, 9, 10!\n\nWe counted 10 stars!\n\nGreat job, little math hero!"
+                                     },
+                                     {
+                                         "title":  "Numbers Have Names!",
+                                         "media":  "🔢🐻🐻🐻🐻",
+                                         "text":  "Numbers tell us how many.\n\n1 means one.\n2 means two.\n3 means three.\n4 means four.\n5 means five.\n\nMatch numbers to groups!"
+                                     }
+                                 ]
+                  },
+                  {
+                      "type":  "quiz",
+                      "title":  "Challenge 1: Counting Stars",
+                      "icon":  "⭐",
+                      "desc":  "PK V.A Count objects and match numbers to amounts",
+                      "questions":  [
+                                        {
+                                            "type":  "mc",
+                                            "prompt":  "How many apples are here?",
+                                            "media":  "🍎🍎🍎",
+                                            "options":  [
+                                                            "3",
+                                                            "2",
+                                                            "4",
+                                                            "5"
+                                                        ],
+                                            "answer":  0,
+                                            "explain":  "Count: 1, 2, 3 apples!"
+                                        },
+                                        {
+                                            "type":  "mc",
+                                            "prompt":  "How many ducks are here?",
+                                            "media":  "🦆🦆🦆🦆🦆",
+                                            "options":  [
+                                                            "4",
+                                                            "5",
+                                                            "6",
+                                                            "3"
+                                                        ],
+                                            "answer":  1,
+                                            "explain":  "There are 5 happy ducks!"
+                                        },
+                                        {
+                                            "type":  "mc",
+                                            "prompt":  "Which number means seven?",
+                                            "media":  "🔢⭐⭐⭐⭐⭐⭐⭐",
+                                            "options":  [
+                                                            "5",
+                                                            "6",
+                                                            "7",
+                                                            "8"
+                                                        ],
+                                            "answer":  2,
+                                            "explain":  "Seven is written as 7."
+                                        },
+                                        {
+                                            "type":  "mc",
+                                            "prompt":  "How many stars are here?",
+                                            "media":  "⭐⭐⭐⭐⭐⭐⭐⭐",
+                                            "options":  [
+                                                            "6",
+                                                            "7",
+                                                            "9",
+                                                            "8"
+                                                        ],
+                                            "answer":  3,
+                                            "explain":  "Count all 8 stars!"
+                                        },
+                                        {
+                                            "type":  "tf",
+                                            "prompt":  "There are 4 bears here.",
+                                            "media":  "🐻🐻🐻🐻",
+                                            "answer":  true,
+                                            "explain":  "Yes! There are 4 bears."
+                                        },
+                                        {
+                                            "type":  "input",
+                                            "prompt":  "Count these flowers. How many?",
+                                            "media":  "🌸🌸🌸🌸🌸🌸",
+                                            "answer":  "6|six",
+                                            "explain":  "Count each flower. There are 6!"
+                                        },
+                                        {
+                                            "type":  "order",
+                                            "prompt":  "Put these numbers in counting order.",
+                                            "media":  "🚂🔢",
+                                            "items":  [
+                                                          "1",
+                                                          "3",
+                                                          "5",
+                                                          "7"
+                                                      ],
+                                            "explain":  "Count from 1 to 7!"
+                                        },
+                                        {
+                                            "type":  "match",
+                                            "prompt":  "Match each group to its number.",
+                                            "media":  "🔗🍎⭐🐸🐻",
+                                            "pairs":  [
+                                                          [
+                                                              "🍎🍎",
+                                                              "2"
+                                                          ],
+                                                          [
+                                                              "⭐⭐⭐⭐",
+                                                              "4"
+                                                          ],
+                                                          [
+                                                              "🐸🐸🐸🐸🐸🐸",
+                                                              "6"
+                                                          ],
+                                                          [
+                                                              "🐻🐻🐻🐻🐻🐻🐻🐻🐻",
+                                                              "9"
+                                                          ]
+                                                      ],
+                                            "explain":  "Count each group carefully!"
+                                        }
+                                    ]
+                  },
+                  {
+                      "type":  "lesson",
+                      "title":  "World 2: Number Safari",
+                      "icon":  "🦁",
+                      "desc":  "PK V.A Number Sense: Comparing Groups and Recognizing Numerals",
+                      "slides":  [
+                                     {
+                                         "title":  "More or Fewer?",
+                                         "media":  "🐶🐶🐶🐶 🐱🐱",
+                                         "text":  "Look at these cute animals!\n\nWe have 4 dogs.\nWe have 2 cats.\n\nWhich group has more?\n\nThe dogs have more!\nThe cats have fewer!"
+                                     },
+                                     {
+                                         "title":  "Same Number!",
+                                         "media":  "🍎🍎🍎 🍌🍌🍌",
+                                         "text":  "Look at both fruit groups.\n\nThere are 3 apples.\nThere are 3 bananas.\n\nBoth groups have the same number!\n\nThree is the same as three."
+                                     },
+                                     {
+                                         "title":  "Find the Number!",
+                                         "media":  "🔢0️⃣1️⃣2️⃣3️⃣4️⃣5️⃣",
+                                         "text":  "Let\u0027s find our number friends!\n\n0 means none.\n1 means one.\n5 means five.\n10 means ten.\n\nPoint to each number!\n\nYou are a Number Hero!"
+                                     }
+                                 ]
+                  },
+                  {
+                      "type":  "quiz",
+                      "title":  "Challenge 2: Animal Number Safari",
+                      "icon":  "🐊",
+                      "desc":  "PK V.A Compare groups and recognize numerals from 0 to 10",
+                      "questions":  [
+                                        {
+                                            "type":  "mc",
+                                            "prompt":  "Which animal group has more?",
+                                            "media":  "🐶🐶🐶🐶 🐱🐱",
+                                            "options":  [
+                                                            "Dogs",
+                                                            "Cats",
+                                                            "Same",
+                                                            "Neither"
+                                                        ],
+                                            "answer":  0,
+                                            "explain":  "Four dogs are more than 2 cats."
+                                        },
+                                        {
+                                            "type":  "mc",
+                                            "prompt":  "Which number is the smallest?",
+                                            "media":  "🔢 6   9",
+                                            "options":  [
+                                                            "9",
+                                                            "6",
+                                                            "10",
+                                                            "8"
+                                                        ],
+                                            "answer":  1,
+                                            "explain":  "6 is smaller than 9."
+                                        },
+                                        {
+                                            "type":  "mc",
+                                            "prompt":  "What do these groups show?",
+                                            "media":  "🐸🐸🐸 🐻🐻🐻",
+                                            "options":  [
+                                                            "More frogs",
+                                                            "More bears",
+                                                            "Same number",
+                                                            "No animals"
+                                                        ],
+                                            "answer":  2,
+                                            "explain":  "Both groups have 3 animals."
+                                        },
+                                        {
+                                            "type":  "mc",
+                                            "prompt":  "Which number means none?",
+                                            "media":  "🧺",
+                                            "options":  [
+                                                            "1",
+                                                            "2",
+                                                            "3",
+                                                            "0"
+                                                        ],
+                                            "answer":  3,
+                                            "explain":  "Zero means there are none."
+                                        },
+                                        {
+                                            "type":  "tf",
+                                            "prompt":  "Five is more than eight.",
+                                            "media":  "🔢 5   8",
+                                            "answer":  false,
+                                            "explain":  "Five is fewer than eight."
+                                        },
+                                        {
+                                            "type":  "input",
+                                            "prompt":  "Which number is bigger, 7 or 4?",
+                                            "media":  "🔢 7   4",
+                                            "answer":  "7|seven",
+                                            "explain":  "7 is bigger than 4."
+                                        },
+                                        {
+                                            "type":  "order",
+                                            "prompt":  "Put these numbers from smallest to biggest.",
+                                            "media":  "🚂🔢",
+                                            "items":  [
+                                                          "0",
+                                                          "3",
+                                                          "6",
+                                                          "10"
+                                                      ],
+                                            "explain":  "Zero is the smallest number."
+                                        },
+                                        {
+                                            "type":  "match",
+                                            "prompt":  "Match each pair to its comparison.",
+                                            "media":  "🔗🐶🐱🍎🍌",
+                                            "pairs":  [
+                                                          [
+                                                              "🐱🐱 vs 🐶",
+                                                              "Cats more"
+                                                          ],
+                                                          [
+                                                              "🍎 vs 🍌🍌🍌",
+                                                              "Bananas more"
+                                                          ],
+                                                          [
+                                                              "⭐⭐ vs ❤️❤️",
+                                                              "Same"
+                                                          ],
+                                                          [
+                                                              "🐸🐸 vs 🐻🐻🐻",
+                                                              "Bears more"
+                                                          ]
+                                                      ],
+                                            "explain":  "Count both groups to compare."
+                                        }
+                                    ]
+                  },
+                  {
+                      "type":  "lesson",
+                      "title":  "World 3: Little Math Garden",
+                      "icon":  "🌻",
+                      "desc":  "PK V.B Joining and Separating Objects Within 5",
+                      "slides":  [
+                                     {
+                                         "title":  "Let\u0027s Put Together!",
+                                         "media":  "🍎🍎 ➕ 🍎",
+                                         "text":  "We have 2 red apples.\n\nOne more apple comes.\n\nNow we have 3 apples!\n\n2 and 1 make 3.\n\nLet\u0027s count them together!"
+                                     },
+                                     {
+                                         "title":  "Let\u0027s Take Away!",
+                                         "media":  "🐸🐸🐸🐸🐸",
+                                         "text":  "Five frogs sit by water.\n\nTwo frogs hop away.\n\nThree frogs are still here!\n\n5 take away 2 leaves 3."
+                                     },
+                                     {
+                                         "title":  "Our Texas Flower Garden!",
+                                         "media":  "🌼🌼🌼 ➕ 🌼🌼",
+                                         "text":  "Three flowers grow in Texas.\n\nTwo more flowers grow nearby.\n\nNow there are 5 flowers!\n\nWe can join and count.\n\nWe can take away too!"
+                                     }
+                                 ]
+                  },
+                  {
+                      "type":  "quiz",
+                      "title":  "Challenge 3: Little Garden Math",
+                      "icon":  "🌼",
+                      "desc":  "PK V.B Join and take away objects within 5",
+                      "questions":  [
+                                        {
+                                            "type":  "mc",
+                                            "prompt":  "Two bears join one bear. How many?",
+                                            "media":  "🐻🐻 ➕ 🐻",
+                                            "options":  [
+                                                            "3",
+                                                            "2",
+                                                            "4",
+                                                            "5"
+                                                        ],
+                                            "answer":  0,
+                                            "explain":  "Two and one make three!"
+                                        },
+                                        {
+                                            "type":  "mc",
+                                            "prompt":  "Five ducks play. Two swim away. How many stay?",
+                                            "media":  "🦆🦆🦆🦆🦆 ➖ 🦆🦆",
+                                            "options":  [
+                                                            "2",
+                                                            "3",
+                                                            "4",
+                                                            "5"
+                                                        ],
+                                            "answer":  1,
+                                            "explain":  "Five take away two leaves three."
+                                        },
+                                        {
+                                            "type":  "mc",
+                                            "prompt":  "One heart joins three hearts. How many?",
+                                            "media":  "❤️ ➕ ❤️❤️❤️",
+                                            "options":  [
+                                                            "2",
+                                                            "3",
+                                                            "4",
+                                                            "5"
+                                                        ],
+                                            "answer":  2,
+                                            "explain":  "One and three make four."
+                                        },
+                                        {
+                                            "type":  "mc",
+                                            "prompt":  "Four cars leave. All four drive away. How many stay?",
+                                            "media":  "🚗🚗🚗🚗 ➖ 🚗🚗🚗🚗",
+                                            "options":  [
+                                                            "1",
+                                                            "2",
+                                                            "3",
+                                                            "0"
+                                                        ],
+                                            "answer":  3,
+                                            "explain":  "All four leave. None remain!"
+                                        },
+                                        {
+                                            "type":  "tf",
+                                            "prompt":  "Two and two make five.",
+                                            "media":  "⭐⭐ ➕ ⭐⭐",
+                                            "answer":  false,
+                                            "explain":  "Two and two make four."
+                                        },
+                                        {
+                                            "type":  "input",
+                                            "prompt":  "Three apples get two more. How many?",
+                                            "media":  "🍎🍎🍎 ➕ 🍎🍎",
+                                            "answer":  "5|five",
+                                            "explain":  "Three and two make five."
+                                        },
+                                        {
+                                            "type":  "order",
+                                            "prompt":  "Put these groups from fewest to most.",
+                                            "media":  "🔢🧸",
+                                            "items":  [
+                                                          "1 teddy",
+                                                          "2 teddies",
+                                                          "3 teddies",
+                                                          "4 teddies"
+                                                      ],
+                                            "explain":  "Count one, two, three, four."
+                                        },
+                                        {
+                                            "type":  "match",
+                                            "prompt":  "Match each little math story to its answer.",
+                                            "media":  "🔗🍎🐸⭐",
+                                            "pairs":  [
+                                                          [
+                                                              "1 + 0",
+                                                              "1"
+                                                          ],
+                                                          [
+                                                              "4 - 2",
+                                                              "2"
+                                                          ],
+                                                          [
+                                                              "2 + 1",
+                                                              "3"
+                                                          ],
+                                                          [
+                                                              "5 - 1",
+                                                              "4"
+                                                          ]
+                                                      ],
+                                            "explain":  "Join to add. Take away to subtract."
+                                        }
+                                    ]
+                  },
+                  {
+                      "type":  "lesson",
+                      "title":  "World 4: Shape and Position Town",
+                      "icon":  "🏡",
+                      "desc":  "PK V.C Geometry and Spatial Sense",
+                      "slides":  [
+                                     {
+                                         "title":  "Meet Our Shape Friends!",
+                                         "media":  "🔴🔺🟦▭",
+                                         "text":  "A circle is round.\n\nA triangle has 3 sides.\n\nA square has 4 equal sides.\n\nA rectangle has 4 sides.\n\nLet\u0027s find shapes around us!"
+                                     },
+                                     {
+                                         "title":  "On and Under!",
+                                         "media":  "🐻📦",
+                                         "text":  "Put the bear on the box.\n\nNow put it under the box.\n\nOn means at the top.\n\nUnder means down below.\n\nLet\u0027s move our teddy bear!"
+                                     },
+                                     {
+                                         "title":  "Next To, Above, Below!",
+                                         "media":  "🐦🌳🐶",
+                                         "text":  "The bird flies above the tree.\n\nThe puppy sits below the bird.\n\nA flower grows next to the tree.\n\nTell where each thing is!"
+                                     }
+                                 ]
+                  },
+                  {
+                      "type":  "quiz",
+                      "title":  "Challenge 4: Shape Town",
+                      "icon":  "🔷",
+                      "desc":  "PK V.C Name shapes and describe positions",
+                      "questions":  [
+                                        {
+                                            "type":  "mc",
+                                            "prompt":  "Which shape is round?",
+                                            "media":  "🔴🔺🟦",
+                                            "options":  [
+                                                            "Circle",
+                                                            "Square",
+                                                            "Triangle",
+                                                            "Rectangle"
+                                                        ],
+                                            "answer":  0,
+                                            "explain":  "A circle is round."
+                                        },
+                                        {
+                                            "type":  "mc",
+                                            "prompt":  "Which shape has four equal sides?",
+                                            "media":  "🟦",
+                                            "options":  [
+                                                            "Circle",
+                                                            "Square",
+                                                            "Triangle",
+                                                            "Oval"
+                                                        ],
+                                            "answer":  1,
+                                            "explain":  "A square has four equal sides."
+                                        },
+                                        {
+                                            "type":  "mc",
+                                            "prompt":  "The cat sleeps below the shelf. Where is it?",
+                                            "media":  "📚🐱",
+                                            "options":  [
+                                                            "Above",
+                                                            "On",
+                                                            "Below",
+                                                            "Next to"
+                                                        ],
+                                            "answer":  2,
+                                            "explain":  "The cat is below the shelf."
+                                        },
+                                        {
+                                            "type":  "mc",
+                                            "prompt":  "Which shape has three straight sides?",
+                                            "media":  "🔺",
+                                            "options":  [
+                                                            "Circle",
+                                                            "Square",
+                                                            "Rectangle",
+                                                            "Triangle"
+                                                        ],
+                                            "answer":  3,
+                                            "explain":  "A triangle has three straight sides."
+                                        },
+                                        {
+                                            "type":  "tf",
+                                            "prompt":  "A circle has four corners.",
+                                            "media":  "🔴",
+                                            "answer":  false,
+                                            "explain":  "A circle has no corners."
+                                        },
+                                        {
+                                            "type":  "input",
+                                            "prompt":  "How many corners does a rectangle have?",
+                                            "media":  "▭",
+                                            "answer":  "4|four",
+                                            "explain":  "A rectangle has four corners."
+                                        },
+                                        {
+                                            "type":  "order",
+                                            "prompt":  "Put these circle groups from fewest to most.",
+                                            "media":  "🔴📊",
+                                            "items":  [
+                                                          "1 circle",
+                                                          "2 circles",
+                                                          "3 circles",
+                                                          "4 circles"
+                                                      ],
+                                            "explain":  "Count each group of circles."
+                                        },
+                                        {
+                                            "type":  "match",
+                                            "prompt":  "Match each position to its clue.",
+                                            "media":  "🔗🐻📦🌳",
+                                            "pairs":  [
+                                                          [
+                                                              "Bear atop box",
+                                                              "On"
+                                                          ],
+                                                          [
+                                                              "Cat beneath table",
+                                                              "Under"
+                                                          ],
+                                                          [
+                                                              "Duck beside pond",
+                                                              "Next to"
+                                                          ],
+                                                          [
+                                                              "Bird over tree",
+                                                              "Above"
+                                                          ]
+                                                      ],
+                                            "explain":  "Position words tell us where things are."
+                                        }
+                                    ]
+                  },
+                  {
+                      "type":  "lesson",
+                      "title":  "World 5: Measurement Mountain",
+                      "icon":  "⛰️",
+                      "desc":  "PK V.D Comparing Length, Height, Weight, and Capacity",
+                      "slides":  [
+                                     {
+                                         "title":  "Big and Small!",
+                                         "media":  "🐘🐭",
+                                         "text":  "An elephant is very big.\n\nA mouse is very small.\n\nA long ribbon is longer.\n\nA short ribbon is shorter.\n\nLet\u0027s compare our toys!"
+                                     },
+                                     {
+                                         "title":  "Tall and Heavy!",
+                                         "media":  "🌳🌱🪨🍃",
+                                         "text":  "A tree is tall.\n\nA small plant is short.\n\nA large rock is heavy.\n\nA little feather is light.\n\nLet\u0027s compare different things!"
+                                     },
+                                     {
+                                         "title":  "Full and Empty!",
+                                         "media":  "🪣🥤💧",
+                                         "text":  "A full cup holds water.\n\nAn empty cup holds none.\n\nA big bucket holds more water.\n\nA tiny cup holds less.\n\nLet\u0027s pour and compare!"
+                                     }
+                                 ]
+                  },
+                  {
+                      "type":  "quiz",
+                      "title":  "Challenge 5: Measurement Mission",
+                      "icon":  "📏",
+                      "desc":  "PK V.D Compare size, length, height, weight, and capacity",
+                      "questions":  [
+                                        {
+                                            "type":  "mc",
+                                            "prompt":  "Which ribbon is longer?",
+                                            "media":  "🎀 Red: 6 blocks. Blue: 3 blocks.",
+                                            "options":  [
+                                                            "Red",
+                                                            "Blue",
+                                                            "Same",
+                                                            "Neither"
+                                                        ],
+                                            "answer":  0,
+                                            "explain":  "Six blocks is longer than three."
+                                        },
+                                        {
+                                            "type":  "mc",
+                                            "prompt":  "Which plant is taller?",
+                                            "media":  "🌳 Tree: 8 blocks. 🌱 Plant: 2 blocks.",
+                                            "options":  [
+                                                            "Plant",
+                                                            "Tree",
+                                                            "Same",
+                                                            "Neither"
+                                                        ],
+                                            "answer":  1,
+                                            "explain":  "The tree is taller."
+                                        },
+                                        {
+                                            "type":  "mc",
+                                            "prompt":  "Which object is usually heavier?",
+                                            "media":  "🪨🍃",
+                                            "options":  [
+                                                            "Feather",
+                                                            "Leaf",
+                                                            "Big rock",
+                                                            "Paper"
+                                                        ],
+                                            "answer":  2,
+                                            "explain":  "A big rock is usually heavier."
+                                        },
+                                        {
+                                            "type":  "mc",
+                                            "prompt":  "Which cup is empty?",
+                                            "media":  "🥤 Cup A: full. Cup B: no water.",
+                                            "options":  [
+                                                            "Cup A",
+                                                            "Both",
+                                                            "Neither",
+                                                            "Cup B"
+                                                        ],
+                                            "answer":  3,
+                                            "explain":  "Cup B has no water."
+                                        },
+                                        {
+                                            "type":  "tf",
+                                            "prompt":  "An empty cup has no water.",
+                                            "media":  "🥛",
+                                            "answer":  true,
+                                            "explain":  "Yes! An empty cup holds none."
+                                        },
+                                        {
+                                            "type":  "input",
+                                            "prompt":  "One ribbon is 7 blocks long. Another is 4 blocks long. How many blocks longer?",
+                                            "media":  "🎀📏",
+                                            "answer":  "3|three",
+                                            "explain":  "Seven is three more than four."
+                                        },
+                                        {
+                                            "type":  "order",
+                                            "prompt":  "Put these ribbons from shortest to longest.",
+                                            "media":  "🎀📊",
+                                            "items":  [
+                                                          "1 block long",
+                                                          "3 blocks long",
+                                                          "5 blocks long",
+                                                          "7 blocks long"
+                                                      ],
+                                            "explain":  "One is shortest. Seven is longest."
+                                        },
+                                        {
+                                            "type":  "match",
+                                            "prompt":  "Match each measurement word to its meaning.",
+                                            "media":  "🔗📏🪨🥤",
+                                            "pairs":  [
+                                                          [
+                                                              "Tall",
+                                                              "More height"
+                                                          ],
+                                                          [
+                                                              "Heavy",
+                                                              "More weight"
+                                                          ],
+                                                          [
+                                                              "Empty",
+                                                              "Nothing inside"
+                                                          ],
+                                                          [
+                                                              "Full",
+                                                              "Filled up"
+                                                          ]
+                                                      ],
+                                            "explain":  "We use words to compare things."
+                                        }
+                                    ]
+                  },
+                  {
+                      "type":  "lesson",
+                      "title":  "World 6: Sorting and Pattern Parade",
+                      "icon":  "🎉",
+                      "desc":  "PK V.E Classification, Sorting, and Repeating Patterns",
+                      "slides":  [
+                                     {
+                                         "title":  "Let\u0027s Sort by Color!",
+                                         "media":  "🔴🔵🔴🔵🟢",
+                                         "text":  "Put red shapes together.\n\nPut blue shapes together.\n\nPut green shapes together.\n\nWe can sort by color.\n\nSorting makes happy groups!"
+                                     },
+                                     {
+                                         "title":  "Sort by Size and Shape!",
+                                         "media":  "🔴🔴🔺🔺🐘🐭",
+                                         "text":  "Put circles with circles.\n\nPut triangles with triangles.\n\nPut big toys together.\n\nPut small toys together.\n\nWe can sort many ways!"
+                                     },
+                                     {
+                                         "title":  "Pattern Party!",
+                                         "media":  "🔴🔵🔴🔵 🟡🟢🟢🟡🟢🟢",
+                                         "text":  "Patterns repeat again and again.\n\nRed, blue, red, blue.\n\nThat is an AB pattern!\n\nYellow, green, green.\n\nThat is an ABB pattern!\n\nWhat color comes next?"
+                                     }
+                                 ]
+                  },
+                  {
+                      "type":  "quiz",
+                      "title":  "Challenge 6: Pattern Parade",
+                      "icon":  "🎨",
+                      "desc":  "PK V.E Sort objects and complete AB and ABB patterns",
+                      "questions":  [
+                                        {
+                                            "type":  "mc",
+                                            "prompt":  "What color comes next?",
+                                            "media":  "🔴🔵🔴❓",
+                                            "options":  [
+                                                            "🔵",
+                                                            "🔴",
+                                                            "🟢",
+                                                            "🟡"
+                                                        ],
+                                            "answer":  0,
+                                            "explain":  "Red, blue, red, blue!"
+                                        },
+                                        {
+                                            "type":  "mc",
+                                            "prompt":  "What color comes next?",
+                                            "media":  "🟡🟢🟢🟡❓",
+                                            "options":  [
+                                                            "🟡",
+                                                            "🟢",
+                                                            "🔴",
+                                                            "🔵"
+                                                        ],
+                                            "answer":  1,
+                                            "explain":  "Yellow, green, green repeats."
+                                        },
+                                        {
+                                            "type":  "mc",
+                                            "prompt":  "Which one is not a circle?",
+                                            "media":  "🔵🔴🔺🟢",
+                                            "options":  [
+                                                            "🔵",
+                                                            "🔴",
+                                                            "🔺",
+                                                            "🟢"
+                                                        ],
+                                            "answer":  2,
+                                            "explain":  "The triangle has straight sides and corners. The others are circles."
+                                        },
+                                        {
+                                            "type":  "mc",
+                                            "prompt":  "Which group has the fewest blocks?",
+                                            "media":  "🧱 Groups: 6, 4, 3, 2.",
+                                            "options":  [
+                                                            "6 blocks",
+                                                            "4 blocks",
+                                                            "3 blocks",
+                                                            "2 blocks"
+                                                        ],
+                                            "answer":  3,
+                                            "explain":  "Two blocks is the smallest group."
+                                        },
+                                        {
+                                            "type":  "tf",
+                                            "prompt":  "Red, blue, red, blue makes a pattern.",
+                                            "media":  "🔴🔵🔴🔵",
+                                            "answer":  true,
+                                            "explain":  "Yes! The colors repeat."
+                                        },
+                                        {
+                                            "type":  "input",
+                                            "prompt":  "Look at yellow, green, green. How many greens?",
+                                            "media":  "🟡🟢🟢",
+                                            "answer":  "2|two",
+                                            "explain":  "There are two green circles."
+                                        },
+                                        {
+                                            "type":  "order",
+                                            "prompt":  "Put these shape groups from fewest to most.",
+                                            "media":  "🔴🔵📊",
+                                            "items":  [
+                                                          "1 red circle",
+                                                          "2 blue circles",
+                                                          "3 red circles",
+                                                          "4 blue circles"
+                                                      ],
+                                            "explain":  "Count one, two, three, four."
+                                        },
+                                        {
+                                            "type":  "match",
+                                            "prompt":  "Match each pattern to its next shape.",
+                                            "media":  "🔗🎨",
+                                            "pairs":  [
+                                                          [
+                                                              "🔴🔵🔴",
+                                                              "🔵"
+                                                          ],
+                                                          [
+                                                              "🟩🟨🟨🟩",
+                                                              "🟨"
+                                                          ],
+                                                          [
+                                                              "⭐❤️⭐",
+                                                              "❤️"
+                                                          ],
+                                                          [
+                                                              "🐶🐱🐱🐶",
+                                                              "🐱"
+                                                          ]
+                                                      ],
+                                            "explain":  "Look for the part that repeats."
+                                        }
+                                    ]
+                  },
+                  {
+                      "type":  "boss",
+                      "title":  "FINAL BOSS: Pip\u0027s Happy Texas Math Party",
+                      "icon":  "🐉",
+                      "desc":  "FRIENDLY BOSS BATTLE!",
+                      "name":  "Pip the Friendly Math Dragon",
+                      "emoji":  "🐲",
+                      "hp":  5,
+                      "hearts":  3,
+                      "timer":  60
+                  }
+              ]
+}

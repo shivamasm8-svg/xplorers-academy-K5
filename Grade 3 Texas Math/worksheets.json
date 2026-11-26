@@ -1,0 +1,636 @@
+{
+  "worksheets": [
+    {
+      "unit": "TEKS 3.2",
+      "title": "Place Value Kingdom - Practice",
+      "objective": "I can build, break apart, compare, order, and round whole numbers up to 100,000.",
+      "warmup": "Example: Write 43,216 in expanded form. Solution: 40,000 + 3,000 + 200 + 10 + 6.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "Write the number made of 6 ten thousands, 3 thousands, 2 hundreds, 5 tens, and 4 ones.",
+              "a": "63,254"
+            },
+            {
+              "q": "Write 81,407 in expanded form.",
+              "a": "80,000 + 1,000 + 400 + 7"
+            },
+            {
+              "q": "What is the value of the digit 9 in 94,208?",
+              "a": "90,000"
+            },
+            {
+              "q": "How many times greater is the value of 6 in 6,000 than the value of 6 in 600?",
+              "a": "10 times"
+            },
+            {
+              "q": "Between which two consecutive multiples of 100 is 47,362 located on a number line?",
+              "a": "47,300 and 47,400"
+            },
+            {
+              "q": "Round 72,846 to the nearest ten.",
+              "a": "72,850"
+            },
+            {
+              "q": "Fill in the correct symbol: 65,099 ___ 65,909.",
+              "a": "<"
+            },
+            {
+              "q": "Arrange these numbers from least to greatest: 28,410; 28,041; 28,401; 28,140.",
+              "a": "28,041; 28,140; 28,401; 28,410"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems (STAAR style)",
+          "problems": [
+            {
+              "q": "The Texas State Fair welcomed 58,745 visitors on Saturday. About how many visitors attended when rounded to the nearest thousand?",
+              "a": "59,000 visitors"
+            },
+            {
+              "q": "A Houston school collected 4 ten thousands, 7 thousands, 1 hundred, 6 tens, and 2 ones in reward points. What number represents the total points?",
+              "a": "47,162"
+            },
+            {
+              "q": "A Texas wildlife park counted 69,208 visitors in one month and 68,920 the next month. Which month had more visitors, and by how many?",
+              "a": "First month; 288 more visitors"
+            },
+            {
+              "q": "One stadium can hold 10,000 fans. How many fans can 10 identical stadiums hold? Explain using place value.",
+              "a": "100,000 fans; 10 times 10,000"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "A Texas town has 76,430 residents. Name the two consecutive multiples of 10,000 between which this number falls. Then round the population to the nearest 10,000.",
+              "a": "70,000 and 80,000; rounds to 80,000"
+            },
+            {
+              "q": "Use the digits 0, 2, 4, 7, and 9 exactly once each to create the greatest and smallest possible five-digit numbers. Find their difference.",
+              "a": "97,420 and 20,479; difference 76,941"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 3.3",
+      "title": "Fraction Forest - Practice",
+      "objective": "I can show fractions with pictures and number lines, find equivalent fractions, and compare equal parts of a whole.",
+      "warmup": "Example: A rectangle is divided into 6 equal parts, and 2 parts are shaded. Solution: 2/6 of the rectangle is shaded. Each shaded part is 1/6 of the whole.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "Draw a rectangle divided into 8 equal sections. Shade 5 sections. What fraction is shaded?",
+              "a": "5/8"
+            },
+            {
+              "q": "A strip is divided into 3 equal parts. One part is shaded. Write the unit fraction represented.",
+              "a": "1/3"
+            },
+            {
+              "q": "Draw a number line from 0 to 1 divided into 6 equal intervals. What fraction is located at the fourth tick mark after zero?",
+              "a": "4/6"
+            },
+            {
+              "q": "Write 3/4 as a sum of unit fractions.",
+              "a": "1/4 + 1/4 + 1/4"
+            },
+            {
+              "q": "A whole is divided into 8 equal parts. What fraction represents one single part?",
+              "a": "1/8"
+            },
+            {
+              "q": "Compare 5/8 and 3/8 using >, <, or =.",
+              "a": "5/8 > 3/8"
+            },
+            {
+              "q": "Compare 2/3 and 2/6 using >, <, or =.",
+              "a": "2/3 > 2/6"
+            },
+            {
+              "q": "Complete the equivalent fraction: 2/4 = ___/8.",
+              "a": "4"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems (STAAR style)",
+          "problems": [
+            {
+              "q": "Six children share 18 cookies equally at a school party. How many cookies does each child receive, and what fraction of the entire set does each child receive?",
+              "a": "3 cookies; 1/6 of the set"
+            },
+            {
+              "q": "A vase contains 8 flowers. Three are bluebonnets and five are daisies. What fraction of the flowers are bluebonnets?",
+              "a": "3/8"
+            },
+            {
+              "q": "Two identical ribbons are used for a Texas craft project. Half of the first ribbon is colored. The second ribbon is divided into 8 equal parts. How many parts of the second ribbon must be colored to show the same amount?",
+              "a": "4 parts; 4/8 = 1/2"
+            },
+            {
+              "q": "A runner stops at 2/4 of a track. Another runner stops at 3/6 of an identical track. Draw number lines to decide whether both runners traveled the same fraction of the track.",
+              "a": "Yes; 2/4 = 3/6 = 1/2"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "A student combines four pieces, each measuring 1/6 of a whole ribbon. Write the total fraction as a sum and name an equivalent fraction with a denominator of 3.",
+              "a": "1/6 + 1/6 + 1/6 + 1/6 = 4/6 = 2/3"
+            },
+            {
+              "q": "Draw two identical rectangles. Divide the first into fourths and shade 3 parts. Divide the second into eighths. How many eighths must be shaded to show an equivalent fraction? Explain.",
+              "a": "6 eighths; 3/4 = 6/8 because both cover the same area"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 3.4",
+      "title": "Operation Volcano - Practice",
+      "objective": "I can add, subtract, estimate, multiply, divide, count money, and solve problems using number strategies.",
+      "warmup": "Example: Find 36 x 3 by breaking apart 36. Solution: (30 x 3) + (6 x 3) = 90 + 18 = 108.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "Add 438 + 257. Show regrouping if needed.",
+              "a": "695"
+            },
+            {
+              "q": "Subtract 803 - 468.",
+              "a": "335"
+            },
+            {
+              "q": "Estimate 486 + 319 by rounding each number to the nearest hundred.",
+              "a": "800"
+            },
+            {
+              "q": "Find the value of one $10 bill, one $5 bill, 3 quarters, and 2 dimes.",
+              "a": "$15.95"
+            },
+            {
+              "q": "Draw an array with 7 rows and 9 objects in each row. How many objects are there?",
+              "a": "63 objects"
+            },
+            {
+              "q": "Write a multiplication equation for 5 + 5 + 5 + 5 + 5 + 5. Find the product.",
+              "a": "6 x 5 = 30"
+            },
+            {
+              "q": "Complete both related facts: 9 x 7 = ___ and ___ divided by 9 = 7.",
+              "a": "63; 63"
+            },
+            {
+              "q": "Multiply 34 x 3 using partial products or the standard algorithm.",
+              "a": "102"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems (STAAR style)",
+          "problems": [
+            {
+              "q": "A teacher shares 72 stickers equally among 9 prize envelopes. How many stickers go in each envelope?",
+              "a": "8 stickers"
+            },
+            {
+              "q": "A Texas gardener plants 8 rows of bluebonnets with 5 plants in each row. Seven plants do not survive. How many plants remain?",
+              "a": "33 plants"
+            },
+            {
+              "q": "A Houston school library receives 136 new books on Monday and 258 on Tuesday. Students check out 79 of these books. How many newly received books remain?",
+              "a": "315 books"
+            },
+            {
+              "q": "A carnival booth has 57 tickets. The worker tries to arrange all the tickets into pairs. Is 57 even or odd, and how many tickets are left without a partner?",
+              "a": "Odd; 1 ticket left"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "A store orders 46 boxes containing 7 markers each. How many markers are ordered? Show how to break apart 46 to solve.",
+              "a": "322 markers; (40 x 7) + (6 x 7) = 280 + 42"
+            },
+            {
+              "q": "Nine soccer teams have 8 players each. After 18 players leave, the remaining players are divided equally among 6 buses. How many players are on each bus?",
+              "a": "9 players; (9 x 8 - 18) divided by 6 = 9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 3.5",
+      "title": "Algebra Galaxy - Practice",
+      "objective": "I can use equations, arrays, strip diagrams, unknown numbers, and input-output tables to solve math mysteries.",
+      "warmup": "Example: An array has 5 rows of 4 stars. Solution: 5 x 4 = 20 stars. Related division equation: 20 divided by 5 = 4.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "Draw a number line to represent 230 + 145. Write the addition equation and answer.",
+              "a": "230 + 145 = 375"
+            },
+            {
+              "q": "Solve 600 - 275 using an equation or place value model.",
+              "a": "325"
+            },
+            {
+              "q": "An array has 3 rows of 7 dots. Write the multiplication equation for the array.",
+              "a": "3 x 7 = 21"
+            },
+            {
+              "q": "A strip diagram has 4 equal boxes. Each box represents 8 objects. What is the total?",
+              "a": "32 objects"
+            },
+            {
+              "q": "A strip diagram shows 42 objects separated into 7 equal groups. How many objects belong in each group?",
+              "a": "6 objects"
+            },
+            {
+              "q": "Find the unknown number: 5 x ___ = 45.",
+              "a": "9"
+            },
+            {
+              "q": "Find the unknown number: ___ divided by 6 = 8.",
+              "a": "48"
+            },
+            {
+              "q": "An input-output table follows the rule add 4. Input 2 gives 6, input 3 gives 7, and input 4 gives 8. What is the output for input 9?",
+              "a": "13"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems (STAAR style)",
+          "problems": [
+            {
+              "q": "A school has 245 crayons. Students use 120 crayons in the morning. The principal donates 75 additional crayons. Write a two-step equation and find the new total.",
+              "a": "245 - 120 + 75 = 200 crayons"
+            },
+            {
+              "q": "A cafeteria has 6 tables with 4 chairs at each table. Workers bring in 8 extra chairs. Draw a strip diagram or array and find the total number of chairs.",
+              "a": "32 chairs; (6 x 4) + 8"
+            },
+            {
+              "q": "A Texas gardener plants 17 tomato seeds. Another gardener plants 3 times as many. Write a multiplication comparison and find how many seeds the second gardener plants.",
+              "a": "3 x 17 = 51 seeds"
+            },
+            {
+              "q": "A booth sells tickets for $4 each. Complete the pattern: 1 ticket costs $4, 2 tickets cost $8, and 3 tickets cost $12. What is the cost of 6 tickets? Describe the rule.",
+              "a": "$24; multiply the number of tickets by 4"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "A strip diagram has 6 equal boxes representing 72 marbles altogether. A smaller group contains half as many marbles as one box. How many marbles are in the smaller group?",
+              "a": "6 marbles; 72 divided by 6 = 12, then 12 divided by 2 = 6"
+            },
+            {
+              "q": "A number machine produces these pairs: input 3 gives output 11, input 4 gives output 14, and input 5 gives output 17. Find a rule using multiplication and addition. What is the output for input 8?",
+              "a": "Multiply by 3, then add 2; output 26"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 3.6",
+      "title": "Geometry City - Practice",
+      "objective": "I can identify and classify shapes, find areas, and divide shapes into equal-area parts.",
+      "warmup": "Example: A rectangle has 4 rows of 6 unit squares. Solution: Area = 4 x 6 = 24 square units.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "Draw a triangle. How many sides and vertices does it have?",
+              "a": "3 sides; 3 vertices"
+            },
+            {
+              "q": "A basketball is shaped like a sphere. How many flat faces and vertices does a sphere have?",
+              "a": "0 flat faces; 0 vertices"
+            },
+            {
+              "q": "Name the solids described: A has 2 circular bases. B has 1 circular base and a point. C has 6 equal square faces. D has 6 rectangular faces that are not all squares.",
+              "a": "A: cylinder; B: cone; C: cube; D: rectangular prism"
+            },
+            {
+              "q": "A quadrilateral has 4 equal sides and 4 right angles. What is its most specific name?",
+              "a": "Square"
+            },
+            {
+              "q": "Draw a quadrilateral with 4 sides, no parallel sides, and side lengths that are not all equal. Does it belong to any of these groups: square, rectangle, rhombus, parallelogram, or trapezoid? Explain.",
+              "a": "No; it is a quadrilateral outside those special groups"
+            },
+            {
+              "q": "A rectangle has 8 rows of 3 unit squares. What is its area?",
+              "a": "24 square units"
+            },
+            {
+              "q": "A composite figure is made of two non-overlapping rectangles. Rectangle A is 3 units by 4 units. Rectangle B is 2 units by 5 units. Find the total area.",
+              "a": "22 square units"
+            },
+            {
+              "q": "A square is divided into 4 equal-area strips. What unit fraction represents the area of each strip?",
+              "a": "1/4"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems (STAAR style)",
+          "problems": [
+            {
+              "q": "A family in Austin builds a rectangular patio that is 9 feet long and 5 feet wide. How many square feet of tiles are needed to cover the patio?",
+              "a": "45 square feet"
+            },
+            {
+              "q": "Two identical rectangular Texas flags are divided into 2 equal-area parts. The first is split vertically into two rectangles. The second is split diagonally into two triangles. What fraction of each flag is one part? Are the shapes of the parts required to match?",
+              "a": "1/2 of each flag; no, equal-area parts may have different shapes"
+            },
+            {
+              "q": "A classroom floor is made of two non-overlapping rectangular sections. One measures 6 feet by 3 feet, and the other measures 2 feet by 4 feet. Find the total floor area.",
+              "a": "26 square feet"
+            },
+            {
+              "q": "A camping tent is modeled by a solid with 2 congruent triangular faces and 3 rectangular faces. What 3D figure describes its shape?",
+              "a": "Triangular prism"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "A rectangular garden measures 8 meters by 6 meters. A small rectangular corner measuring 3 meters by 2 meters is removed to create an L-shaped garden. What is the area of the remaining garden?",
+              "a": "42 square meters; 48 - 6 = 42"
+            },
+            {
+              "q": "A student says, 'A square cannot be a rectangle or a rhombus.' Is the student correct? Use side lengths and angles to explain.",
+              "a": "No; a square is a rectangle because it has 4 right angles and a rhombus because it has 4 equal sides"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 3.7",
+      "title": "Measurement Mountains - Practice",
+      "objective": "I can measure fractional distances, perimeter, elapsed time, liquid capacity, and weight using the correct tools and units.",
+      "warmup": "Example: A rectangle is 5 cm long and 3 cm wide. Solution: Perimeter = 5 + 3 + 5 + 3 = 16 cm.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "Draw a number line from 0 to 1 divided into 8 equal intervals. What fraction is at the sixth tick mark after zero?",
+              "a": "6/8"
+            },
+            {
+              "q": "Draw a number line from 0 to 1 with 4 equal intervals. At which tick mark after zero should you place 3/4?",
+              "a": "Third tick mark"
+            },
+            {
+              "q": "A pentagon has side lengths of 4 cm, 3 cm, 5 cm, 6 cm, and 2 cm. Find its perimeter.",
+              "a": "20 cm"
+            },
+            {
+              "q": "A quadrilateral has a perimeter of 30 cm. Three side lengths are 6 cm, 7 cm, and 9 cm. Find the fourth side.",
+              "a": "8 cm"
+            },
+            {
+              "q": "A school activity begins at 10:26 AM and lasts 18 minutes. What time does it end?",
+              "a": "10:44 AM"
+            },
+            {
+              "q": "A student reads from 1:47 PM until 2:13 PM. How many minutes does the student read?",
+              "a": "26 minutes"
+            },
+            {
+              "q": "You want to measure the liquid capacity of a fish tank. Which metric unit is more appropriate: liters or grams?",
+              "a": "Liters"
+            },
+            {
+              "q": "Which tool and customary unit should you use to measure the weight of a large pumpkin: a ruler with inches or a scale with pounds?",
+              "a": "Scale with pounds"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems (STAAR style)",
+          "problems": [
+            {
+              "q": "A runner travels 5 equal eighth-mile segments starting from zero on a straight trail. Mark the distance on a number line from 0 to 1 mile. What fraction of a mile has the runner traveled?",
+              "a": "5/8 mile"
+            },
+            {
+              "q": "A Texas gardener wants to put a fence around a rectangular flower bed measuring 7 feet by 3 feet. How many feet of fencing are needed?",
+              "a": "20 feet"
+            },
+            {
+              "q": "An Astros practice begins at 3:15 PM and lasts 28 minutes. At what time does practice end?",
+              "a": "3:43 PM"
+            },
+            {
+              "q": "A student uses a graduated measuring container to measure 750 milliliters of water. The student adds another 250 milliliters. What is the total liquid volume in milliliters and liters?",
+              "a": "1,000 milliliters; 1 liter"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "A five-sided park has a total perimeter of 42 meters. Four sides measure 12 meters, 8 meters, 9 meters, and 5 meters. Find the missing side length and explain your method.",
+              "a": "8 meters; 42 - (12 + 8 + 9 + 5) = 8"
+            },
+            {
+              "q": "A Texas nature program begins at 9:48 AM. The first activity lasts 35 minutes. Students take a 10-minute break, then complete a second activity lasting 25 minutes. What time does the program end?",
+              "a": "10:58 AM"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 3.8",
+      "title": "Data Detective Island - Practice",
+      "objective": "I can organize data into tables and graphs, read scaled intervals, and solve problems using information from data displays.",
+      "warmup": "Example: A frequency table shows dogs | 4 and cats | 6. Solution: Total pets = 4 + 6 = 10.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "A flower survey shows bluebonnets | 5, roses | 7, and daisies | 3. Which flower received the most votes?",
+              "a": "Roses; 7 votes"
+            },
+            {
+              "q": "A pictograph uses X to represent 3 votes. The row for favorite hats contains XXXX. How many students chose hats?",
+              "a": "12 students"
+            },
+            {
+              "q": "A dot plot shows 2 dots above 2, 4 dots above 3, and 1 dot above 4. How many data points are shown altogether?",
+              "a": "7 data points"
+            },
+            {
+              "q": "A bar graph has an axis labeled 0, 2, 4, 6, 8, and 10. A bar reaches the mark labeled 8. What frequency does the bar represent?",
+              "a": "8"
+            },
+            {
+              "q": "Six students choose colors: red, red, blue, green, blue, red. Make a frequency table showing the number of votes for each color.",
+              "a": "Red: 3; Blue: 2; Green: 1"
+            },
+            {
+              "q": "A bar graph shows 10 votes for peaches and 6 votes for apples. How many more votes did peaches receive?",
+              "a": "4 votes"
+            },
+            {
+              "q": "A pictograph shows 3 stars for a school fundraiser. The key says each star represents 4 donations. How many donations were made?",
+              "a": "12 donations"
+            },
+            {
+              "q": "Which type of graph stacks one dot for each occurrence of a numerical value?",
+              "a": "Dot plot"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems (STAAR style)",
+          "problems": [
+            {
+              "q": "A Texas animal shelter recorded these adoptions: dogs | 12, cats | 8, rabbits | 5. How many more dogs and cats combined were adopted than rabbits?",
+              "a": "15 more; 12 + 8 - 5 = 15"
+            },
+            {
+              "q": "A pictograph shows favorite outdoor activities. Each X represents 2 students. Hiking has XXXXX, biking has XXXX, and swimming has XXX. How many students were surveyed?",
+              "a": "24 students"
+            },
+            {
+              "q": "A dot plot shows books read by students: 1 book | 2 dots, 2 books | 4 dots, 3 books | 3 dots, 4 books | 1 dot. How many students read at least 3 books?",
+              "a": "4 students"
+            },
+            {
+              "q": "An Astros fan survey is shown on a scaled bar graph: blue shirts | 15, red shirts | 10, green shirts | 5. How many more fans chose blue or red combined than green?",
+              "a": "20 fans"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "A wildlife survey recorded these Texas animals: coyotes | 10, armadillos | 15, roadrunners | 5. Draw a bar graph using a vertical scale of 0, 5, 10, 15, and 20. State the height of each bar and the total number of animals.",
+              "a": "Coyotes: 10; Armadillos: 15; Roadrunners: 5; Total: 30"
+            },
+            {
+              "q": "A school survey shows four lunch choices: tacos | 14, pizza | 9, sandwiches | 12, salads | 5. How many more students chose tacos or sandwiches than pizza or salads?",
+              "a": "12 students; (14 + 12) - (9 + 5) = 12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 3.9",
+      "title": "Money Master City - Practice",
+      "objective": "I can explain how people earn money, make smart spending choices, use credit responsibly, save for goals, and help others.",
+      "warmup": "Example: Mia earns $15 for helping with chores. She saves $5. Solution: $15 - $5 = $10 remains for spending or giving.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "A firefighter attends training to learn new safety skills. How can this investment in human capital help the firefighter earn income?",
+              "a": "It develops job skills that help the firefighter perform paid work"
+            },
+            {
+              "q": "A person builds websites and receives money for the work. What is the money earned called?",
+              "a": "Income"
+            },
+            {
+              "q": "A stadium has only a few seats left, but many people want tickets. What may happen to ticket prices because of scarcity?",
+              "a": "Prices may increase"
+            },
+            {
+              "q": "Sofia saves money for a birthday gift she plans to buy next month. Is this planned or unplanned spending?",
+              "a": "Planned spending"
+            },
+            {
+              "q": "Which is a basic need: clean drinking water or a collectible toy? Which is a want?",
+              "a": "Need: clean drinking water; Want: collectible toy"
+            },
+            {
+              "q": "A person borrows $40 using credit and must pay $4 in interest. How much must the person repay altogether?",
+              "a": "$44"
+            },
+            {
+              "q": "Give one long-term reason a student might begin saving money now.",
+              "a": "To help pay for college"
+            },
+            {
+              "q": "A student donates $3 to a local food bank. What type of financial decision is this?",
+              "a": "Charitable giving"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems (STAAR style)",
+          "problems": [
+            {
+              "q": "An aunt works an extra shift at a Houston hospital and earns $80. Explain how her labor is connected to her income.",
+              "a": "She earns $80 in income by providing labor"
+            },
+            {
+              "q": "Carlos has $40. He planned to buy school shoes costing $35. At the store, he sees an extra toy costing $15. He can afford the shoes but not both items. What smart choice can he make, and how much money will remain?",
+              "a": "Buy the needed shoes; $5 remains"
+            },
+            {
+              "q": "A student wants to save $68 for a new bicycle helmet. The student saves $8 each week for 9 weeks. Will the student have enough money, and how much will remain after buying the helmet?",
+              "a": "Yes; saves $72 and has $4 left"
+            },
+            {
+              "q": "A family borrows $25 from a lender. The lender requires repayment of the $25 plus $5 in interest. How much must the family repay, and what is the extra $5 called?",
+              "a": "$30 total; $5 interest"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "A student earns $60 from selling crafts at a Texas community event. The student spends $28 on needed supplies, $12 on wants, and saves $10 for college. How much money remains for charitable giving?",
+              "a": "$10; 60 - 28 - 12 - 10 = 10"
+            },
+            {
+              "q": "Jordan wants a $45 bicycle accessory. Plan A is to buy it now using credit and repay $50 total. Plan B is to save $9 each week for 5 weeks and pay $45 in cash. Which plan costs less, by how much, and why?",
+              "a": "Plan B; $5 less; saving avoids the $5 credit cost"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

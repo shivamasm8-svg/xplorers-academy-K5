@@ -1,0 +1,1353 @@
+{
+  "title": "Texas Math Quest: Grade 8",
+  "subtitle": "10 Epic Math Worlds, 80 Challenges, and One Legendary Final Boss! Master the Texas Grade 8 TEKS!",
+  "hero": "🦸",
+  "theme": {
+    "primary": "#b71c1c",
+    "accent": "#ffd54f"
+  },
+  "shuffle": true,
+  "pages": [
+    {
+      "type": "lesson",
+      "title": "World 1: Real Number Realm",
+      "icon": "🏰",
+      "desc": "TEKS 8.2 Real Number Sets, Rational and Irrational Numbers, Square Roots, Scientific Notation, and Ordering Real Numbers",
+      "slides": [
+        {
+          "title": "Enter the Real Number Realm!",
+          "media": "🏰🔢🌟",
+          "text": "**Real numbers** include rational and irrational numbers.\n\n**Rational numbers** can be written as fractions of integers with nonzero denominators.\n\nExamples: -3, 1/2, 0.75, and 0.333...\n\n**Irrational numbers** cannot be written as fractions of integers.\n\nExamples: √2, √3, and π.\n\nWhole numbers are integers. Integers are rational numbers.\n\nWorked example:\n√49 = 7.\n\nBecause 7 is an integer, **√49 is rational**.\n\nBut √2 is irrational."
+        },
+        {
+          "title": "Square Root Treasure Hunt!",
+          "media": "💎📏√",
+          "text": "**Square roots** can be exact or approximate.\n\nPerfect squares include 1, 4, 9, 16, 25, 36, 49, and 64.\n\nUse nearby perfect squares to estimate irrational square roots.\n\nWorked example:\nEstimate √50.\n\n√49 = 7 and √64 = 8.\n\nSo 7 < √50 < 8.\n\n√50 ≈ **7.07**.\n\nOn a number line, place √50 just right of 7.\n\n**Irrational numbers have decimal expansions that never terminate or repeat**."
+        },
+        {
+          "title": "Scientific Notation Mission!",
+          "media": "🚀🔬📊",
+          "text": "**Scientific notation** writes very large or small numbers as a number from 1 up to, but not including, 10 multiplied by a power of 10.\n\nWorked example:\n45,000 = **4.5 × 10⁴**.\n\nMove the decimal 4 places left.\n\nFor small numbers:\n0.00056 = **5.6 × 10⁻⁴**.\n\nMove the decimal 4 places right to make 5.6.\n\nTo order real numbers, convert them to comparable decimal values.\n\nExample:\n-3 < -√4 < 0 < √5."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 1: Real Number Realm",
+      "icon": "🔢",
+      "desc": "TEKS 8.2 Classify Real Numbers, Approximate Irrational Numbers, Use Scientific Notation, and Compare Real Numbers",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "Which number is rational?",
+          "media": "🔢💎",
+          "options": [
+            "√49",
+            "√2",
+            "π",
+            "√7"
+          ],
+          "answer": 0,
+          "explain": "√49 = 7, which is an integer and therefore rational. The other choices are irrational."
+        },
+        {
+          "type": "mc",
+          "prompt": "Between which two consecutive whole numbers is √50 located?",
+          "media": "📏√",
+          "options": [
+            "6 and 7",
+            "7 and 8",
+            "8 and 9",
+            "9 and 10"
+          ],
+          "answer": 1,
+          "explain": "49 < 50 < 64, so √49 < √50 < √64. Therefore 7 < √50 < 8."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which is the correct scientific notation for 0.00056?",
+          "media": "🔬🚀",
+          "options": [
+            "5.6 × 10⁴",
+            "5.6 × 10⁻³",
+            "5.6 × 10⁻⁴",
+            "56 × 10⁻⁴"
+          ],
+          "answer": 2,
+          "explain": "Move the decimal 4 places right to make 5.6. The exponent is -4."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which real number is greatest?",
+          "media": "⚖️🔢",
+          "options": [
+            "-√9",
+            "-2.7",
+            "-8/3",
+            "-2.5"
+          ],
+          "answer": 3,
+          "explain": "The values are -3, -2.7, about -2.667, and -2.5. The greatest is -2.5."
+        },
+        {
+          "type": "tf",
+          "prompt": "The number √2 is irrational.",
+          "media": "✅√",
+          "answer": true,
+          "explain": "√2 cannot be expressed as a ratio of two integers. Its decimal expansion never terminates or repeats."
+        },
+        {
+          "type": "input",
+          "prompt": "Approximate √80 to the nearest tenth.",
+          "media": "✏️📏",
+          "answer": "8.9|8.90",
+          "explain": "√80 ≈ 8.944. Rounded to the nearest tenth, the answer is 8.9."
+        },
+        {
+          "type": "order",
+          "prompt": "Order these real numbers from least to greatest.",
+          "media": "📊🔢",
+          "items": [
+            "-√16",
+            "-3.5",
+            "√2",
+            "1.5"
+          ],
+          "explain": "The values are -4, -3.5, about 1.414, and 1.5."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each real number expression to its value or classification.",
+          "media": "🔗🔬",
+          "pairs": [
+            [
+              "√25",
+              "5"
+            ],
+            [
+              "√2",
+              "Irrational"
+            ],
+            [
+              "0.00042",
+              "4.2 × 10⁻⁴"
+            ],
+            [
+              "3.1 × 10³",
+              "3100"
+            ]
+          ],
+          "explain": "Perfect-square roots are rational, nonperfect-square roots are irrational, and powers of 10 express place value."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 2: Transformation Tower",
+      "icon": "🗼",
+      "desc": "TEKS 8.3 and 8.10 Dilations, Translations, Reflections, Rotations, Congruence, Similarity, Perimeter, and Area",
+      "slides": [
+        {
+          "title": "Climb Transformation Tower!",
+          "media": "🗼📐🔄",
+          "text": "**Transformations** move or change geometric figures.\n\nA **translation** slides a figure.\n\nA **reflection** flips a figure.\n\nA **rotation** turns a figure.\n\nThese are rigid transformations that preserve lengths and angles.\n\nWorked example:\nTranslate (2,3) right 4 and down 2.\n\nNew point = (2 + 4, 3 - 2).\n\nAnswer: **(6,1)**.\n\nRigid transformations create **congruent figures**."
+        },
+        {
+          "title": "Rotate and Reflect!",
+          "media": "🪞🔄📍",
+          "text": "Transform points around the origin.\n\n**Reflect across x-axis:** (x,y) → (x,-y).\n\n**Reflect across y-axis:** (x,y) → (-x,y).\n\n**Rotate 90° counterclockwise:** (x,y) → (-y,x).\n\n**Rotate 180°:** (x,y) → (-x,-y).\n\n**Rotate 270° counterclockwise:** (x,y) → (y,-x).\n\nWorked example:\nRotate (3,2) by 90° counterclockwise.\n\nAnswer: **(-2,3)**."
+        },
+        {
+          "title": "Dilation Superpower!",
+          "media": "🔍📐✨",
+          "text": "A **dilation** changes size using a scale factor k.\n\nFor a dilation centered at the origin:\n\n**(x,y) → (kx,ky)**.\n\nA dilation preserves angle measures and makes similar figures.\n\n**Perimeter** is multiplied by the scale factor.\n\n**Area** is multiplied by the square of the scale factor.\n\nWorked example:\nA rectangle measures 3 by 4 units.\n\nOriginal area = 12 square units.\n\nDilate by k = 2.\n\nNew dimensions: 6 by 8.\nNew area = **48 square units**.\n\nThe area is multiplied by 2² = 4."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 2: Transformation Tower",
+      "icon": "🔄",
+      "desc": "TEKS 8.3 and 8.10 Apply Coordinate Transformations and Compare Congruent and Similar Figures",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "Dilate point (-2,3) by scale factor 3 about the origin. What is the image?",
+          "media": "🔍📍",
+          "options": [
+            "(-6,9)",
+            "(-2,9)",
+            "(6,-9)",
+            "(-5,6)"
+          ],
+          "answer": 0,
+          "explain": "Multiply both coordinates by 3: (-2 × 3, 3 × 3) = (-6,9)."
+        },
+        {
+          "type": "mc",
+          "prompt": "Reflect point (4,-7) across the y-axis. What is the image?",
+          "media": "🪞📍",
+          "options": [
+            "(4,7)",
+            "(-4,-7)",
+            "(-4,7)",
+            "(7,-4)"
+          ],
+          "answer": 1,
+          "explain": "Reflection across the y-axis changes the sign of x. The image is (-4,-7)."
+        },
+        {
+          "type": "mc",
+          "prompt": "Rotate point (2,5) by 90° counterclockwise about the origin. What is the image?",
+          "media": "🔄📐",
+          "options": [
+            "(5,-2)",
+            "(-2,-5)",
+            "(-5,2)",
+            "(2,-5)"
+          ],
+          "answer": 2,
+          "explain": "A 90° counterclockwise rotation uses (x,y) → (-y,x), producing (-5,2)."
+        },
+        {
+          "type": "mc",
+          "prompt": "A rectangle has area 12 square units. It is dilated by scale factor 2. What is its new area?",
+          "media": "📏🔍",
+          "options": [
+            "12 square units",
+            "24 square units",
+            "36 square units",
+            "48 square units"
+          ],
+          "answer": 3,
+          "explain": "Area changes by the square of the scale factor: 12 × 2² = 48 square units."
+        },
+        {
+          "type": "tf",
+          "prompt": "A reflection preserves side lengths and angle measures, so the image is congruent to the original figure.",
+          "media": "✅🪞",
+          "answer": true,
+          "explain": "Reflections are rigid transformations. They preserve shape and size."
+        },
+        {
+          "type": "input",
+          "prompt": "Translate point (-3,2) right 5 units and down 4 units. Enter the new ordered pair.",
+          "media": "✏️📍",
+          "answer": "(2,-2)|(2, -2)|2,-2",
+          "explain": "Add 5 to x and subtract 4 from y: (-3 + 5, 2 - 4) = (2,-2)."
+        },
+        {
+          "type": "order",
+          "prompt": "The same figure is dilated by different positive scale factors. Order the dilations from smallest perimeter to greatest perimeter.",
+          "media": "📊🔍",
+          "items": [
+            "Scale factor 1/2",
+            "Scale factor 1",
+            "Scale factor 2",
+            "Scale factor 3"
+          ],
+          "explain": "Perimeter is multiplied by the positive scale factor. Larger factors give larger perimeters."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each transformation of (3,-2) to its image.",
+          "media": "🔗🔄",
+          "pairs": [
+            [
+              "Reflect x-axis",
+              "(3,2)"
+            ],
+            [
+              "Reflect y-axis",
+              "(-3,-2)"
+            ],
+            [
+              "Rotate 180°",
+              "(-3,2)"
+            ],
+            [
+              "Dilate k=2",
+              "(6,-4)"
+            ]
+          ],
+          "explain": "Reflections change one coordinate sign, a 180° rotation changes both signs, and dilation multiplies both coordinates."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 3: Slope Summit",
+      "icon": "⛰️",
+      "desc": "TEKS 8.4 Slope from Similar Triangles, Two Points, Tables, Graphs, and Unit Rates",
+      "slides": [
+        {
+          "title": "Welcome to Slope Summit!",
+          "media": "⛰️📈📏",
+          "text": "**Slope** measures a line's steepness and direction.\n\n**Slope = rise ÷ run**.\n\nRise means vertical change.\nRun means horizontal change.\n\nWorked example:\nA line rises 6 units and runs 3 units right.\n\nSlope = 6 ÷ 3 = **2**.\n\nSimilar right triangles drawn along the same line have equal rise-to-run ratios.\n\nThat means the slope stays constant."
+        },
+        {
+          "title": "Find Slope from Two Points!",
+          "media": "📍📍📐",
+          "text": "Use the **slope formula**:\n\n**m = (y2 - y1)/(x2 - x1)**.\n\nWorked example:\nPoints: (1,2) and (5,10).\n\nChange in y = 10 - 2 = 8.\nChange in x = 5 - 1 = 4.\n\nm = 8/4 = **2**.\n\n**Positive slope:** rises left to right.\n**Negative slope:** falls left to right.\n**Zero slope:** horizontal line.\n**Undefined slope:** vertical line."
+        },
+        {
+          "title": "Rates and Tables!",
+          "media": "📊🚴⏱️",
+          "text": "A **constant rate of change** can be found from a table or graph.\n\nFor equal increases in x, a linear pattern has equal changes in y.\n\nWorked example:\nTime in hours: 0, 2, 4, 6.\nDistance in miles: 0, 10, 20, 30.\n\nRate = 10 miles ÷ 2 hours.\n\nSlope = **5 miles per hour**.\n\nFor a proportional distance-time graph, slope equals the **unit rate**.\n\nGraph the points to see the straight-line pattern."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 3: Slope Summit",
+      "icon": "📈",
+      "desc": "TEKS 8.4 Calculate Slope from Coordinates, Similar Triangles, Tables, Graphs, and Rates",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "What is the slope of the line through (1,2) and (5,10)?",
+          "media": "📍📈",
+          "options": [
+            "2",
+            "4",
+            "8",
+            "1/2"
+          ],
+          "answer": 0,
+          "explain": "Slope = (10 - 2)/(5 - 1) = 8/4 = 2."
+        },
+        {
+          "type": "mc",
+          "prompt": "A table shows x: 0, 2, 4 and y: 3, 9, 15. What is the rate of change?",
+          "media": "📊🔍",
+          "options": [
+            "2",
+            "3",
+            "6",
+            "12"
+          ],
+          "answer": 1,
+          "explain": "When x increases by 2, y increases by 6. The slope is 6/2 = 3."
+        },
+        {
+          "type": "mc",
+          "prompt": "A line falls 6 units while moving right 3 units. What is its slope?",
+          "media": "⛰️📉",
+          "options": [
+            "2",
+            "-3",
+            "-2",
+            "3"
+          ],
+          "answer": 2,
+          "explain": "The rise is -6 and the run is 3. Slope = -6/3 = -2."
+        },
+        {
+          "type": "mc",
+          "prompt": "A Houston cyclist travels 15 miles in 3 hours at a constant speed. What is the slope of the distance-time graph?",
+          "media": "🚴⏱️",
+          "options": [
+            "3 miles per hour",
+            "12 miles per hour",
+            "45 miles per hour",
+            "5 miles per hour"
+          ],
+          "answer": 3,
+          "explain": "Slope = distance ÷ time = 15 ÷ 3 = 5 miles per hour."
+        },
+        {
+          "type": "tf",
+          "prompt": "A vertical line has slope 0.",
+          "media": "✅📏",
+          "answer": false,
+          "explain": "A vertical line has undefined slope because its horizontal change is zero. Horizontal lines have slope zero."
+        },
+        {
+          "type": "input",
+          "prompt": "Find the slope through points (2,9) and (6,1).",
+          "media": "✏️📍",
+          "answer": "-2|-2.0",
+          "explain": "Slope = (1 - 9)/(6 - 2) = -8/4 = -2."
+        },
+        {
+          "type": "order",
+          "prompt": "Order these line slopes from least to greatest.",
+          "media": "📊⛰️",
+          "items": [
+            "Slope -3",
+            "Slope -1",
+            "Slope 0",
+            "Slope 2"
+          ],
+          "explain": "-3 < -1 < 0 < 2."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each line description to its slope.",
+          "media": "🔗📐",
+          "pairs": [
+            [
+              "Rise 6, run 3",
+              "2"
+            ],
+            [
+              "Rise -4, run 2",
+              "-2"
+            ],
+            [
+              "Horizontal line",
+              "0"
+            ],
+            [
+              "Vertical line",
+              "Undefined"
+            ]
+          ],
+          "explain": "Slope is rise divided by run. A zero run produces an undefined slope."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 4: Function Factory",
+      "icon": "🏭",
+      "desc": "TEKS 8.5 Functions, Proportional and Nonproportional Linear Relationships, Direct Variation, Scatterplots, and Trend Lines",
+      "slides": [
+        {
+          "title": "Welcome to Function Factory!",
+          "media": "🏭🤖📊",
+          "text": "A **function** gives exactly one output for every input.\n\nThe same input cannot have two different outputs.\n\nFunctions can be shown with tables, mappings, equations, and graphs.\n\nA graph represents a function if every vertical line crosses it at most once.\n\nWorked example:\nInput 1 → Output 3.\nInput 2 → Output 5.\nInput 3 → Output 7.\n\nEvery input has one output.\n\nThis relation **is a function**."
+        },
+        {
+          "title": "Proportional or Nonproportional?",
+          "media": "⚖️📈",
+          "text": "**Proportional linear relationships** follow:\n\n**y = kx**.\n\nThey have a constant ratio and pass through the origin.\n\n**Nonproportional linear relationships** can follow:\n\n**y = mx + b**, where b is not zero.\n\nWorked example:\nA gym charges $20 to join and $15 per class.\n\nTotal cost: **y = 15x + 20**.\n\nFor 3 classes:\ny = 15(3) + 20 = **$65**.\n\nThis is nonproportional because the starting cost is $20.\n\n**Direct variation** is proportional: y = kx."
+        },
+        {
+          "title": "Scatterplot and Trend Line Lab!",
+          "media": "📍📈🔬",
+          "text": "A **scatterplot** shows paired numerical data.\n\nA **trend line** describes the overall direction of the data.\n\nPositive association: x and y generally increase together.\n\nNegative association: y generally decreases as x increases.\n\nNo association: no clear relationship.\n\nWorked example:\nStudy hours and practice scores:\n(1,60), (2,70), (3,80), (4,90).\n\nThe data form an upward straight-line pattern.\n\nA matching rule is **y = 10x + 50**.\n\nThe trend is positive and linear."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 4: Function Factory",
+      "icon": "🤖",
+      "desc": "TEKS 8.5 Identify Functions, Compare Proportional and Nonproportional Relationships, and Interpret Scatterplots",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "A table shows x: 2, 4, 6 and y: 6, 12, 18. Which proportional equation matches?",
+          "media": "📊⚙️",
+          "options": [
+            "y = 3x",
+            "y = x + 4",
+            "y = 2x",
+            "y = 6x"
+          ],
+          "answer": 0,
+          "explain": "Each ratio y/x equals 3, so the proportional relationship is y = 3x."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which mapping does NOT represent a function?",
+          "media": "🤖🔀",
+          "options": [
+            "1→2, 2→3",
+            "1→2, 1→3",
+            "2→4, 3→4",
+            "0→1, 2→5"
+          ],
+          "answer": 1,
+          "explain": "The input 1 has two different outputs, 2 and 3. A function cannot assign different outputs to the same input."
+        },
+        {
+          "type": "mc",
+          "prompt": "A Houston gym charges $20 to join and $15 per class. What is the cost of 3 classes?",
+          "media": "🏋️💰",
+          "options": [
+            "$45",
+            "$60",
+            "$65",
+            "$75"
+          ],
+          "answer": 2,
+          "explain": "Total cost = 15 × 3 + 20 = $65."
+        },
+        {
+          "type": "mc",
+          "prompt": "A scatterplot shows that as study hours increase, test scores generally increase. What association does this show?",
+          "media": "📚📈",
+          "options": [
+            "Negative association",
+            "No association",
+            "Constant values",
+            "Positive association"
+          ],
+          "answer": 3,
+          "explain": "Both quantities tend to increase together, showing a positive association."
+        },
+        {
+          "type": "tf",
+          "prompt": "A relation is a function when each input has exactly one output.",
+          "media": "✅🤖",
+          "answer": true,
+          "explain": "A function assigns only one output to each input."
+        },
+        {
+          "type": "input",
+          "prompt": "For the direct variation y = -4x, find y when x = -3.",
+          "media": "✏️⚙️",
+          "answer": "12|twelve",
+          "explain": "Substitute x = -3. Then y = -4(-3) = 12."
+        },
+        {
+          "type": "order",
+          "prompt": "For y = 2x + 1, order these points from smallest x-coordinate to greatest x-coordinate.",
+          "media": "📊📍",
+          "items": [
+            "(0,1)",
+            "(1,3)",
+            "(2,5)",
+            "(3,7)"
+          ],
+          "explain": "The x-coordinates increase from 0 to 3, and every point follows y = 2x + 1."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each relationship to its classification.",
+          "media": "🔗🏭",
+          "pairs": [
+            [
+              "y = 4x",
+              "Proportional"
+            ],
+            [
+              "y = 4x + 2",
+              "Nonproportional"
+            ],
+            [
+              "2→5 only",
+              "Function"
+            ],
+            [
+              "2→5 and 2→7",
+              "Not a function"
+            ]
+          ],
+          "explain": "Direct variation passes through the origin. Nonzero starting values break proportionality. Functions give one output per input."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 5: Volume Volcano",
+      "icon": "🌋",
+      "desc": "TEKS 8.6 and 8.7A-B Volume of Cylinders, Cones, and Spheres; Lateral and Total Surface Area of Prisms and Cylinders",
+      "slides": [
+        {
+          "title": "Cylinder Volume Power!",
+          "media": "🌋🥫📏",
+          "text": "**Volume** measures space inside a solid.\n\nFor a cylinder:\n\n**V = πr²h**.\n\nr = radius.\nh = perpendicular height.\n\nUse **3.14 for π**.\n\nWorked example:\nA cylinder has radius 3 cm and height 5 cm.\n\nV = 3.14 × 3² × 5.\nV = 3.14 × 9 × 5.\n\nV = **141.3 cubic centimeters**.\n\nA cylinder's base is a circle."
+        },
+        {
+          "title": "Cones and Spheres!",
+          "media": "🍦⚽🔥",
+          "text": "A **cone** has one circular base and a pointed vertex.\n\n**Cone volume = πr²h/3**.\n\nA **sphere** is perfectly round.\n\n**Sphere volume = 4πr³/3**.\n\nUse **3.14 for π**.\n\nWorked example:\nA cone has radius 3 cm and height 6 cm.\n\nV = 3.14 × 9 × 6 ÷ 3.\n\nV = **56.52 cubic centimeters**.\n\nA sphere with radius 3 cm has volume:\n4 × 3.14 × 27 ÷ 3 = **113.04 cubic centimeters**."
+        },
+        {
+          "title": "Surface Area Volcano!",
+          "media": "📐🥫🧱",
+          "text": "**Lateral surface area** covers side surfaces only.\n\n**Total surface area** includes all outside surfaces.\n\nFor a cylinder:\n**Lateral area = 2πrh**.\n**Total area = 2πrh + 2πr²**.\n\nUse **3.14 for π**.\n\nWorked example:\nRadius = 2 cm.\nHeight = 5 cm.\n\nLateral area = 2 × 3.14 × 2 × 5 = 62.8.\n\nTwo circular bases = 2 × 3.14 × 4 = 25.12.\n\nTotal area = **87.92 square centimeters**.\n\nFor a right prism, lateral area equals base perimeter × height. Add the two base areas for total surface area."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 5: Volume Volcano",
+      "icon": "📦",
+      "desc": "TEKS 8.6 and 8.7A-B Calculate Volumes of Cylinders, Cones, and Spheres and Surface Areas of Prisms and Cylinders",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "A cylindrical Houston water tank has radius 3 m and height 5 m. What is its volume? Use 3.14 for π.",
+          "media": "💧🥫",
+          "options": [
+            "141.3 cubic meters",
+            "47.1 cubic meters",
+            "94.2 cubic meters",
+            "282.6 cubic meters"
+          ],
+          "answer": 0,
+          "explain": "V = πr²h = 3.14 × 9 × 5 = 141.3 cubic meters."
+        },
+        {
+          "type": "mc",
+          "prompt": "A cone has radius 3 cm and height 6 cm. Find its volume. Use 3.14 for π.",
+          "media": "🍦📐",
+          "options": [
+            "169.56 cubic centimeters",
+            "56.52 cubic centimeters",
+            "28.26 cubic centimeters",
+            "113.04 cubic centimeters"
+          ],
+          "answer": 1,
+          "explain": "Cone volume = πr²h/3 = 3.14 × 9 × 6 ÷ 3 = 56.52 cubic centimeters."
+        },
+        {
+          "type": "mc",
+          "prompt": "A sphere has radius 3 cm. What is its volume? Use 3.14 for π.",
+          "media": "⚽📏",
+          "options": [
+            "28.26 cubic centimeters",
+            "84.78 cubic centimeters",
+            "113.04 cubic centimeters",
+            "226.08 cubic centimeters"
+          ],
+          "answer": 2,
+          "explain": "Sphere volume = 4πr³/3 = 4 × 3.14 × 27 ÷ 3 = 113.04 cubic centimeters."
+        },
+        {
+          "type": "mc",
+          "prompt": "A cylinder has radius 2 cm and height 6 cm. What is its lateral surface area? Use 3.14 for π.",
+          "media": "🥫📐",
+          "options": [
+            "25.12 square centimeters",
+            "37.68 square centimeters",
+            "100.48 square centimeters",
+            "75.36 square centimeters"
+          ],
+          "answer": 3,
+          "explain": "Lateral area = 2πrh = 2 × 3.14 × 2 × 6 = 75.36 square centimeters."
+        },
+        {
+          "type": "tf",
+          "prompt": "A cone has one-third the volume of a cylinder with the same base radius and perpendicular height.",
+          "media": "✅🍦",
+          "answer": true,
+          "explain": "Cylinder volume is πr²h. Cone volume is πr²h/3."
+        },
+        {
+          "type": "input",
+          "prompt": "A cylinder has radius 2 cm and height 5 cm. Find its total surface area in square centimeters. Use 3.14 for π.",
+          "media": "✏️🥫",
+          "answer": "87.92|87.92 square centimeters",
+          "explain": "Total area = 2πrh + 2πr² = 62.8 + 25.12 = 87.92 square centimeters."
+        },
+        {
+          "type": "order",
+          "prompt": "Order these solids from smallest volume to greatest volume. Use 3.14 for π.",
+          "media": "📊🌋",
+          "items": [
+            "Cube: side 2",
+            "Cone: r=2, h=3",
+            "Cylinder: r=2, h=2",
+            "Sphere: r=2"
+          ],
+          "explain": "Their volumes are 8, 12.56, 25.12, and approximately 33.49 cubic units."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each solid measurement to its formula.",
+          "media": "🔗📐",
+          "pairs": [
+            [
+              "Cylinder volume",
+              "πr²h"
+            ],
+            [
+              "Cone volume",
+              "πr²h/3"
+            ],
+            [
+              "Sphere volume",
+              "4πr³/3"
+            ],
+            [
+              "Cylinder lateral area",
+              "2πrh"
+            ]
+          ],
+          "explain": "Cylinders and cones use circular bases. Spheres use the cube of the radius. Lateral area measures a cylinder's curved side."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 6: Pythagorean Pyramid",
+      "icon": "🔺",
+      "desc": "TEKS 8.6C and 8.7C-D Pythagorean Theorem, Converse, Missing Side Lengths, and Coordinate Distance",
+      "slides": [
+        {
+          "title": "Discover the Pythagorean Theorem!",
+          "media": "🔺📐✨",
+          "text": "A **right triangle** contains one 90° angle.\n\nThe two sides that form the right angle are called legs.\n\nThe longest side, opposite the right angle, is the **hypotenuse**.\n\n**Pythagorean theorem:**\n**a² + b² = c²**.\n\nWorked example:\nLegs are 6 cm and 8 cm.\n\n6² + 8² = c².\n36 + 64 = 100.\n\nc = √100 = **10 cm**.\n\nUse the theorem only for right triangles."
+        },
+        {
+          "title": "Find Missing Sides and Test Triangles!",
+          "media": "📏🔍🔺",
+          "text": "To find a missing leg, subtract squares.\n\n**a² = c² - b²**.\n\nThe **converse** helps determine whether a triangle is right.\n\nWorked example:\nHypotenuse = 13 cm.\nOne leg = 5 cm.\n\nOther leg² = 13² - 5².\n= 169 - 25.\n= 144.\n\nOther leg = **12 cm**.\n\nCheck:\n5² + 12² = 13².\n\nBecause 25 + 144 = 169, these sides form a right triangle."
+        },
+        {
+          "title": "Coordinate Distance Adventure!",
+          "media": "🗺️📍📏",
+          "text": "Find the distance between points using a right triangle.\n\nHorizontal change is one leg.\nVertical change is the other leg.\n\n**Distance = √[(x2 - x1)² + (y2 - y1)²]**.\n\nWorked example:\nPoints: (-2,1) and (4,9).\n\nHorizontal change = 6.\nVertical change = 8.\n\nDistance = √(6² + 8²).\n= √100.\n= **10 units**.\n\nThis works in all four quadrants."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 6: Pythagorean Pyramid",
+      "icon": "📐",
+      "desc": "TEKS 8.6C and 8.7C-D Apply the Pythagorean Theorem, Its Converse, and Coordinate Distance",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "A right triangle has legs of 6 cm and 8 cm. What is its hypotenuse?",
+          "media": "🔺📏",
+          "options": [
+            "10 cm",
+            "12 cm",
+            "14 cm",
+            "100 cm"
+          ],
+          "answer": 0,
+          "explain": "c² = 6² + 8² = 36 + 64 = 100. So c = 10 cm."
+        },
+        {
+          "type": "mc",
+          "prompt": "A right triangle has hypotenuse 13 cm and one leg 5 cm. Find its other leg.",
+          "media": "📐🔍",
+          "options": [
+            "8 cm",
+            "12 cm",
+            "13 cm",
+            "18 cm"
+          ],
+          "answer": 1,
+          "explain": "The missing leg is √(13² - 5²) = √144 = 12 cm."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which three side lengths form a right triangle?",
+          "media": "🔺✅",
+          "options": [
+            "4, 5, 6",
+            "5, 6, 7",
+            "7, 24, 25",
+            "6, 7, 8"
+          ],
+          "answer": 2,
+          "explain": "7² + 24² = 49 + 576 = 625 = 25²."
+        },
+        {
+          "type": "mc",
+          "prompt": "A Houston park map has points (-2,1) and (4,9). What is the straight-line distance between them?",
+          "media": "🏞️🗺️",
+          "options": [
+            "8 units",
+            "12 units",
+            "14 units",
+            "10 units"
+          ],
+          "answer": 3,
+          "explain": "The horizontal change is 6 and the vertical change is 8. Distance = √(36 + 64) = 10 units."
+        },
+        {
+          "type": "tf",
+          "prompt": "The side lengths 9, 12, and 15 form a right triangle.",
+          "media": "✅🔺",
+          "answer": true,
+          "explain": "9² + 12² = 81 + 144 = 225, which equals 15²."
+        },
+        {
+          "type": "input",
+          "prompt": "Find the distance between (1,1) and (7,9). Enter the answer in coordinate units.",
+          "media": "✏️📍",
+          "answer": "10|10 units",
+          "explain": "Horizontal change = 6, vertical change = 8. Distance = √(6² + 8²) = 10."
+        },
+        {
+          "type": "order",
+          "prompt": "Order these right triangles from shortest hypotenuse to longest hypotenuse.",
+          "media": "📊📐",
+          "items": [
+            "Legs 3 and 4",
+            "Legs 5 and 12",
+            "Legs 8 and 15",
+            "Legs 7 and 24"
+          ],
+          "explain": "The hypotenuses are 5, 13, 17, and 25 units."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each pair of right-triangle legs to its hypotenuse.",
+          "media": "🔗🔺",
+          "pairs": [
+            [
+              "Legs 3, 4",
+              "5"
+            ],
+            [
+              "Legs 6, 8",
+              "10"
+            ],
+            [
+              "Legs 5, 12",
+              "13"
+            ],
+            [
+              "Legs 8, 15",
+              "17"
+            ]
+          ],
+          "explain": "Square both legs, add their squares, and take the positive square root."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 7: Equation Fortress",
+      "icon": "🏰",
+      "desc": "TEKS 8.8 Equations and Inequalities with Variables on Both Sides, Parallel-Line Angles, Triangle Angles, Exterior Angles, and Angle-Angle Similarity",
+      "slides": [
+        {
+          "title": "Solve Equations with Variables on Both Sides!",
+          "media": "🏰🔐✏️",
+          "text": "**Equations** can contain variables on both sides.\n\nUse inverse operations to collect variable terms on one side.\n\nWorked example:\n**3x + 4 = x + 16**.\n\nSubtract x:\n2x + 4 = 16.\n\nSubtract 4:\n2x = 12.\n\nDivide by 2:\n**x = 6**.\n\nCheck: 3(6) + 4 = 22 and 6 + 16 = 22.\n\nBoth sides agree!"
+        },
+        {
+          "title": "Inequality and Number-Line Gate!",
+          "media": "⚖️📏🚪",
+          "text": "**Inequalities** show many possible solutions.\n\nSolve them like equations, but watch negative multiplication and division.\n\n**Reverse the inequality sign** when multiplying or dividing both sides by a negative number.\n\nWorked example:\n**-2x + 5 > 13**.\n\nSubtract 5:\n-2x > 8.\n\nDivide by -2 and reverse the sign:\n**x < -4**.\n\nGraph with an open circle at -4 and shade left.\n\nClosed circles show included endpoints."
+        },
+        {
+          "title": "Angle Relationship Challenge!",
+          "media": "📐🔺🛤️",
+          "text": "When **parallel lines** are cut by a transversal:\n\n**Corresponding angles** are equal.\n**Alternate interior angles** are equal.\n**Same-side interior angles** are supplementary.\n\nTriangle interior angles total **180°**.\n\nAn **exterior angle** equals the sum of its two remote interior angles.\n\nTwo triangles with two pairs of equal corresponding angles are **similar by AA**.\n\nWorked example:\nA triangle has remote interior angles 45° and 70°.\n\nThe exterior angle is 45 + 70 = **115°**."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 7: Equation Fortress",
+      "icon": "🔐",
+      "desc": "TEKS 8.8 Solve Equations and Inequalities with Variables on Both Sides and Apply Angle Relationships",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "Solve 4x - 7 = 2x + 9.",
+          "media": "🔐✏️",
+          "options": [
+            "8",
+            "2",
+            "4",
+            "16"
+          ],
+          "answer": 0,
+          "explain": "Subtract 2x and add 7: 2x = 16. Divide by 2 to get x = 8."
+        },
+        {
+          "type": "mc",
+          "prompt": "Solve 5x + 3 > 2x + 15.",
+          "media": "⚖️📏",
+          "options": [
+            "x < 4",
+            "x > 4",
+            "x ≥ 4",
+            "x ≤ 4"
+          ],
+          "answer": 1,
+          "explain": "Subtract 2x and 3: 3x > 12. Divide by 3 to get x > 4."
+        },
+        {
+          "type": "mc",
+          "prompt": "Two parallel lines are cut by a transversal. One angle measures 118°. What is its corresponding angle?",
+          "media": "🛤️📐",
+          "options": [
+            "62°",
+            "72°",
+            "118°",
+            "180°"
+          ],
+          "answer": 2,
+          "explain": "Corresponding angles are equal when parallel lines are cut by a transversal."
+        },
+        {
+          "type": "mc",
+          "prompt": "A triangle has remote interior angles of 45° and 70°. What is the exterior angle at the third vertex?",
+          "media": "🔺📐",
+          "options": [
+            "65°",
+            "70°",
+            "105°",
+            "115°"
+          ],
+          "answer": 3,
+          "explain": "The exterior angle equals the sum of the remote interior angles: 45 + 70 = 115°."
+        },
+        {
+          "type": "tf",
+          "prompt": "Same-side interior angles formed by parallel lines and a transversal are supplementary.",
+          "media": "✅🛤️",
+          "answer": true,
+          "explain": "Their measures add to 180°."
+        },
+        {
+          "type": "input",
+          "prompt": "A triangle has interior angles (2x + 10)°, 50°, and 70°. Find x.",
+          "media": "✏️🔺",
+          "answer": "25|twenty-five",
+          "explain": "2x + 10 + 50 + 70 = 180. Then 2x = 50, so x = 25."
+        },
+        {
+          "type": "order",
+          "prompt": "These values all satisfy x ≤ 4. Order them from least to greatest.",
+          "media": "📊📏",
+          "items": [
+            "-3",
+            "0",
+            "2",
+            "4"
+          ],
+          "explain": "The values increase from -3 to 4. The endpoint 4 is included in x ≤ 4."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each angle relationship to its property.",
+          "media": "🔗📐",
+          "pairs": [
+            [
+              "Vertical angles",
+              "Equal measures"
+            ],
+            [
+              "Supplementary",
+              "Sum 180°"
+            ],
+            [
+              "Complementary",
+              "Sum 90°"
+            ],
+            [
+              "AA similarity",
+              "Two matching angles"
+            ]
+          ],
+          "explain": "Angle relationships help identify equal angles, supplementary pairs, and similar triangles."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 8: Systems Station",
+      "icon": "🚉",
+      "desc": "TEKS 8.9 Systems of Linear Equations, Intersections, Graphs, Tables, and Simultaneous Solutions",
+      "slides": [
+        {
+          "title": "Welcome to Systems Station!",
+          "media": "🚉📈📉",
+          "text": "A **system of linear equations** contains two equations using the same variables.\n\nThe **solution** makes both equations true.\n\nOn a graph, the solution is where the lines intersect.\n\nWorked example:\nLine A: y = 2x + 1.\nLine B: y = -x + 7.\n\nAt x = 2:\nLine A gives y = 5.\nLine B gives y = 5.\n\nThe lines intersect at **(2,5)**.\n\nThat ordered pair solves both equations."
+        },
+        {
+          "title": "Find Intersections Using Tables!",
+          "media": "📊🔍📍",
+          "text": "Tables can help locate a system's solution.\n\nLook for an x-value that gives the same y-value in both tables.\n\nWorked example:\nLine A: y = x + 2.\nLine B: y = 3x - 2.\n\nAt x = 1:\nA = 3 and B = 1.\n\nAt x = 2:\nA = 4 and B = 4.\n\nThe matching point is **(2,4)**.\n\nCheck it in both equations!"
+        },
+        {
+          "title": "How Many Solutions?",
+          "media": "📈🛤️🎯",
+          "text": "Two straight lines can have different relationships.\n\n**One intersection:** One solution.\n\n**Distinct parallel lines:** No solution.\n\n**The same line:** Infinitely many solutions.\n\nWorked example:\ny = 2x + 3 and y = 2x - 1.\n\nBoth lines have slope 2.\nTheir y-intercepts are different.\n\nThey are distinct parallel lines.\n\nSo the system has **no solution**.\n\nA graph or table helps you see the relationship."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 8: Systems Station",
+      "icon": "📍",
+      "desc": "TEKS 8.9 Identify and Verify Solutions to Systems of Linear Equations Using Graphs and Tables",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "Where do y = 2x + 1 and y = -x + 7 intersect?",
+          "media": "📈📉",
+          "options": [
+            "(2,5)",
+            "(1,3)",
+            "(3,7)",
+            "(4,3)"
+          ],
+          "answer": 0,
+          "explain": "Set 2x + 1 = -x + 7. Then 3x = 6, so x = 2 and y = 5."
+        },
+        {
+          "type": "mc",
+          "prompt": "Find the intersection of y = x + 2 and y = 3x - 2.",
+          "media": "📍✏️",
+          "options": [
+            "(1,3)",
+            "(2,4)",
+            "(3,5)",
+            "(4,6)"
+          ],
+          "answer": 1,
+          "explain": "Set x + 2 = 3x - 2. Then 4 = 2x, so x = 2 and y = 4."
+        },
+        {
+          "type": "mc",
+          "prompt": "Two tables show Line A with x: 0,1,2,3 and y: 1,3,5,7. Line B has the same x-values and y: 7,6,5,4. Which x-value gives the intersection?",
+          "media": "📊🔍",
+          "options": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "answer": 2,
+          "explain": "Both tables have y = 5 when x = 2, so the intersection is (2,5)."
+        },
+        {
+          "type": "mc",
+          "prompt": "Two different, nonparallel lines intersect at exactly one point. How many solutions does their system have?",
+          "media": "📈🎯",
+          "options": [
+            "Zero",
+            "Two",
+            "Infinitely many",
+            "One"
+          ],
+          "answer": 3,
+          "explain": "The intersection point is the one ordered pair that satisfies both equations."
+        },
+        {
+          "type": "tf",
+          "prompt": "A system of two distinct parallel lines has no solution.",
+          "media": "✅🛤️",
+          "answer": true,
+          "explain": "Distinct parallel lines never intersect, so no ordered pair lies on both."
+        },
+        {
+          "type": "input",
+          "prompt": "Find the intersection of y = 3x - 4 and y = x + 2. Enter the ordered pair.",
+          "media": "✏️📍",
+          "answer": "(3,5)|(3, 5)|3,5",
+          "explain": "Set 3x - 4 = x + 2. Then 2x = 6, so x = 3 and y = 5."
+        },
+        {
+          "type": "order",
+          "prompt": "Order these intersection points from least x-coordinate to greatest x-coordinate.",
+          "media": "📊📍",
+          "items": [
+            "(-3,1)",
+            "(-1,2)",
+            "(2,5)",
+            "(4,-2)"
+          ],
+          "explain": "The x-coordinates are -3, -1, 2, and 4."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each graph relationship to its system result.",
+          "media": "🔗📈",
+          "pairs": [
+            [
+              "Intersect once",
+              "One solution"
+            ],
+            [
+              "Distinct parallel",
+              "No solution"
+            ],
+            [
+              "Same line",
+              "Infinitely many"
+            ],
+            [
+              "Intersection point",
+              "Both equations true"
+            ]
+          ],
+          "explain": "The number of solutions depends on how the lines meet or overlap."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 9: Data Detective Island",
+      "icon": "🏝️",
+      "desc": "TEKS 8.11 Scatterplot Associations, Linear and Nonlinear Patterns, Mean Absolute Deviation, and Simple Random Samples",
+      "slides": [
+        {
+          "title": "Explore Scatterplot Island!",
+          "media": "🏝️📊🔍",
+          "text": "A **scatterplot** shows two numerical measurements together.\n\n**Positive association:** As x increases, y generally increases.\n\n**Negative association:** As x increases, y generally decreases.\n\n**No association:** No clear pattern.\n\n**Linear association:** Points follow an approximately straight path.\n\n**Nonlinear association:** Points follow a curved or changing pattern.\n\nWorked example:\nPoints: (1,2), (2,4), (3,6), (4,8).\n\nThe points show a **positive linear association**."
+        },
+        {
+          "title": "Mean Absolute Deviation Mission!",
+          "media": "📏📉🧮",
+          "text": "**Mean absolute deviation (MAD)** measures the average distance from the mean.\n\nSteps:\n1. Find the mean.\n2. Find each absolute distance from the mean.\n3. Find the mean of those distances.\n\nWorked example:\nData: 2, 2, 4, 4.\n\nMean = (2 + 2 + 4 + 4)/4 = 3.\n\nDistances from 3: 1, 1, 1, 1.\n\nMAD = (1 + 1 + 1 + 1)/4.\n\n**MAD = 1**.\n\nLarger MAD means more spread around the mean."
+        },
+        {
+          "title": "Random Sampling Adventure!",
+          "media": "🎯🏫📋",
+          "text": "A **population** is the full group being studied.\n\nA **sample** is part of that population.\n\nA **simple random sample** gives each member an equal chance of selection.\n\nAvoid biased selection methods.\n\nWorked example:\nA Houston school has 600 students.\n\nA random sample of 60 students finds that 20 prefer basketball.\n\nSample proportion = 20/60 = 1/3.\n\nEstimated basketball fans:\n600 × 1/3 = **200 students**.\n\nThis is an estimate, not an exact count."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 9: Data Detective Island",
+      "icon": "📊",
+      "desc": "TEKS 8.11 Analyze Scatterplot Associations, Calculate Mean Absolute Deviation, and Evaluate Random Samples",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "A scatterplot shows that as outdoor temperature increases, hot chocolate sales generally decrease. What association is shown?",
+          "media": "🌡️📉",
+          "options": [
+            "Negative association",
+            "Positive association",
+            "No association",
+            "Constant values"
+          ],
+          "answer": 0,
+          "explain": "As x increases, y generally decreases. This is a negative association."
+        },
+        {
+          "type": "mc",
+          "prompt": "Find the mean absolute deviation of 2, 2, 4, 4.",
+          "media": "📊📏",
+          "options": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "answer": 1,
+          "explain": "The mean is 3. All four values are 1 unit from 3, so MAD = 1."
+        },
+        {
+          "type": "mc",
+          "prompt": "A scatterplot contains (1,1), (2,4), (3,9), and (4,16). Which pattern best describes the points?",
+          "media": "📍📈",
+          "options": [
+            "Negative linear",
+            "No association",
+            "Positive nonlinear",
+            "Constant"
+          ],
+          "answer": 2,
+          "explain": "The y-values are squares of x. They increase in a curved, nonlinear pattern."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which method gives the best simple random sample of students at a Houston middle school?",
+          "media": "🏫🎯",
+          "options": [
+            "Ask only soccer players",
+            "Ask only volunteers",
+            "Ask students entering one classroom",
+            "Randomly select names from the full student roster"
+          ],
+          "answer": 3,
+          "explain": "Randomly selecting names from the full roster gives every student an equal chance of selection."
+        },
+        {
+          "type": "tf",
+          "prompt": "A positive association means y generally increases when x increases.",
+          "media": "✅📈",
+          "answer": true,
+          "explain": "In a positive association, larger x-values are generally paired with larger y-values."
+        },
+        {
+          "type": "input",
+          "prompt": "Find the mean absolute deviation of 1, 3, 5, 7.",
+          "media": "✏️📊",
+          "answer": "2|two",
+          "explain": "The mean is 4. Absolute distances are 3, 1, 1, and 3. Their mean is 8/4 = 2."
+        },
+        {
+          "type": "order",
+          "prompt": "Order these data sets from smallest MAD to greatest MAD. Each set has mean 4.",
+          "media": "📊📏",
+          "items": [
+            "A: 4,4,4,4",
+            "B: 3,4,4,5",
+            "C: 2,4,4,6",
+            "D: 0,4,4,8"
+          ],
+          "explain": "The MAD values are 0, 0.5, 1, and 2."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each scatterplot pattern to its description.",
+          "media": "🔗📈",
+          "pairs": [
+            [
+              "Positive association",
+              "Upward trend"
+            ],
+            [
+              "Negative association",
+              "Downward trend"
+            ],
+            [
+              "No association",
+              "No clear pattern"
+            ],
+            [
+              "Nonlinear association",
+              "Curved pattern"
+            ]
+          ],
+          "explain": "Associations describe overall directions and shapes in paired numerical data."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 10: Money Master City",
+      "icon": "💰",
+      "desc": "TEKS 8.12 Simple and Compound Interest, Loans, Credit Cards, College Savings, Wealth Building, Budgets, and Payday Loan Risks",
+      "slides": [
+        {
+          "title": "Simple vs. Compound Interest!",
+          "media": "🏦💰📈",
+          "text": "**Simple interest** is calculated on the original principal.\n\n**I = Prt**.\n\n**Compound interest** can earn interest on earlier interest.\n\nWorked example:\nDeposit $1,000 at 5% annually for 2 years.\n\nSimple interest:\nI = 1000 × 0.05 × 2 = $100.\nFinal balance = **$1,100**.\n\nCompound interest annually:\nA = 1000(1.05)².\nFinal balance = **$1,102.50**.\n\nCompounding can help savings grow over time."
+        },
+        {
+          "title": "Loans and Credit Card Decisions!",
+          "media": "💳📋⚠️",
+          "text": "A **loan** is borrowed money that must be repaid.\n\n**Principal** is the amount borrowed.\n\n**Interest** is the cost of borrowing.\n\n**APR** helps describe annual borrowing costs.\n\nWorked example:\nBorrow $500 at 8% simple annual interest for 1 year.\n\nInterest = 500 × 0.08 = **$40**.\n\nTotal repayment = **$540**.\n\nCredit card balances can grow when interest is charged.\n\nMaking only minimum payments can increase total costs.\n\n**Payday loans** often have very high fees and short repayment periods."
+        },
+        {
+          "title": "Build Wealth and Save for College!",
+          "media": "🎓📒🌱",
+          "text": "**Budgeting** helps balance income, spending, saving, and debt.\n\nAn **emergency fund** can help pay unexpected costs.\n\nSaving early gives money more time to grow.\n\nInvestments may build wealth, but they also involve risk.\n\nDiversification spreads money across different investments.\n\nWorked example:\nA student wants to save $2,400 for college costs in 12 months.\n\nMonthly savings = 2400 ÷ 12.\n\nThe student must save **$200 per month**.\n\nScholarships, grants, and savings can help reduce future borrowing."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 10: Money Master City",
+      "icon": "🪙",
+      "desc": "TEKS 8.12 Compare Interest, Evaluate Borrowing, Plan College Savings, Build Budgets, and Identify High-Cost Loan Risks",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "You deposit $1,000 at 10% interest compounded annually. What is the balance after 2 years without deposits or withdrawals?",
+          "media": "🏦📈",
+          "options": [
+            "$1,210",
+            "$1,100",
+            "$1,200",
+            "$1,300"
+          ],
+          "answer": 0,
+          "explain": "A = 1000(1.10)² = $1,210. The second year earns interest on the first year's interest."
+        },
+        {
+          "type": "mc",
+          "prompt": "A Houston student borrows $500 at 8% simple annual interest for 1 year. How much interest is charged?",
+          "media": "💵📋",
+          "options": [
+            "$8",
+            "$40",
+            "$80",
+            "$540"
+          ],
+          "answer": 1,
+          "explain": "Simple interest = 500 × 0.08 × 1 = $40."
+        },
+        {
+          "type": "mc",
+          "prompt": "What is a possible consequence of paying only the minimum amount on a credit card each month?",
+          "media": "💳⚠️",
+          "options": [
+            "The debt always disappears immediately",
+            "Interest is always canceled",
+            "Paying off the debt can take longer and cost more",
+            "The purchase becomes free"
+          ],
+          "answer": 2,
+          "explain": "Smaller payments can leave balances unpaid longer, allowing interest costs to accumulate."
+        },
+        {
+          "type": "mc",
+          "prompt": "Why should borrowers be cautious about payday loans?",
+          "media": "⚠️🏦",
+          "options": [
+            "They are always interest-free",
+            "They never require repayment",
+            "They always improve savings",
+            "They often have very high fees and short repayment periods"
+          ],
+          "answer": 3,
+          "explain": "Payday loans can be expensive and difficult to repay, especially when repeated borrowing occurs."
+        },
+        {
+          "type": "tf",
+          "prompt": "Compound interest can include interest earned on previously earned interest.",
+          "media": "✅📈",
+          "answer": true,
+          "explain": "Compounding adds earned interest to the balance, allowing later interest calculations to include that interest."
+        },
+        {
+          "type": "input",
+          "prompt": "A Texas student wants to save $2,400 for college in 12 months. How many dollars should the student save each month?",
+          "media": "🎓✏️",
+          "answer": "200|$200|200.00",
+          "explain": "$2,400 ÷ 12 = $200 per month."
+        },
+        {
+          "type": "order",
+          "prompt": "Four loan plans each borrow $500. Order them from least total repayment to greatest total repayment.",
+          "media": "📊💳",
+          "items": [
+            "Plan A: repay $525",
+            "Plan B: repay $550",
+            "Plan C: repay $575",
+            "Plan D: repay $650"
+          ],
+          "explain": "For equal borrowed amounts, a smaller total repayment means a lower total borrowing cost."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each financial term to its meaning.",
+          "media": "🔗💰",
+          "pairs": [
+            [
+              "Principal",
+              "Amount borrowed"
+            ],
+            [
+              "Interest",
+              "Cost of borrowing"
+            ],
+            [
+              "Emergency fund",
+              "Money for surprises"
+            ],
+            [
+              "Scholarship",
+              "College funding award"
+            ]
+          ],
+          "explain": "Understanding borrowing, saving, and college funding helps people make informed financial decisions."
+        }
+      ]
+    },
+    {
+      "type": "boss",
+      "title": "FINAL BOSS: The Grade 8 Math Guardian",
+      "icon": "🐉",
+      "desc": "BOSS BATTLE!",
+      "name": "Apex the Friendly Math Dragon",
+      "emoji": "🐲",
+      "hp": 16,
+      "hearts": 3,
+      "timer": 30
+    }
+  ]
+}

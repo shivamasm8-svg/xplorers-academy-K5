@@ -1,0 +1,1127 @@
+{
+  "title": "Texas Math Quest: Kindergarten",
+  "subtitle": "8 Happy Math Worlds, 64 Fun Questions, and One Friendly Dragon! Let's Become Texas Math Heroes!",
+  "hero": "🦸",
+  "theme": {
+    "primary": "#16b8a6",
+    "accent": "#ffcc33"
+  },
+  "shuffle": true,
+  "pages": [
+    {
+      "type": "lesson",
+      "title": "World 1: Counting Castle",
+      "icon": "🏰",
+      "desc": "TEKS K.2 Counting Objects, Numbers to 20, and Number Words",
+      "slides": [
+        {
+          "title": "Welcome to Counting Castle!",
+          "media": "🏰🍎🍎🍎",
+          "text": "Let's count apples!\n\n🍎 🍎 🍎\n\n1, 2, 3!\n\nThere are **3 apples**.\n\nPoint to each apple as you count.\n\nCount each one only once!"
+        },
+        {
+          "title": "Count All the Way to 20!",
+          "media": "🐸🐸🐸🐸🐸",
+          "text": "We can count to **20**!\n\n1, 2, 3, 4, 5\n6, 7, 8, 9, 10\n11, 12, 13, 14, 15\n16, 17, 18, 19, 20\n\nNumbers tell us how many.\n\nLet's count together!"
+        },
+        {
+          "title": "Number Names!",
+          "media": "🔢⭐",
+          "text": "Numbers have names.\n\n**1 = one**\n**2 = two**\n**3 = three**\n**4 = four**\n**5 = five**\n\n**10 = ten**\n**15 = fifteen**\n**20 = twenty**\n\nSay the number names aloud!"
+        },
+        {
+          "title": "One More, One Less!",
+          "media": "🐻🐻🐻🐻",
+          "text": "One more means add 1.\n\n**4 + 1 = 5**\n\nOne less means take away 1.\n\n**4 - 1 = 3**\n\nAfter 9 comes 10.\nBefore 9 comes 8.\n\nYou are a Counting Hero!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 1: Counting Castle",
+      "icon": "🔢",
+      "desc": "TEKS K.2 Count objects, name numbers, and find one more or one less",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "How many apples do you see?",
+          "media": "🍎🍎🍎🍎🍎",
+          "options": [
+            "5",
+            "4",
+            "6",
+            "3"
+          ],
+          "answer": 0,
+          "explain": "Count the apples: 1, 2, 3, 4, 5!"
+        },
+        {
+          "type": "mc",
+          "prompt": "How many stars do you see?",
+          "media": "⭐⭐⭐⭐⭐⭐⭐",
+          "options": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "answer": 1,
+          "explain": "There are 7 stars. Count each star once!"
+        },
+        {
+          "type": "mc",
+          "prompt": "Which number means fourteen?",
+          "media": "🔢",
+          "options": [
+            "11",
+            "13",
+            "14",
+            "15"
+          ],
+          "answer": 2,
+          "explain": "Fourteen is written as 14."
+        },
+        {
+          "type": "mc",
+          "prompt": "What number comes just before 20?",
+          "media": "🚂",
+          "options": [
+            "18",
+            "17",
+            "16",
+            "19"
+          ],
+          "answer": 3,
+          "explain": "19 comes right before 20."
+        },
+        {
+          "type": "tf",
+          "prompt": "The number after 16 is 17.",
+          "media": "✅🔢",
+          "answer": true,
+          "explain": "Yes! Count 16, 17, 18."
+        },
+        {
+          "type": "input",
+          "prompt": "What is one more than 11?",
+          "media": "🐻➕",
+          "answer": "12|twelve",
+          "explain": "11 + 1 = 12."
+        },
+        {
+          "type": "order",
+          "prompt": "Put these numbers in counting order.",
+          "media": "🚂🔢",
+          "items": [
+            "3",
+            "8",
+            "12",
+            "19"
+          ],
+          "explain": "Count from the smallest number to the biggest: 3, 8, 12, 19."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each number word to its number.",
+          "media": "🔗⭐",
+          "pairs": [
+            [
+              "Six",
+              "6"
+            ],
+            [
+              "Nine",
+              "9"
+            ],
+            [
+              "Twelve",
+              "12"
+            ],
+            [
+              "Twenty",
+              "20"
+            ]
+          ],
+          "explain": "Each number has a matching number word."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 2: Number Safari",
+      "icon": "🦁",
+      "desc": "TEKS K.2 Comparing and Ordering Numbers from 0 to 20",
+      "slides": [
+        {
+          "title": "More or Less?",
+          "media": "🍎🍎🍎 🍌🍌",
+          "text": "Look at the fruit.\n\n3 apples.\n2 bananas.\n\nWhich has more?\n\n**3 is more than 2!**\n\n2 is less than 3.\n\nCount to compare!"
+        },
+        {
+          "title": "Same Amount!",
+          "media": "🐶🐶🐶 🐱🐱🐱",
+          "text": "Look at the animals.\n\n3 dogs.\n3 cats.\n\nBoth groups have **3**.\n\nThey are the **same amount**!\n\nWe can write:\n\n**3 = 3**"
+        },
+        {
+          "title": "Meet the Number Signs!",
+          "media": "🐊🔢",
+          "text": "We can compare numbers.\n\n**5 > 3**\n5 is greater than 3.\n\n**2 < 4**\n2 is less than 4.\n\n**6 = 6**\nBoth numbers are equal.\n\nThe big side of the sign faces the bigger number!"
+        },
+        {
+          "title": "Put Numbers in Order!",
+          "media": "🚂🐸",
+          "text": "Numbers have an order.\n\nFrom smallest to biggest:\n\n**2, 5, 8, 11**\n\nZero means none.\n\n**0** is less than 1.\n\nYou can use a number line to help!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 2: Number Safari",
+      "icon": "🐊",
+      "desc": "TEKS K.2 Compare groups and order numbers from 0 to 20",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "Which group has more?",
+          "media": "🐶🐶🐶🐶🐶 🐱🐱🐱",
+          "options": [
+            "Dogs",
+            "Cats",
+            "Same amount",
+            "Neither"
+          ],
+          "answer": 0,
+          "explain": "There are 5 dogs and 3 cats. Five is more than three."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which number is less than 12?",
+          "media": "🔢",
+          "options": [
+            "15",
+            "9",
+            "14",
+            "18"
+          ],
+          "answer": 1,
+          "explain": "9 is less than 12. It comes before 12."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which sign makes this true? 7 ___ 7",
+          "media": "⚖️",
+          "options": [
+            ">",
+            "<",
+            "=",
+            "+"
+          ],
+          "answer": 2,
+          "explain": "7 and 7 are equal. Use the equal sign."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which number is the greatest?",
+          "media": "🔢⭐",
+          "options": [
+            "11",
+            "14",
+            "16",
+            "19"
+          ],
+          "answer": 3,
+          "explain": "19 is the greatest number in the group."
+        },
+        {
+          "type": "tf",
+          "prompt": "4 is greater than 8.",
+          "media": "🐊",
+          "answer": false,
+          "explain": "4 is less than 8."
+        },
+        {
+          "type": "input",
+          "prompt": "Which number is smaller: 13 or 6?",
+          "media": "🔍",
+          "answer": "6|six",
+          "explain": "6 is smaller than 13."
+        },
+        {
+          "type": "order",
+          "prompt": "Put these numbers in order from least to greatest.",
+          "media": "📊",
+          "items": [
+            "0",
+            "4",
+            "9",
+            "15"
+          ],
+          "explain": "0 is the smallest. Then come 4, 9, and 15."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each pair to the correct comparison.",
+          "media": "🔗🐊",
+          "pairs": [
+            [
+              "2 and 5",
+              "2 < 5"
+            ],
+            [
+              "9 and 6",
+              "9 > 6"
+            ],
+            [
+              "7 and 7",
+              "7 = 7"
+            ],
+            [
+              "0 and 4",
+              "0 < 4"
+            ]
+          ],
+          "explain": "Count and compare both numbers."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 3: Number Builder Village",
+      "icon": "🏡",
+      "desc": "TEKS K.2 Composing and Decomposing Numbers to 10",
+      "slides": [
+        {
+          "title": "Build a Number!",
+          "media": "🧱🧱🧱🧱🧱",
+          "text": "Numbers can be made from parts.\n\nLook at **5** blocks.\n\n3 red blocks.\n2 blue blocks.\n\n**3 and 2 make 5!**\n\nWe can write:\n\n**3 + 2 = 5**"
+        },
+        {
+          "title": "Break a Number Apart!",
+          "media": "🍎🍎🍎🍎🍎🍎",
+          "text": "Let's break apart 6 apples.\n\nPut 4 apples in one group.\nPut 2 apples in another group.\n\n**6 = 4 + 2**\n\nWe can also make:\n\n**6 = 3 + 3**\n\nOne number can have many number partners!"
+        },
+        {
+          "title": "Number Friends of 10!",
+          "media": "🔟❤️",
+          "text": "Find pairs that make 10.\n\n**1 + 9 = 10**\n**2 + 8 = 10**\n**3 + 7 = 10**\n**4 + 6 = 10**\n**5 + 5 = 10**\n\nThese are number friends!\n\nLet's make 10 together!"
+        },
+        {
+          "title": "Number Bond Magic!",
+          "media": "🪄⭐",
+          "text": "A number bond shows a whole and its parts.\n\nWhole: **8**\n\nPart: **5**\nPart: **3**\n\n5 + 3 = 8.\n\nYou can use blocks or fingers.\n\nTry finding new ways to make 8!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 3: Number Builders",
+      "icon": "🧱",
+      "desc": "TEKS K.2 Make and break apart numbers up to 10",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "There are 4 red blocks and 2 blue blocks. How many blocks are there?",
+          "media": "🟥🟥🟥🟥 🟦🟦",
+          "options": [
+            "6",
+            "5",
+            "7",
+            "8"
+          ],
+          "answer": 0,
+          "explain": "4 and 2 make 6."
+        },
+        {
+          "type": "mc",
+          "prompt": "8 is made of 5 and what other number?",
+          "media": "🧱❓",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": 1,
+          "explain": "5 + 3 = 8."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which pair makes 10?",
+          "media": "🔟⭐",
+          "options": [
+            "4 and 4",
+            "7 and 1",
+            "6 and 4",
+            "5 and 2"
+          ],
+          "answer": 2,
+          "explain": "6 + 4 = 10."
+        },
+        {
+          "type": "mc",
+          "prompt": "9 is made of 7 and what number?",
+          "media": "🍎🍎🍎🍎🍎🍎🍎❓",
+          "options": [
+            "1",
+            "3",
+            "4",
+            "2"
+          ],
+          "answer": 3,
+          "explain": "7 + 2 = 9."
+        },
+        {
+          "type": "tf",
+          "prompt": "2 and 4 make 6.",
+          "media": "✅🧱",
+          "answer": true,
+          "explain": "Yes! 2 + 4 = 6."
+        },
+        {
+          "type": "input",
+          "prompt": "You have 10 blocks. 6 are red. The rest are blue. How many are blue?",
+          "media": "🟥🟥🟥🟥🟥🟥 🟦❓",
+          "answer": "4|four",
+          "explain": "6 and 4 make 10."
+        },
+        {
+          "type": "order",
+          "prompt": "Put these number pairs in order from smallest total to biggest total.",
+          "media": "📊🧱",
+          "items": [
+            "1 and 2",
+            "1 and 3",
+            "3 and 3",
+            "5 and 3"
+          ],
+          "explain": "The totals are 3, 4, 6, and 8."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each number bond to its missing part.",
+          "media": "🔗🔟",
+          "pairs": [
+            [
+              "5 = 2 + ?",
+              "3"
+            ],
+            [
+              "7 = 3 + ?",
+              "4"
+            ],
+            [
+              "8 = 3 + ?",
+              "5"
+            ],
+            [
+              "9 = 3 + ?",
+              "6"
+            ]
+          ],
+          "explain": "Find the part that joins with the first part to make the whole."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 4: Addition Garden",
+      "icon": "🌻",
+      "desc": "TEKS K.3 Addition and Subtraction Within 10",
+      "slides": [
+        {
+          "title": "Let's Add!",
+          "media": "🍓🍓🍓 🍓🍓",
+          "text": "Addition joins groups.\n\n3 berries and 2 berries.\n\n**3 + 2 = 5**\n\nThere are 5 berries!\n\nThe plus sign means add."
+        },
+        {
+          "title": "Let's Take Away!",
+          "media": "🐸🐸🐸🐸🐸",
+          "text": "There are 5 frogs.\n\n2 frogs hop away!\n\n**5 - 2 = 3**\n\n3 frogs are left.\n\nThe minus sign means take away."
+        },
+        {
+          "title": "Texas Flower Math!",
+          "media": "🌼🌼🌼🌼",
+          "text": "There are 4 bluebonnets.\n\n2 more flowers grow.\n\n**4 + 2 = 6**\n\nNow there are 6 flowers.\n\nDraw flowers to help you add!"
+        },
+        {
+          "title": "Math Story Heroes!",
+          "media": "🐶🐶🐶🐶🐶🐶",
+          "text": "6 puppies are playing.\n\n3 go home.\n\n**6 - 3 = 3**\n\n3 puppies are still playing.\n\nListen to the story.\n\nDo we add or take away?"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 4: Addition Garden",
+      "icon": "➕",
+      "desc": "TEKS K.3 Join, take away, and solve simple problems within 10",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "You have 3 apples. You get 2 more. How many apples do you have?",
+          "media": "🍎🍎🍎 ➕ 🍎🍎",
+          "options": [
+            "5",
+            "4",
+            "6",
+            "3"
+          ],
+          "answer": 0,
+          "explain": "3 + 2 = 5 apples."
+        },
+        {
+          "type": "mc",
+          "prompt": "There are 9 birds. 4 fly away. How many are left?",
+          "media": "🐦🐦🐦🐦🐦🐦🐦🐦🐦",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "answer": 1,
+          "explain": "9 - 4 = 5 birds."
+        },
+        {
+          "type": "mc",
+          "prompt": "What is 4 + 3?",
+          "media": "⭐⭐⭐⭐ ➕ ⭐⭐⭐",
+          "options": [
+            "6",
+            "8",
+            "7",
+            "9"
+          ],
+          "answer": 2,
+          "explain": "4 + 3 = 7."
+        },
+        {
+          "type": "mc",
+          "prompt": "You have 10 cookies. You eat 6. How many are left?",
+          "media": "🍪🍪🍪🍪🍪🍪🍪🍪🍪🍪",
+          "options": [
+            "5",
+            "3",
+            "6",
+            "4"
+          ],
+          "answer": 3,
+          "explain": "10 - 6 = 4 cookies."
+        },
+        {
+          "type": "tf",
+          "prompt": "2 + 5 = 8.",
+          "media": "✅❓",
+          "answer": false,
+          "explain": "2 + 5 = 7, not 8."
+        },
+        {
+          "type": "input",
+          "prompt": "What is 6 + 3?",
+          "media": "🧸🧸🧸🧸🧸🧸 ➕ 🧸🧸🧸",
+          "answer": "9|nine",
+          "explain": "6 + 3 = 9."
+        },
+        {
+          "type": "order",
+          "prompt": "Put these addition problems in order from smallest answer to biggest answer.",
+          "media": "📊➕",
+          "items": [
+            "1 + 1",
+            "2 + 2",
+            "3 + 3",
+            "4 + 4"
+          ],
+          "explain": "The answers are 2, 4, 6, and 8."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each math problem to its answer.",
+          "media": "🔗⭐",
+          "pairs": [
+            [
+              "5 + 1",
+              "6"
+            ],
+            [
+              "8 - 5",
+              "3"
+            ],
+            [
+              "7 - 3",
+              "4"
+            ],
+            [
+              "2 + 3",
+              "5"
+            ]
+          ],
+          "explain": "Add to join. Subtract to take away."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 5: Coin Treasure Cove",
+      "icon": "🏝️",
+      "desc": "TEKS K.4 Recognizing and Naming Coins",
+      "slides": [
+        {
+          "title": "Meet the Penny!",
+          "media": "🪙🪙🪙",
+          "text": "This coin is a **penny**.\n\nA penny is usually copper-colored.\n\nA penny is worth **1 cent**.\n\nSay it with me:\n\n**Penny!**"
+        },
+        {
+          "title": "Meet the Nickel!",
+          "media": "🪙✋",
+          "text": "This coin is a **nickel**.\n\nA nickel is silver-colored.\n\nIt is worth **5 cents**.\n\nSay it with me:\n\n**Nickel!**"
+        },
+        {
+          "title": "Meet the Dime!",
+          "media": "🪙🔟",
+          "text": "This coin is a **dime**.\n\nA dime is small and silver-colored.\n\nIt is worth **10 cents**.\n\nSay it with me:\n\n**Dime!**"
+        },
+        {
+          "title": "Meet the Quarter!",
+          "media": "🪙⭐",
+          "text": "This coin is a **quarter**.\n\nA quarter is silver-colored.\n\nIt is bigger than a dime.\n\nNow you know the coin names!\n\nPenny.\nNickel.\nDime.\nQuarter.\n\nYou are a Coin Hero!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 5: Coin Treasure Hunt",
+      "icon": "🪙",
+      "desc": "TEKS K.4 Recognize pennies, nickels, dimes, and quarters",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "Which coin is usually copper-colored?",
+          "media": "🪙🟤",
+          "options": [
+            "Penny",
+            "Nickel",
+            "Dime",
+            "Quarter"
+          ],
+          "answer": 0,
+          "explain": "A penny is usually copper-colored."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which coin is worth 5 cents?",
+          "media": "🪙✋",
+          "options": [
+            "Penny",
+            "Nickel",
+            "Dime",
+            "Quarter"
+          ],
+          "answer": 1,
+          "explain": "A nickel is worth 5 cents."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which coin is small, silver-colored, and worth 10 cents?",
+          "media": "🪙🔟",
+          "options": [
+            "Penny",
+            "Nickel",
+            "Dime",
+            "Quarter"
+          ],
+          "answer": 2,
+          "explain": "A dime is worth 10 cents."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which coin is silver-colored and bigger than a dime?",
+          "media": "🪙🔍",
+          "options": [
+            "Penny",
+            "Dime",
+            "Nickel",
+            "Quarter"
+          ],
+          "answer": 3,
+          "explain": "A quarter is bigger than a dime."
+        },
+        {
+          "type": "tf",
+          "prompt": "A dime is a name for a coin.",
+          "media": "✅🪙",
+          "answer": true,
+          "explain": "Yes! A dime is one kind of coin."
+        },
+        {
+          "type": "input",
+          "prompt": "You have 3 pennies and 2 nickels. How many coins do you have in all?",
+          "media": "🪙🪙🪙 ➕ 🪙🪙",
+          "answer": "5|five",
+          "explain": "3 + 2 = 5 coins."
+        },
+        {
+          "type": "order",
+          "prompt": "Put these groups in order from fewest coins to most coins.",
+          "media": "📊🪙",
+          "items": [
+            "1 penny",
+            "2 nickels",
+            "3 dimes",
+            "4 quarters"
+          ],
+          "explain": "The groups have 1, 2, 3, and 4 coins."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each coin to its clue.",
+          "media": "🔗💰",
+          "pairs": [
+            [
+              "Penny",
+              "Copper-colored coin"
+            ],
+            [
+              "Nickel",
+              "5-cent coin"
+            ],
+            [
+              "Dime",
+              "10-cent coin"
+            ],
+            [
+              "Quarter",
+              "Biggest of these coins"
+            ]
+          ],
+          "explain": "Coins have different names, colors, sizes, and values."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 6: Shape Safari",
+      "icon": "🦁",
+      "desc": "TEKS K.6 Two-Dimensional and Three-Dimensional Shapes",
+      "slides": [
+        {
+          "title": "Meet the Circle and Triangle!",
+          "media": "🔴🔺",
+          "text": "A **circle** is round.\n\nIt has no straight sides.\n\nA **triangle** has 3 straight sides.\n\nIt has 3 corners.\n\nFind these shapes around you!"
+        },
+        {
+          "title": "Squares and Rectangles!",
+          "media": "🟦▭",
+          "text": "A **square** has 4 equal sides.\n\nIt has 4 corners.\n\nA **rectangle** has 4 sides.\n\nIt also has 4 corners.\n\nBoth have square corners!"
+        },
+        {
+          "title": "Meet the Solid Shapes!",
+          "media": "⚽🎲",
+          "text": "A **sphere** is like a ball.\n\nA **cube** is like a number die.\n\nA sphere is round.\n\nA cube has flat square faces.\n\nSome shapes roll.\nSome shapes stack!"
+        },
+        {
+          "title": "Cone and Cylinder!",
+          "media": "🍦🥫",
+          "text": "A **cone** has a pointed tip.\n\nAn ice cream cone is an example.\n\nA **cylinder** has 2 flat round faces.\n\nA soup can is an example.\n\nLook for shapes at home!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 6: Shape Explorer",
+      "icon": "🔷",
+      "desc": "TEKS K.6 Identify and describe flat and solid shapes",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "Which flat shape has no straight sides?",
+          "media": "🔴🔺🟦",
+          "options": [
+            "Circle",
+            "Triangle",
+            "Square",
+            "Rectangle"
+          ],
+          "answer": 0,
+          "explain": "A circle is round. It has no straight sides."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which solid shape looks like a number die?",
+          "media": "🎲",
+          "options": [
+            "Sphere",
+            "Cube",
+            "Cone",
+            "Cylinder"
+          ],
+          "answer": 1,
+          "explain": "A number die is shaped like a cube."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which flat shape has 4 equal sides and 4 corners?",
+          "media": "🟦",
+          "options": [
+            "Triangle",
+            "Circle",
+            "Square",
+            "Sphere"
+          ],
+          "answer": 2,
+          "explain": "A square has 4 equal sides and 4 corners."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which solid shape looks like an ice cream cone?",
+          "media": "🍦",
+          "options": [
+            "Cube",
+            "Sphere",
+            "Cylinder",
+            "Cone"
+          ],
+          "answer": 3,
+          "explain": "An ice cream cone has a round base and a pointed tip."
+        },
+        {
+          "type": "tf",
+          "prompt": "A cylinder has 2 flat round faces.",
+          "media": "🥫✅",
+          "answer": true,
+          "explain": "A cylinder has a flat round face at each end."
+        },
+        {
+          "type": "input",
+          "prompt": "How many corners does a triangle have?",
+          "media": "🔺",
+          "answer": "3|three",
+          "explain": "A triangle has 3 corners."
+        },
+        {
+          "type": "order",
+          "prompt": "Put these shapes in order from fewest corners to most corners.",
+          "media": "📊🔷",
+          "items": [
+            "Circle",
+            "Triangle",
+            "Square",
+            "Cube"
+          ],
+          "explain": "A circle has 0 corners. A triangle has 3, a square has 4, and a cube has 8."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each shape to something shaped like it.",
+          "media": "🔗🎲",
+          "pairs": [
+            [
+              "Sphere",
+              "Ball"
+            ],
+            [
+              "Cube",
+              "Number die"
+            ],
+            [
+              "Cylinder",
+              "Soup can"
+            ],
+            [
+              "Cone",
+              "Party hat"
+            ]
+          ],
+          "explain": "We can find solid shapes in everyday objects."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 7: Measurement Mountain",
+      "icon": "⛰️",
+      "desc": "TEKS K.7 Comparing Length, Height, Weight, and Capacity",
+      "slides": [
+        {
+          "title": "Longer or Shorter?",
+          "media": "📏✏️",
+          "text": "We can compare lengths!\n\nA ruler is longer than a short crayon.\n\nA crayon is shorter than a ruler.\n\nUse the words:\n\n**Longer**\n**Shorter**\n\nLine up the ends to compare!"
+        },
+        {
+          "title": "Taller or Shorter?",
+          "media": "🌳🌱",
+          "text": "Look at a tall tree.\n\nNow look at a small plant.\n\nThe tree is **taller**.\n\nThe plant is **shorter**.\n\nWe can compare heights!"
+        },
+        {
+          "title": "Heavier or Lighter?",
+          "media": "🪨🍃",
+          "text": "A rock can be heavy.\n\nA leaf is light.\n\nUse the words:\n\n**Heavier**\n**Lighter**\n\nA balance scale helps us compare weight!"
+        },
+        {
+          "title": "Holds More or Less?",
+          "media": "🥤🪣",
+          "text": "A big bucket holds lots of water.\n\nA small cup holds less.\n\nThe bucket holds **more**.\n\nThe cup holds **less**.\n\nWe can compare how much containers hold!\n\nThis is called capacity."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 7: Measurement Mission",
+      "icon": "📏",
+      "desc": "TEKS K.7 Compare length, height, weight, and capacity",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "A red ribbon is 8 equal blocks long. A blue ribbon is 5 of the same blocks long. Which is longer?",
+          "media": "🎀📏",
+          "options": [
+            "Red ribbon",
+            "Blue ribbon",
+            "Same length",
+            "Neither"
+          ],
+          "answer": 0,
+          "explain": "8 blocks is longer than 5 blocks."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which is usually heavier?",
+          "media": "🪨🍃",
+          "options": [
+            "A dry leaf",
+            "A large rock",
+            "A feather",
+            "A small piece of paper"
+          ],
+          "answer": 1,
+          "explain": "A large rock is heavier than these light objects."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which container usually holds more water?",
+          "media": "🥤🪣",
+          "options": [
+            "A tiny cup",
+            "A small spoon",
+            "A big bucket",
+            "A bottle cap"
+          ],
+          "answer": 2,
+          "explain": "A big bucket holds more water."
+        },
+        {
+          "type": "mc",
+          "prompt": "A tall tree is 9 blocks high. A small plant is 3 of the same blocks high. Which is shorter?",
+          "media": "🌳🌱",
+          "options": [
+            "The tree",
+            "Both are the same",
+            "Neither",
+            "The plant"
+          ],
+          "answer": 3,
+          "explain": "3 blocks is shorter than 9 blocks."
+        },
+        {
+          "type": "tf",
+          "prompt": "When measuring with blocks, you should leave gaps between the blocks.",
+          "media": "📏❓",
+          "answer": false,
+          "explain": "Put the blocks together with no gaps."
+        },
+        {
+          "type": "input",
+          "prompt": "A pencil is 9 blocks long. An eraser is 4 of the same blocks long. How many blocks longer is the pencil?",
+          "media": "✏️📏",
+          "answer": "5|five",
+          "explain": "9 - 4 = 5 blocks."
+        },
+        {
+          "type": "order",
+          "prompt": "Put these ribbons in order from shortest to longest.",
+          "media": "📊🎀",
+          "items": [
+            "2 blocks long",
+            "4 blocks long",
+            "6 blocks long",
+            "9 blocks long"
+          ],
+          "explain": "The lengths go from 2 to 4 to 6 to 9 blocks."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each measurement word to its meaning.",
+          "media": "🔗📏",
+          "pairs": [
+            [
+              "Longer",
+              "More length"
+            ],
+            [
+              "Shorter",
+              "Less length"
+            ],
+            [
+              "Heavier",
+              "More weight"
+            ],
+            [
+              "Holds more",
+              "Greater capacity"
+            ]
+          ],
+          "explain": "We can compare objects by length, weight, and how much they hold."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 8: Data and Money Town",
+      "icon": "🏙️",
+      "desc": "TEKS K.8 and K.9 Sorting, Picture Graphs, Earning, Needs, Wants, and Saving",
+      "slides": [
+        {
+          "title": "Let's Sort!",
+          "media": "🍎🍎🍌🍌🍌",
+          "text": "Sorting means making groups.\n\nPut apples together.\nPut bananas together.\n\nApples: **2**\nBananas: **3**\n\nWhich group has more?\n\nBananas!"
+        },
+        {
+          "title": "Picture Graph Fun!",
+          "media": "⭐🍎🍌",
+          "text": "A picture graph shows data.\n\nEach star means 1 vote.\n\nApples: ⭐⭐⭐\nBananas: ⭐⭐\n\nApples have 3 votes.\nBananas have 2 votes.\n\nApples have **1 more vote**!"
+        },
+        {
+          "title": "How Do People Earn Money?",
+          "media": "👩‍🌾💵",
+          "text": "People can earn money by working.\n\nA farmer grows food.\n\nA teacher helps children learn.\n\nMoney can buy things.\n\nFood and water are **needs**.\n\nAn extra toy is a **want**."
+        },
+        {
+          "title": "Save Your Treasure!",
+          "media": "🐷💰❤️",
+          "text": "Saving means keeping money for later.\n\nYou have **5 dollars**.\n\nSpend 2 dollars.\nSave 3 dollars.\n\n**2 + 3 = 5**\n\nYou can save for something special!\n\nYou can also share to help others."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 8: Data and Money Heroes",
+      "icon": "💰",
+      "desc": "TEKS K.8 and K.9 Sort and read data, identify needs and wants, and understand earning and saving",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "A picture graph shows cats: 4 and dogs: 3. Which has more votes?",
+          "media": "🐱🐱🐱🐱 🐶🐶🐶",
+          "options": [
+            "Cats",
+            "Dogs",
+            "Same amount",
+            "Neither"
+          ],
+          "answer": 0,
+          "explain": "4 is more than 3. Cats have more votes."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which is a need?",
+          "media": "💧🧸",
+          "options": [
+            "An extra toy",
+            "Clean water",
+            "A video game",
+            "A sticker"
+          ],
+          "answer": 1,
+          "explain": "We need clean water to live."
+        },
+        {
+          "type": "mc",
+          "prompt": "A picture graph shows 5 stars. Each star means 1 vote. How many votes are there?",
+          "media": "⭐⭐⭐⭐⭐",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": 2,
+          "explain": "Count the stars. There are 5 votes."
+        },
+        {
+          "type": "mc",
+          "prompt": "You earn 8 dollars. You spend 3 dollars. How many dollars are left?",
+          "media": "💵🐷",
+          "options": [
+            "4",
+            "6",
+            "3",
+            "5"
+          ],
+          "answer": 3,
+          "explain": "8 - 3 = 5 dollars."
+        },
+        {
+          "type": "tf",
+          "prompt": "Saving means keeping money for later.",
+          "media": "🐷✅",
+          "answer": true,
+          "explain": "Yes! We save money to use later."
+        },
+        {
+          "type": "input",
+          "prompt": "A class sorts pet pictures. Dogs: 3. Cats: 2. How many pet pictures are there in all?",
+          "media": "🐶🐶🐶 🐱🐱",
+          "answer": "5|five",
+          "explain": "3 + 2 = 5 pet pictures."
+        },
+        {
+          "type": "order",
+          "prompt": "A picture graph shows green: 1 vote, yellow: 2 votes, red: 3 votes, and blue: 4 votes. Put the colors in order from fewest votes to most votes.",
+          "media": "📊🎨",
+          "items": [
+            "Green",
+            "Yellow",
+            "Red",
+            "Blue"
+          ],
+          "explain": "The vote counts are 1, 2, 3, and 4."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each money word to its meaning.",
+          "media": "🔗💵",
+          "pairs": [
+            [
+              "Earn",
+              "Get money from work"
+            ],
+            [
+              "Spend",
+              "Use money to buy"
+            ],
+            [
+              "Save",
+              "Keep money for later"
+            ],
+            [
+              "Need",
+              "Important for living"
+            ]
+          ],
+          "explain": "We can earn money, spend money, save money, and buy things we need."
+        }
+      ]
+    },
+    {
+      "type": "boss",
+      "title": "FINAL BOSS: Sprout's Texas Math Party",
+      "icon": "🐉",
+      "desc": "BOSS BATTLE!",
+      "name": "Sprout the Friendly Math Dragon",
+      "emoji": "🐲",
+      "hp": 6,
+      "hearts": 3,
+      "timer": 45
+    }
+  ]
+}

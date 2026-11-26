@@ -1,0 +1,1403 @@
+{
+  "title": "Texas Math Quest: Grade 5",
+  "subtitle": "10 Epic Math Worlds, 80 Challenges, and One Legendary Final Boss! Master the Texas Grade 5 TEKS!",
+  "hero": "🦸",
+  "theme": {
+    "primary": "#0b5394",
+    "accent": "#ffb300"
+  },
+  "shuffle": true,
+  "pages": [
+    {
+      "type": "lesson",
+      "title": "World 1: Decimal Kingdom",
+      "icon": "🏰",
+      "desc": "TEKS 5.2A-C Decimal Place Value, Expanded Notation, Comparing, Ordering, and Rounding",
+      "slides": [
+        {
+          "title": "Welcome to Decimal Kingdom!",
+          "media": "🏰",
+          "text": "Decimals can show parts as small as **one-thousandth**!\n\nLook at **7.384**:\n7 = 7 ones\n3 = 3 tenths\n8 = 8 hundredths\n4 = 4 thousandths\n\n**Expanded form:**\n7 + 0.3 + 0.08 + 0.004\n\nEach place to the right is **one-tenth** the value of the place before it.\n\nRemember: 0.001 = 1/1,000."
+        },
+        {
+          "title": "Decimal Treasure Models",
+          "media": "💎",
+          "text": "Decimals can be shown with fractions and models.\n\n**0.5 = 5/10**\n**0.05 = 5/100**\n**0.005 = 5/1,000**\n\nImagine a cube made from 1,000 tiny equal cubes.\n\nIf 237 tiny cubes are shaded, the shaded amount is **0.237**.\n\nYou can also write 0.237 as:\n0.2 + 0.03 + 0.007\n\nThe same amount can have many representations!"
+        },
+        {
+          "title": "Compare the Decimal Dragons!",
+          "media": "🐉",
+          "text": "Compare decimals by lining up place values.\n\nExample:\n**4.506 and 4.560**\n\nThe ones and tenths match.\nCompare hundredths:\n0 hundredths < 6 hundredths.\n\nSo **4.506 < 4.560**.\n\nAdding zeros to the end does not change the value.\n\n**0.7 = 0.700**\n\nUse >, <, or = and order numbers from least to greatest."
+        },
+        {
+          "title": "Rounding Mountain",
+          "media": "⛰️",
+          "text": "Round decimals to tenths or hundredths.\n\n**6.784 rounded to the nearest tenth = 6.8**.\n\nLook at the hundredths digit, 8, so round up.\n\n**6.784 rounded to the nearest hundredth = 6.78**.\n\nLook at the thousandths digit, 4, so keep the hundredths digit.\n\nRule: 5 or more, round up. Less than 5, keep the digit.\n\nUse number lines to check which number is closer!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 1: Decimal Castle",
+      "icon": "🔢",
+      "desc": "TEKS 5.2A-C Represent, compare, order, and round decimals through thousandths",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "Which expanded notation represents 8.409?",
+          "media": "💎",
+          "options": [
+            "8 + 0.4 + 0.009",
+            "8 + 0.04 + 0.009",
+            "8 + 0.4 + 0.09",
+            "8 + 0.04 + 0.9"
+          ],
+          "answer": 0,
+          "explain": "8.409 has 8 ones, 4 tenths, 0 hundredths, and 9 thousandths."
+        },
+        {
+          "type": "mc",
+          "prompt": "Round 12.768 to the nearest hundredth.",
+          "media": "⛰️",
+          "options": [
+            "12.76",
+            "12.77",
+            "12.8",
+            "13.00"
+          ],
+          "answer": 1,
+          "explain": "The thousandths digit is 8, so the hundredths digit rounds from 6 to 7."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which decimal is greatest?",
+          "media": "⚖️",
+          "options": [
+            "0.609",
+            "0.69",
+            "0.709",
+            "0.699"
+          ],
+          "answer": 2,
+          "explain": "0.709 has 7 tenths. All the other numbers have 6 tenths."
+        },
+        {
+          "type": "mc",
+          "prompt": "A Houston weather station records 0.375 inches of rain. What is the value of the digit 5?",
+          "media": "🌧️",
+          "options": [
+            "5 tenths",
+            "5 hundredths",
+            "5 ones",
+            "5 thousandths"
+          ],
+          "answer": 3,
+          "explain": "The digit 5 is in the thousandths place. Its value is 0.005."
+        },
+        {
+          "type": "tf",
+          "prompt": "The decimals 3.50 and 3.500 are equal.",
+          "media": "✅",
+          "answer": true,
+          "explain": "Zeros added to the right end of a decimal do not change its value."
+        },
+        {
+          "type": "input",
+          "prompt": "A number line from 0.400 to 0.410 is divided into 10 equal intervals. What decimal is at the sixth mark after 0.400?",
+          "media": "📏",
+          "answer": "0.406|.406",
+          "explain": "Each interval represents 0.001. Six intervals after 0.400 gives 0.406."
+        },
+        {
+          "type": "order",
+          "prompt": "Put these decimals in order from least to greatest.",
+          "media": "📊",
+          "items": [
+            "2.056",
+            "2.065",
+            "2.506",
+            "2.560"
+          ],
+          "explain": "Compare tenths, hundredths, and thousandths from left to right."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each decimal to its fractional value.",
+          "media": "🔗",
+          "pairs": [
+            [
+              "0.007",
+              "7/1,000"
+            ],
+            [
+              "0.07",
+              "7/100"
+            ],
+            [
+              "0.7",
+              "7/10"
+            ],
+            [
+              "0.375",
+              "375/1,000"
+            ]
+          ],
+          "explain": "The last decimal place tells whether the denominator is 10, 100, or 1,000."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 2: Multiplication Volcano",
+      "icon": "🌋",
+      "desc": "TEKS 5.3A-C Whole-Number Multiplication, Division, Algorithms, and Estimation",
+      "slides": [
+        {
+          "title": "The Multiplication Mission!",
+          "media": "✖️",
+          "text": "Grade 5 heroes multiply **3-digit numbers by 2-digit numbers**.\n\nExample:\n**246 × 32**\n\nBreak 32 into 30 + 2.\n\n246 × 30 = 7,380\n246 × 2 = 492\n\nAdd the partial products:\n7,380 + 492 = **7,872**.\n\nThe standard algorithm is another way to find the same product!"
+        },
+        {
+          "title": "Division Dragon Training",
+          "media": "🐉",
+          "text": "Divide numbers with up to four digits by a two-digit divisor.\n\nExample:\n**1,248 ÷ 24 = 52**\n\nThink:\n24 × 50 = 1,200\n24 × 2 = 48\n\n1,200 + 48 = 1,248.\n\nSo the quotient is **52**.\n\nUse partial quotients or the standard division algorithm.\n\nCheck by multiplying the quotient by the divisor!"
+        },
+        {
+          "title": "Remainder Rescue!",
+          "media": "🧩",
+          "text": "Some division problems have remainders.\n\nExample:\n**1,257 ÷ 25 = 50 R7**\n\n25 × 50 = 1,250\n1,257 - 1,250 = 7\n\nThe remainder must be smaller than the divisor.\n\nIf 1,257 people need buses holding 25 passengers each, they need **51 buses**.\n\nAlways read the story to decide what the remainder means!"
+        },
+        {
+          "title": "Estimation Superpower",
+          "media": "🎯",
+          "text": "Estimate before calculating to check whether your answer makes sense.\n\n**298 × 41** is about:\n300 × 40 = **12,000**.\n\nExact answer:\n298 × 41 = 12,218.\n\nThe estimate is close!\n\nFor division, use compatible numbers.\n\n**3,986 ÷ 19** is about:\n4,000 ÷ 20 = **200**.\n\nEstimation helps catch calculation mistakes."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 2: Operation Arena",
+      "icon": "⚔️",
+      "desc": "TEKS 5.3A-C Multiply three-digit by two-digit numbers, divide by two-digit divisors, and estimate",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "A Texas warehouse packs 126 boxes with 34 items in each box. How many items are packed altogether?",
+          "media": "📦",
+          "options": [
+            "4,284",
+            "4,184",
+            "3,284",
+            "4,624"
+          ],
+          "answer": 0,
+          "explain": "126 × 34 = 126 × 30 + 126 × 4 = 3,780 + 504 = 4,284."
+        },
+        {
+          "type": "mc",
+          "prompt": "A Houston school orders 2,736 pencils. Each classroom receives 24 pencils. How many classrooms can receive pencils?",
+          "media": "✏️",
+          "options": [
+            "104",
+            "114",
+            "124",
+            "134"
+          ],
+          "answer": 1,
+          "explain": "2,736 ÷ 24 = 114 because 114 × 24 = 2,736."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which is the best estimate for 398 × 21?",
+          "media": "🎯",
+          "options": [
+            "800",
+            "4,000",
+            "8,000",
+            "80,000"
+          ],
+          "answer": 2,
+          "explain": "Round 398 to 400 and 21 to 20. Then 400 × 20 = 8,000."
+        },
+        {
+          "type": "mc",
+          "prompt": "A camp has 1,045 students. Each bus holds 32 students. What is the minimum number of buses needed?",
+          "media": "🚌",
+          "options": [
+            "31",
+            "32",
+            "34",
+            "33"
+          ],
+          "answer": 3,
+          "explain": "1,045 ÷ 32 = 32 R21. The remaining 21 students need one additional bus, making 33 buses."
+        },
+        {
+          "type": "tf",
+          "prompt": "The remainder in a whole-number division problem must be smaller than the divisor.",
+          "media": "✅",
+          "answer": true,
+          "explain": "If the remainder were equal to or greater than the divisor, another full group could be made."
+        },
+        {
+          "type": "input",
+          "prompt": "Calculate 384 × 26.",
+          "media": "✖️",
+          "answer": "9984|9,984",
+          "explain": "384 × 20 = 7,680 and 384 × 6 = 2,304. Their sum is 9,984."
+        },
+        {
+          "type": "order",
+          "prompt": "Order these expressions from smallest product to greatest product.",
+          "media": "📈",
+          "items": [
+            "125 × 12",
+            "120 × 15",
+            "150 × 14",
+            "125 × 20"
+          ],
+          "explain": "The products are 1,500, 1,800, 2,100, and 2,500."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each division problem to its quotient.",
+          "media": "🎯",
+          "pairs": [
+            [
+              "1,440 ÷ 24",
+              "60"
+            ],
+            [
+              "2,304 ÷ 32",
+              "72"
+            ],
+            [
+              "3,600 ÷ 45",
+              "80"
+            ],
+            [
+              "4,095 ÷ 45",
+              "91"
+            ]
+          ],
+          "explain": "Check each quotient by multiplying it by the divisor."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 3: Decimal Operations Ocean",
+      "icon": "🌊",
+      "desc": "TEKS 5.3D-G and 5.3K Decimal Addition, Subtraction, Multiplication, and Division",
+      "slides": [
+        {
+          "title": "Decimal Addition and Subtraction",
+          "media": "➕",
+          "text": "When adding or subtracting decimals, **line up the decimal points**!\n\nExample:\n**24.75 + 16.48 = 41.23**\n\nSubtraction:\n**50.00 - 18.65 = 31.35**\n\nAdd zeros if they help you align place values.\n\nAlways check your answer using estimation.\n\nFor money problems, remember that 100 cents make one dollar."
+        },
+        {
+          "title": "Multiply Decimal Treasures!",
+          "media": "💎",
+          "text": "Use place value and whole-number multiplication to multiply decimals.\n\nExample:\n**2.4 × 1.5**\n\n24 × 15 = 360.\n\nBoth factors have one decimal place, so the product has two decimal places.\n\nAnswer: **3.60 = 3.6**.\n\nThink of an area model with 2.4 units along one side and 1.5 along the other.\n\nA model helps explain why the product is 3.6 square units."
+        },
+        {
+          "title": "Divide the Decimal Treasure!",
+          "media": "➗",
+          "text": "You can divide decimals by whole-number divisors with up to two digits.\n\nExample:\n**18.72 ÷ 6 = 3.12**\n\nThink of sharing $18.72 equally among 6 people.\n\nEach receives **$3.12**.\n\nAnother example:\n**45.60 ÷ 12 = 3.80**.\n\nCheck by multiplication:\n12 × 3.80 = 45.60.\n\nUse place-value models or the standard algorithm!"
+        },
+        {
+          "title": "Decimal Detective Strategies",
+          "media": "🕵️",
+          "text": "Before solving, estimate!\n\n**4.9 × 2.1** is about:\n5 × 2 = **10**.\n\nExact product:\n4.9 × 2.1 = **10.29**.\n\nThe answer is reasonable.\n\nFor multi-step problems, follow the story carefully.\n\nExample:\nThree items cost $2.75 each.\nTotal cost = 3 × $2.75 = **$8.25**.\n\nDecimal Hero Tip: Check the decimal place and make sure the answer is sensible!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 3: Decimal Treasure Dive",
+      "icon": "💎",
+      "desc": "TEKS 5.3D-G and 5.3K Represent and solve operations with decimals to hundredths",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "An H-E-B shopper buys items costing $18.75 and $26.48. What is the total?",
+          "media": "🛒",
+          "options": [
+            "$45.23",
+            "$44.23",
+            "$45.13",
+            "$46.23"
+          ],
+          "answer": 0,
+          "explain": "18.75 + 26.48 = 45.23."
+        },
+        {
+          "type": "mc",
+          "prompt": "What is the product of 3.6 × 2.5?",
+          "media": "✖️",
+          "options": [
+            "8.0",
+            "9.0",
+            "90.0",
+            "0.90"
+          ],
+          "answer": 1,
+          "explain": "36 × 25 = 900. Place two decimal digits in the product to get 9.00."
+        },
+        {
+          "type": "mc",
+          "prompt": "A Texas bakery shares 96.48 kilograms of flour equally among 12 containers. How many kilograms go into each container?",
+          "media": "🥖",
+          "options": [
+            "8.40",
+            "8.14",
+            "8.04",
+            "80.40"
+          ],
+          "answer": 2,
+          "explain": "96.48 ÷ 12 = 8.04 kilograms because 8.04 × 12 = 96.48."
+        },
+        {
+          "type": "mc",
+          "prompt": "A rectangular model is 1.2 units long and 0.4 units wide. What is its area?",
+          "media": "📐",
+          "options": [
+            "4.8 square units",
+            "1.6 square units",
+            "0.16 square units",
+            "0.48 square units"
+          ],
+          "answer": 3,
+          "explain": "Area = 1.2 × 0.4 = 0.48 square units."
+        },
+        {
+          "type": "tf",
+          "prompt": "The product of 0.8 × 0.5 equals 0.40.",
+          "media": "✅",
+          "answer": true,
+          "explain": "8 tenths multiplied by 5 tenths gives 40 hundredths, or 0.40."
+        },
+        {
+          "type": "input",
+          "prompt": "A tank contains 75.60 liters of water. The water is divided equally into 9 containers. How many liters are in each container?",
+          "media": "💧",
+          "answer": "8.4|8.40",
+          "explain": "75.60 ÷ 9 = 8.40 liters."
+        },
+        {
+          "type": "order",
+          "prompt": "Put these decimal expressions in order from smallest result to greatest result.",
+          "media": "📊",
+          "items": [
+            "0.8 × 0.5",
+            "1.2 - 0.5",
+            "0.6 + 0.3",
+            "0.5 × 2.0"
+          ],
+          "explain": "The results are 0.40, 0.70, 0.90, and 1.00."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each decimal calculation to its answer.",
+          "media": "🔗",
+          "pairs": [
+            [
+              "4.25 + 1.35",
+              "5.60"
+            ],
+            [
+              "7.80 - 2.45",
+              "5.35"
+            ],
+            [
+              "1.5 × 0.4",
+              "0.60"
+            ],
+            [
+              "18.24 ÷ 6",
+              "3.04"
+            ]
+          ],
+          "explain": "Use place value for decimal operations and verify results with inverse operations."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 4: Fraction Heroes Fortress",
+      "icon": "🏯",
+      "desc": "TEKS 5.3H-L Unlike-Denominator Fractions, Fraction Multiplication, and Unit-Fraction Division",
+      "slides": [
+        {
+          "title": "Add Fractions with Different Denominators",
+          "media": "➕",
+          "text": "Fractions need equal-size parts before you can add them.\n\nExample:\n**1/3 + 1/4**\n\nFind a common denominator of 12.\n\n1/3 = 4/12\n1/4 = 3/12\n\n4/12 + 3/12 = **7/12**.\n\nYou can use fraction strips or area models to see why this works.\n\nNever add the denominators!"
+        },
+        {
+          "title": "Subtract Fraction Treasure!",
+          "media": "➖",
+          "text": "Use equivalent fractions to subtract unlike denominators.\n\nExample:\n**5/6 - 1/4**\n\nChange to twelfths:\n5/6 = 10/12\n1/4 = 3/12\n\n10/12 - 3/12 = **7/12**.\n\nFor mixed numbers, you may need to regroup a whole into fractional parts.\n\nAlways check that your answer is less than the starting amount."
+        },
+        {
+          "title": "Multiply Whole Numbers and Fractions",
+          "media": "✖️",
+          "text": "Multiplication can represent repeated copies of a fraction.\n\n**3 × 2/5** means three groups of 2/5.\n\n2/5 + 2/5 + 2/5 = **6/5**.\n\n6/5 = **1 1/5**.\n\nYou can draw three identical fraction bars, each with 2 fifths shaded.\n\nCount all the shaded fifths.\n\nAnother example:\n4 × 1/3 = **4/3 = 1 1/3**."
+        },
+        {
+          "title": "Fraction Division Magic",
+          "media": "🪄",
+          "text": "Divide a whole number by a unit fraction.\n\n**3 ÷ 1/4 = 12**.\n\nThere are 12 fourth-size pieces in 3 wholes.\n\nNow divide a unit fraction by a whole number.\n\n**1/2 ÷ 3 = 1/6**.\n\nImagine sharing half a pizza equally among 3 people. Each gets 1/6 of the whole pizza.\n\nUse drawings or area models to show the equal groups.\n\nFraction Hero Tip: Ask whether you are counting pieces or sharing a piece!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 4: Fraction Champions",
+      "icon": "🛡️",
+      "desc": "TEKS 5.3H-L Add and subtract unlike fractions, multiply fractions by whole numbers, and divide unit fractions",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "A Texas baker uses 1/3 cup of sugar and then 1/6 cup more. How much sugar is used altogether?",
+          "media": "🧁",
+          "options": [
+            "1/2 cup",
+            "2/9 cup",
+            "2/6 cup",
+            "1/9 cup"
+          ],
+          "answer": 0,
+          "explain": "1/3 = 2/6. Then 2/6 + 1/6 = 3/6 = 1/2 cup."
+        },
+        {
+          "type": "mc",
+          "prompt": "What is 7/8 - 1/4?",
+          "media": "➖",
+          "options": [
+            "6/4",
+            "5/8",
+            "6/8",
+            "3/8"
+          ],
+          "answer": 1,
+          "explain": "1/4 = 2/8. Then 7/8 - 2/8 = 5/8."
+        },
+        {
+          "type": "mc",
+          "prompt": "Four students each walk 2/3 mile. What is the total distance they walk combined?",
+          "media": "🥾",
+          "options": [
+            "6/3 miles",
+            "4/3 miles",
+            "2 2/3 miles",
+            "3 1/3 miles"
+          ],
+          "answer": 2,
+          "explain": "4 × 2/3 = 8/3 = 2 2/3 miles."
+        },
+        {
+          "type": "mc",
+          "prompt": "How many one-fourth-size pieces are there in 5 wholes?",
+          "media": "🍕",
+          "options": [
+            "9",
+            "10",
+            "15",
+            "20"
+          ],
+          "answer": 3,
+          "explain": "Each whole contains 4 fourths. Five wholes contain 5 × 4 = 20 fourths."
+        },
+        {
+          "type": "tf",
+          "prompt": "One-third of a whole divided equally among 2 people gives each person one-sixth of the original whole.",
+          "media": "✅",
+          "answer": true,
+          "explain": "1/3 ÷ 2 = 1/6. Each person gets half of one-third."
+        },
+        {
+          "type": "input",
+          "prompt": "Calculate 3/4 + 2/3. Give your answer as an improper fraction.",
+          "media": "✏️",
+          "answer": "17/12",
+          "explain": "3/4 = 9/12 and 2/3 = 8/12. Their sum is 17/12."
+        },
+        {
+          "type": "order",
+          "prompt": "Order these fractions from least to greatest.",
+          "media": "📊",
+          "items": [
+            "1/6",
+            "1/4",
+            "2/5",
+            "1/2"
+          ],
+          "explain": "Their values increase from about 0.167 to 0.25, 0.40, and 0.50."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each fraction operation to its result.",
+          "media": "🔗",
+          "pairs": [
+            [
+              "1/2 + 1/3",
+              "5/6"
+            ],
+            [
+              "3/4 - 1/2",
+              "1/4"
+            ],
+            [
+              "3 × 1/5",
+              "3/5"
+            ],
+            [
+              "1/3 ÷ 2",
+              "1/6"
+            ]
+          ],
+          "explain": "Use common denominators for adding and subtracting, repeated groups for multiplication, and equal sharing for division."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 5: Algebra Galaxy",
+      "icon": "🚀",
+      "desc": "TEKS 5.4A-F Prime and Composite Numbers, Expressions, Equations, and Numerical Patterns",
+      "slides": [
+        {
+          "title": "Prime Number Planet",
+          "media": "🪐",
+          "text": "A **prime number** has exactly two positive factors: 1 and itself.\n\nExamples: 2, 3, 5, 7, 11, 13.\n\nA **composite number** has more than two positive factors.\n\nExamples: 4, 6, 8, 9, 12, 15.\n\n**1 is neither prime nor composite!**\n\nTry factor pairs:\n12 = 1 × 12 = 2 × 6 = 3 × 4.\n\nSo 12 is composite.\n\nThe number 2 is the only even prime number."
+        },
+        {
+          "title": "Order of Operations Mission",
+          "media": "🧠",
+          "text": "The order of operations keeps calculations organized.\n\n1. Solve inside parentheses and brackets.\n2. Multiply and divide from left to right.\n3. Add and subtract from left to right.\n\nExample:\n**24 - [3 × (4 + 2)]**\n\nFirst: 4 + 2 = 6.\nThen: 3 × 6 = 18.\nFinally: 24 - 18 = **6**.\n\nGrouping symbols tell you what to do first!"
+        },
+        {
+          "title": "Equation and Expression Builders",
+          "media": "✏️",
+          "text": "A letter can represent an unknown number.\n\n**3 × n + 5 = 26**\n\nSubtract 5: 3 × n = 21.\nDivide by 3: **n = 7**.\n\nA numerical expression has no equal sign.\n\nExample: **4 × (12 + 8)**.\n\nYou can write an expression from words without calculating its value.\n\n'Three times the sum of 9 and 5' becomes:\n**3 × (9 + 5)**."
+        },
+        {
+          "title": "Pattern Galaxy",
+          "media": "🤖",
+          "text": "Number patterns may be additive or multiplicative.\n\n**Additive pattern:** y = x + 4\nInput 1 → Output 5\nInput 2 → Output 6\nInput 3 → Output 7\n\n**Multiplicative pattern:** y = 4 × x\nInput 1 → Output 4\nInput 2 → Output 8\nInput 3 → Output 12\n\nMake a table and graph each pair as a point.\n\nAn additive rule adds a fixed number. A multiplicative rule multiplies by a fixed number."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 5: Algebra Robot Lab",
+      "icon": "🤖",
+      "desc": "TEKS 5.4A-F Identify factors, simplify grouped expressions, solve equations, and generate patterns",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "Which number is prime?",
+          "media": "🔢",
+          "options": [
+            "29",
+            "21",
+            "35",
+            "39"
+          ],
+          "answer": 0,
+          "explain": "29 has exactly two positive factors: 1 and 29."
+        },
+        {
+          "type": "mc",
+          "prompt": "Simplify 48 - [4 × (3 + 5)].",
+          "media": "🧠",
+          "options": [
+            "16",
+            "24",
+            "32",
+            "40"
+          ],
+          "answer": 0,
+          "explain": "3 + 5 = 8. Then 4 × 8 = 32. Finally 48 - 32 = 16."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which expression represents 'five times the difference of 18 and 6' without evaluating it?",
+          "media": "✏️",
+          "options": [
+            "5 + (18 - 6)",
+            "(5 × 18) - 6",
+            "5 × (18 - 6)",
+            "(18 + 6) × 5"
+          ],
+          "answer": 2,
+          "explain": "First find the difference 18 - 6, then multiply that difference by 5."
+        },
+        {
+          "type": "mc",
+          "prompt": "Solve 4 × n + 7 = 43. What is n?",
+          "media": "❓",
+          "options": [
+            "7",
+            "8",
+            "10",
+            "9"
+          ],
+          "answer": 3,
+          "explain": "43 - 7 = 36. Then 36 ÷ 4 = 9."
+        },
+        {
+          "type": "tf",
+          "prompt": "The number 1 is a prime number because it has one factor.",
+          "media": "✅",
+          "answer": false,
+          "explain": "Prime numbers must have exactly two positive factors. The number 1 has only one factor, so it is neither prime nor composite."
+        },
+        {
+          "type": "input",
+          "prompt": "A machine follows y = 6 × x. What is y when x = 7?",
+          "media": "🤖",
+          "answer": "42",
+          "explain": "Substitute x = 7. Then y = 6 × 7 = 42."
+        },
+        {
+          "type": "order",
+          "prompt": "Order these numerical expressions from smallest result to greatest result.",
+          "media": "📈",
+          "items": [
+            "3 + 4 × 2",
+            "(3 + 4) × 2",
+            "5 × (2 + 1)",
+            "30 - (2 × 5)"
+          ],
+          "explain": "The results are 11, 14, 15, and 20."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each number pattern to its rule.",
+          "media": "🔗",
+          "pairs": [
+            [
+              "3, 6, 9, 12",
+              "Add 3"
+            ],
+            [
+              "4, 8, 12, 16",
+              "Add 4"
+            ],
+            [
+              "2, 4, 8, 16",
+              "Multiply by 2"
+            ],
+            [
+              "3, 9, 27, 81",
+              "Multiply by 3"
+            ]
+          ],
+          "explain": "Additive patterns use a constant increase. Multiplicative patterns use a constant factor."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 6: Volume Fortress",
+      "icon": "🏯",
+      "desc": "TEKS 5.4G-H and 5.6A-B Unit Cubes, Volume Formulas, Perimeter, and Area",
+      "slides": [
+        {
+          "title": "Discover Cubic Units!",
+          "media": "🧊",
+          "text": "Volume measures the space inside a 3D solid.\n\nA **unit cube** is a cube measuring 1 unit on every edge.\n\nIt has a volume of **1 cubic unit**.\n\nImagine filling a rectangular box with unit cubes.\n\nThe cubes must fit with no gaps or overlaps.\n\nIf 24 unit cubes fit inside a box, its volume is **24 cubic units**.\n\nVolume is different from area and perimeter!"
+        },
+        {
+          "title": "Build Volume with Layers",
+          "media": "🧱",
+          "text": "A rectangular prism can be built from equal layers of cubes.\n\nImagine each layer has 4 rows of 3 cubes.\n\nOne layer contains:\n4 × 3 = **12 cubes**.\n\nIf there are 5 layers:\n12 × 5 = **60 cubes**.\n\nThe volume is **60 cubic units**.\n\nThink of volume as the number of cubes in one layer times the number of layers."
+        },
+        {
+          "title": "Volume Formula Power!",
+          "media": "📦",
+          "text": "For a rectangular prism:\n\n**V = l × w × h**\n\nOr:\n**V = B × h**\n\nB means the area of the base.\n\nExample:\nLength = 8 cm\nWidth = 3 cm\nHeight = 4 cm\n\nV = 8 × 3 × 4\nV = **96 cubic centimeters**.\n\nFor a cube with side s:\n**V = s × s × s**."
+        },
+        {
+          "title": "Area, Perimeter, and Volume",
+          "media": "📐",
+          "text": "These measurements answer different questions.\n\n**Perimeter:** Distance around a flat shape.\nRectangle: P = 2l + 2w\n\n**Area:** Space inside a flat shape.\nRectangle: A = l × w\n\n**Volume:** Space inside a solid.\nRectangular prism: V = l × w × h\n\nExample: A 6-by-4 rectangle has perimeter 20 units and area 24 square units.\n\nA prism with that base and height 3 units has volume **72 cubic units**."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 6: Cube Builder Battle",
+      "icon": "🧱",
+      "desc": "TEKS 5.4G-H and 5.6A-B Find volume using unit cubes, layers, and formulas; distinguish area and perimeter",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "A rectangular storage box is 8 cm long, 5 cm wide, and 4 cm high. What is its volume?",
+          "media": "📦",
+          "options": [
+            "160 cubic centimeters",
+            "136 cubic centimeters",
+            "80 cubic centimeters",
+            "17 cubic centimeters"
+          ],
+          "answer": 0,
+          "explain": "V = 8 × 5 × 4 = 160 cubic centimeters."
+        },
+        {
+          "type": "mc",
+          "prompt": "A rectangular prism has a base area of 24 square inches and a height of 7 inches. What is its volume?",
+          "media": "🧊",
+          "options": [
+            "31 cubic inches",
+            "168 cubic inches",
+            "144 cubic inches",
+            "172 cubic inches"
+          ],
+          "answer": 1,
+          "explain": "V = B × h = 24 × 7 = 168 cubic inches."
+        },
+        {
+          "type": "mc",
+          "prompt": "A cube has sides measuring 5 meters each. What is its volume?",
+          "media": "🎲",
+          "options": [
+            "25 cubic meters",
+            "75 cubic meters",
+            "125 cubic meters",
+            "150 cubic meters"
+          ],
+          "answer": 2,
+          "explain": "V = 5 × 5 × 5 = 125 cubic meters."
+        },
+        {
+          "type": "mc",
+          "prompt": "A prism contains 6 layers with 18 unit cubes in each layer. What is the total volume?",
+          "media": "🧱",
+          "options": [
+            "24 cubic units",
+            "96 cubic units",
+            "118 cubic units",
+            "108 cubic units"
+          ],
+          "answer": 3,
+          "explain": "6 × 18 = 108 unit cubes, so the volume is 108 cubic units."
+        },
+        {
+          "type": "tf",
+          "prompt": "A rectangular prism with base area 20 square units and height 3 units has volume 60 cubic units.",
+          "media": "✅",
+          "answer": true,
+          "explain": "V = B × h = 20 × 3 = 60 cubic units."
+        },
+        {
+          "type": "input",
+          "prompt": "A rectangular prism has volume 240 cubic centimeters, length 10 cm, and width 6 cm. What is its height in centimeters?",
+          "media": "📏",
+          "answer": "4|4 cm",
+          "explain": "10 × 6 = 60 square centimeters. Then 240 ÷ 60 = 4 cm."
+        },
+        {
+          "type": "order",
+          "prompt": "Order these rectangular prisms from smallest volume to greatest volume.",
+          "media": "📊",
+          "items": [
+            "2 × 3 × 4",
+            "3 × 3 × 3",
+            "2 × 4 × 4",
+            "3 × 4 × 3"
+          ],
+          "explain": "The volumes are 24, 27, 32, and 36 cubic units."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each measurement to its correct formula.",
+          "media": "🔗",
+          "pairs": [
+            [
+              "Rectangle area",
+              "l × w"
+            ],
+            [
+              "Rectangle perimeter",
+              "2l + 2w"
+            ],
+            [
+              "Prism volume",
+              "l × w × h"
+            ],
+            [
+              "Cube volume",
+              "s × s × s"
+            ]
+          ],
+          "explain": "Area uses square units, perimeter uses length units, and volume uses cubic units."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 7: Geometry Hierarchy City",
+      "icon": "🏙️",
+      "desc": "TEKS 5.5 Classify Two-Dimensional Figures Using Sets, Subsets, and Attributes",
+      "slides": [
+        {
+          "title": "Welcome to Shape City!",
+          "media": "🔷",
+          "text": "Geometric figures can belong to different groups.\n\nA **polygon** is a closed flat shape with straight sides.\n\nTriangles have 3 sides.\nQuadrilaterals have 4 sides.\nPentagons have 5 sides.\n\nA group can contain smaller groups called **subsets**.\n\nEvery rectangle is a quadrilateral, but not every quadrilateral is a rectangle.\n\nUse shape properties to build a classification chart!"
+        },
+        {
+          "title": "Quadrilateral Family Tree",
+          "media": "🧩",
+          "text": "Start with all quadrilaterals.\n\n**Parallelograms** have two pairs of parallel opposite sides.\n\n**Rectangles** are parallelograms with four right angles.\n\n**Rhombuses** are parallelograms with four equal sides.\n\n**Squares** have four equal sides and four right angles.\n\nTherefore:\nEvery square is a rectangle.\nEvery square is a rhombus.\nEvery square is a parallelogram.\n\nA square belongs to several shape groups!"
+        },
+        {
+          "title": "Triangle Family Tree",
+          "media": "🔺",
+          "text": "Classify triangles by their sides.\n\n**Scalene:** No equal sides.\n**Isosceles:** At least two equal sides.\n**Equilateral:** All three sides equal.\n\nEvery equilateral triangle is also isosceles because it has at least two equal sides.\n\nClassify triangles by angles, too.\n\n**Acute:** All angles less than 90 degrees.\n**Right:** One 90-degree angle.\n**Obtuse:** One angle greater than 90 degrees."
+        },
+        {
+          "title": "The Geometry Sorting Challenge",
+          "media": "🗂️",
+          "text": "A **hierarchy** shows how larger groups contain smaller groups.\n\nExample:\nPolygons → Quadrilaterals → Parallelograms → Rectangles → Squares\n\nAnother path:\nPolygons → Quadrilaterals → Parallelograms → Rhombuses → Squares\n\nA Venn diagram can show that squares belong to both rectangles and rhombuses.\n\nLook for shared properties.\n\nGeometry Hero Tip: Classify by the sides and angles, not by how a shape is turned!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 7: Shape Family Challenge",
+      "icon": "📐",
+      "desc": "TEKS 5.5 Classify triangles and quadrilaterals using hierarchies, attributes, and subsets",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "Which statement is always true?",
+          "media": "🔷",
+          "options": [
+            "Every square is a rectangle",
+            "Every rectangle is a square",
+            "Every rhombus has four right angles",
+            "Every quadrilateral is a parallelogram"
+          ],
+          "answer": 0,
+          "explain": "A square has four right angles, so it meets the definition of a rectangle."
+        },
+        {
+          "type": "mc",
+          "prompt": "A quadrilateral has two pairs of parallel sides but no right angles. Which group must it belong to?",
+          "media": "📐",
+          "options": [
+            "Rectangles",
+            "Parallelograms",
+            "Squares",
+            "Right triangles"
+          ],
+          "answer": 1,
+          "explain": "A parallelogram must have two pairs of parallel opposite sides."
+        },
+        {
+          "type": "mc",
+          "prompt": "A triangle has side lengths of 7 cm, 7 cm, and 10 cm. What type of triangle is it based on its sides?",
+          "media": "🔺",
+          "options": [
+            "Scalene",
+            "Equilateral",
+            "Isosceles",
+            "Not a triangle"
+          ],
+          "answer": 2,
+          "explain": "Two sides are equal, so the triangle is isosceles."
+        },
+        {
+          "type": "mc",
+          "prompt": "A quadrilateral has four equal sides and four right angles. Which two more specific groups does it belong to?",
+          "media": "🧩",
+          "options": [
+            "Triangles and rhombuses",
+            "Pentagons and rectangles",
+            "Trapezoids and circles",
+            "Rectangles and rhombuses"
+          ],
+          "answer": 3,
+          "explain": "The shape is a square. Squares are both rectangles and rhombuses."
+        },
+        {
+          "type": "tf",
+          "prompt": "An equilateral triangle can also be classified as an isosceles triangle when isosceles means at least two equal sides.",
+          "media": "✅",
+          "answer": true,
+          "explain": "An equilateral triangle has three equal sides, so it also has at least two equal sides."
+        },
+        {
+          "type": "input",
+          "prompt": "How many pairs of parallel opposite sides does a parallelogram have?",
+          "media": "📏",
+          "answer": "2|two",
+          "explain": "A parallelogram has two pairs of parallel opposite sides."
+        },
+        {
+          "type": "order",
+          "prompt": "Order these shape groups from broadest group to most specific subset.",
+          "media": "📊",
+          "items": [
+            "Polygons",
+            "Quadrilaterals",
+            "Parallelograms",
+            "Rectangles"
+          ],
+          "explain": "Every rectangle is a parallelogram, every parallelogram is a quadrilateral, and every quadrilateral is a polygon."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each shape group to its defining property.",
+          "media": "🔗",
+          "pairs": [
+            [
+              "Scalene triangle",
+              "No equal sides"
+            ],
+            [
+              "Equilateral triangle",
+              "Three equal sides"
+            ],
+            [
+              "Rectangle",
+              "Four right angles"
+            ],
+            [
+              "Rhombus",
+              "Four equal sides"
+            ]
+          ],
+          "explain": "Shapes are grouped by shared side lengths, angles, and parallel sides."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 8: Coordinate Quest",
+      "icon": "🗺️",
+      "desc": "TEKS 5.7 and 5.8 Measurement Conversions, Coordinate Planes, Ordered Pairs, and Graphing Patterns",
+      "slides": [
+        {
+          "title": "Measurement Conversion Trail",
+          "media": "📏",
+          "text": "Convert measurements within the same system.\n\nCustomary length:\n12 inches = 1 foot\n3 feet = 1 yard\n5,280 feet = 1 mile\n\nMetric length:\n100 centimeters = 1 meter\n1,000 meters = 1 kilometer\n\nExample:\n3.5 meters = **350 centimeters**.\n\nMultiply when changing larger units into smaller units.\nDivide when changing smaller units into larger units."
+        },
+        {
+          "title": "More Measurement Magic",
+          "media": "⚖️",
+          "text": "Customary capacity:\n2 cups = 1 pint\n2 pints = 1 quart\n4 quarts = 1 gallon\n\nCustomary weight:\n16 ounces = 1 pound\n\nMetric mass:\n1,000 grams = 1 kilogram\n\nMetric liquid volume:\n1,000 milliliters = 1 liter\n\nExample:\n2.5 liters = **2,500 milliliters**.\n\nUse the correct conversion relationship!"
+        },
+        {
+          "title": "Explore the Coordinate Plane",
+          "media": "🗺️",
+          "text": "A coordinate plane has two perpendicular number lines.\n\nThe horizontal line is the **x-axis**.\nThe vertical line is the **y-axis**.\n\nThey meet at the **origin (0, 0)**.\n\nAn ordered pair looks like **(x, y)**.\n\nThe first number tells how far to move right.\nThe second tells how far to move up.\n\nTo graph **(4, 3)**:\nStart at the origin, move right 4, then up 3."
+        },
+        {
+          "title": "Graph the Number Machine!",
+          "media": "🤖",
+          "text": "Use input-output tables to make coordinate points.\n\nRule: **y = 2 × x + 1**\n\nInput 1 → Output 3 → (1, 3)\nInput 2 → Output 5 → (2, 5)\nInput 3 → Output 7 → (3, 7)\nInput 4 → Output 9 → (4, 9)\n\nPlot these points in the first quadrant.\n\nThe first quadrant contains points with positive x- and y-coordinates.\n\nCoordinate Hero Tip: Always move along x first, then y!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 8: Coordinate Explorer",
+      "icon": "🧭",
+      "desc": "TEKS 5.7 and 5.8 Convert measurements, locate coordinates, and graph mathematical patterns",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "A Texas hiking trail is 3.4 kilometers long. How many meters is that?",
+          "media": "🥾",
+          "options": [
+            "3,400 meters",
+            "340 meters",
+            "34,000 meters",
+            "34 meters"
+          ],
+          "answer": 0,
+          "explain": "1 kilometer = 1,000 meters. Multiply 3.4 by 1,000 to get 3,400 meters."
+        },
+        {
+          "type": "mc",
+          "prompt": "On a coordinate plane, which point is 5 units right and 3 units up from the origin?",
+          "media": "🗺️",
+          "options": [
+            "(3, 5)",
+            "(5, 3)",
+            "(5, 0)",
+            "(0, 3)"
+          ],
+          "answer": 1,
+          "explain": "Move 5 units along the x-axis, then 3 units along the y-axis. The point is (5, 3)."
+        },
+        {
+          "type": "mc",
+          "prompt": "A water container holds 2.75 liters. How many milliliters does it hold?",
+          "media": "💧",
+          "options": [
+            "275",
+            "27,500",
+            "2,750",
+            "2,075"
+          ],
+          "answer": 2,
+          "explain": "2.75 × 1,000 = 2,750 milliliters."
+        },
+        {
+          "type": "mc",
+          "prompt": "A coordinate point follows the rule y = 3 × x. If x = 4, what point should be graphed?",
+          "media": "📍",
+          "options": [
+            "(3, 4)",
+            "(4, 7)",
+            "(12, 4)",
+            "(4, 12)"
+          ],
+          "answer": 3,
+          "explain": "When x = 4, y = 3 × 4 = 12. The point is (4, 12)."
+        },
+        {
+          "type": "tf",
+          "prompt": "The x-axis and y-axis are perpendicular and meet at the origin (0, 0).",
+          "media": "✅",
+          "answer": true,
+          "explain": "The two axes meet at right angles at (0, 0)."
+        },
+        {
+          "type": "input",
+          "prompt": "A Texas rancher has 5 yards of rope. How many feet of rope is that?",
+          "media": "📏",
+          "answer": "15|15 feet",
+          "explain": "5 yards × 3 feet per yard = 15 feet."
+        },
+        {
+          "type": "order",
+          "prompt": "Put these points in order from smallest x-coordinate to greatest x-coordinate.",
+          "media": "📊",
+          "items": [
+            "(1, 8)",
+            "(3, 6)",
+            "(5, 4)",
+            "(7, 2)"
+          ],
+          "explain": "The x-coordinates are 1, 3, 5, and 7."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each measurement to its equivalent.",
+          "media": "🔗",
+          "pairs": [
+            [
+              "3.5 meters",
+              "350 centimeters"
+            ],
+            [
+              "2.5 kilograms",
+              "2,500 grams"
+            ],
+            [
+              "4 yards",
+              "12 feet"
+            ],
+            [
+              "3 gallons",
+              "12 quarts"
+            ]
+          ],
+          "explain": "Use the appropriate customary or metric conversion factor for each measurement."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 9: Data Detective Island",
+      "icon": "🏝️",
+      "desc": "TEKS 5.9A-C Frequency Tables, Dot Plots, Stem-and-Leaf Plots, Scatterplots, and Data Problems",
+      "slides": [
+        {
+          "title": "Organize the Data!",
+          "media": "📊",
+          "text": "Data helps us find patterns and answer questions.\n\nA **frequency table** shows how often each value occurs.\n\nExample: Favorite Texas animals.\n\nArmadillo: 8 votes\nRoadrunner: 5 votes\nLonghorn: 7 votes\nBat: 4 votes\n\nTotal votes:\n8 + 5 + 7 + 4 = **24**.\n\nUse a bar graph to show categories.\n\nCategorical data names groups, while numerical data uses numbers or measurements."
+        },
+        {
+          "title": "Dot Plot Detectives",
+          "media": "🔵",
+          "text": "A **dot plot** uses dots above number values.\n\nExample: Distance walked.\n\n1/4 mile: 2 dots\n1/2 mile: 4 dots\n3/4 mile: 3 dots\n1 mile: 1 dot\n\nEvery dot represents one measurement.\n\nThe most common value is called the **mode**.\n\nIn this example, the mode is **1/2 mile**.\n\nDot plots can display whole numbers, fractions, or decimals."
+        },
+        {
+          "title": "Stem-and-Leaf Mystery",
+          "media": "🍃",
+          "text": "A **stem-and-leaf plot** organizes numerical data.\n\nData: 2.1, 2.3, 3.2, 3.4, 3.7\n\nStem | Leaves\n2 | 1 3\n3 | 2 4 7\n\nKey: **2 | 1 = 2.1**.\n\nFor this plot, the stem shows the whole-number part and the leaf shows tenths.\n\nStem-and-leaf plots keep each original data value.\n\nRead the key before interpreting the plot!"
+        },
+        {
+          "title": "Scatterplot Secret Mission",
+          "media": "🔎",
+          "text": "A **scatterplot** shows paired data as points.\n\nImagine a graph showing hours practiced and basketball shots made.\n\nData pairs:\n(1, 4)\n(2, 7)\n(3, 9)\n(4, 12)\n\nThe x-axis shows practice hours.\nThe y-axis shows shots made.\n\nAs practice time increases, the shots made also increase in this data.\n\nThis is a **positive association**.\n\nScatterplots can help show relationships, but a relationship does not always prove cause and effect."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 9: Data Detective",
+      "icon": "📈",
+      "desc": "TEKS 5.9A-C Organize and interpret categorical, numerical, fractional, decimal, and paired data",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "A Texas wildlife survey records armadillos: 12, deer: 9, rabbits: 15, and coyotes: 6. How many animals were counted altogether?",
+          "media": "🦌",
+          "options": [
+            "42",
+            "40",
+            "36",
+            "48"
+          ],
+          "answer": 0,
+          "explain": "12 + 9 + 15 + 6 = 42 animals."
+        },
+        {
+          "type": "mc",
+          "prompt": "A dot plot shows running distances: 1/4 mile has 3 dots, 1/2 mile has 5 dots, and 3/4 mile has 2 dots. What is the mode?",
+          "media": "🥾",
+          "options": [
+            "1/4 mile",
+            "1/2 mile",
+            "3/4 mile",
+            "1 mile"
+          ],
+          "answer": 1,
+          "explain": "1/2 mile occurs five times, more than any other value."
+        },
+        {
+          "type": "mc",
+          "prompt": "A stem-and-leaf plot shows 2 | 4 7 and 3 | 1 6. The key says 2 | 4 = 2.4. What is the greatest value?",
+          "media": "🍃",
+          "options": [
+            "2.7",
+            "3.1",
+            "3.6",
+            "3.7"
+          ],
+          "answer": 2,
+          "explain": "The values are 2.4, 2.7, 3.1, and 3.6. The greatest is 3.6."
+        },
+        {
+          "type": "mc",
+          "prompt": "A scatterplot shows the pairs (1, 5), (2, 8), (3, 11), and (4, 14). What pattern do the y-values follow?",
+          "media": "📍",
+          "options": [
+            "Decrease by 3",
+            "Stay the same",
+            "Increase by 2",
+            "Increase by 3"
+          ],
+          "answer": 3,
+          "explain": "The y-values are 5, 8, 11, and 14. Each value increases by 3."
+        },
+        {
+          "type": "tf",
+          "prompt": "A scatterplot can show a relationship between two numerical measurements.",
+          "media": "✅",
+          "answer": true,
+          "explain": "A scatterplot uses ordered pairs to show how two numerical quantities are related."
+        },
+        {
+          "type": "input",
+          "prompt": "A dot plot shows reading times of 0.5 hour for 3 students, 0.75 hour for 4 students, and 1 hour for 2 students. How many students read for at least 0.75 hour?",
+          "media": "📚",
+          "answer": "6|6 students",
+          "explain": "Four students read for 0.75 hour and two read for 1 hour. 4 + 2 = 6."
+        },
+        {
+          "type": "order",
+          "prompt": "Order these decimal measurements from least to greatest.",
+          "media": "📊",
+          "items": [
+            "1.25 meters",
+            "1.50 meters",
+            "1.75 meters",
+            "2.00 meters"
+          ],
+          "explain": "Compare the ones, tenths, and hundredths digits."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each data display to its description.",
+          "media": "🔗",
+          "pairs": [
+            [
+              "Frequency table",
+              "Counts categories"
+            ],
+            [
+              "Dot plot",
+              "Stacks dots over values"
+            ],
+            [
+              "Stem-and-leaf plot",
+              "Splits numbers into stems and leaves"
+            ],
+            [
+              "Scatterplot",
+              "Shows paired data"
+            ]
+          ],
+          "explain": "Choose the data display that best represents the type of information being studied."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "title": "World 10: Money Master City",
+      "icon": "💰",
+      "desc": "TEKS 5.10A-F Taxes, Gross and Net Income, Payment Methods, Financial Records, and Budgeting",
+      "slides": [
+        {
+          "title": "Taxes and Public Services",
+          "media": "🏛️",
+          "text": "Taxes help governments pay for public services.\n\n**Income tax:** Tax on taxable income.\n\n**Payroll tax:** Taxes taken from wages for programs such as Social Security and Medicare.\n\n**Sales tax:** Added to many purchases.\n\n**Property tax:** Based on the value of taxable property.\n\nIn Texas, sales and property taxes help fund government services.\n\nTexas has no state individual income tax, but federal income taxes may still apply.\n\nTaxes help support schools, roads, and other services."
+        },
+        {
+          "title": "Gross vs. Net Income",
+          "media": "💵",
+          "text": "**Gross income** is money earned before taxes and deductions.\n\n**Net income** is the money remaining after taxes and deductions.\n\nExample:\nGross pay = $800\nTaxes and deductions = $120\n\nNet pay = $800 - $120\n\n**Net pay = $680**.\n\nThe net amount is often called take-home pay.\n\nUse net income when planning how much money is available to spend or save."
+        },
+        {
+          "title": "Choose Your Payment Method",
+          "media": "💳",
+          "text": "There are different ways to pay.\n\n**Cash:** Physical bills and coins. Easy to understand, but can be lost.\n\n**Debit card:** Usually takes money directly from a bank account.\n\n**Credit card:** Borrows money that must be repaid; interest may apply.\n\n**Check:** Written instruction to pay from an account.\n\n**Electronic payment:** Transfers money digitally.\n\nCompare convenience, safety, fees, and repayment responsibility before choosing!"
+        },
+        {
+          "title": "Build a Balanced Budget!",
+          "media": "📒",
+          "text": "A **budget** is a plan for income, spending, and saving.\n\nExample monthly budget:\nNet income: $1,000\nHousing: $400\nFood: $250\nTransportation: $150\nSavings: $150\nOther spending: $50\n\nTotal = **$1,000**.\n\nThe budget is balanced!\n\nKeep financial records such as receipts and account statements.\n\nIf expenses exceed income, reduce optional spending, change the plan, or find ways to increase income."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Challenge 10: Financial Hero Academy",
+      "icon": "🪙",
+      "desc": "TEKS 5.10A-F Identify taxes, calculate net income, compare payment methods, manage records, and balance budgets",
+      "questions": [
+        {
+          "type": "mc",
+          "prompt": "Which tax is commonly added to the price of taxable items purchased at a Texas store?",
+          "media": "🛒",
+          "options": [
+            "Sales tax",
+            "Property tax",
+            "Payroll tax",
+            "Income tax"
+          ],
+          "answer": 0,
+          "explain": "Sales tax is charged on many taxable purchases. Property tax is based on taxable property value."
+        },
+        {
+          "type": "mc",
+          "prompt": "A worker earns $1,200 in gross pay. Taxes and other deductions total $225. What is the net pay?",
+          "media": "💵",
+          "options": [
+            "$1,425",
+            "$975",
+            "$1,025",
+            "$925"
+          ],
+          "answer": 1,
+          "explain": "Net pay = gross pay - deductions = $1,200 - $225 = $975."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which payment method usually takes money directly from a checking account when making a purchase?",
+          "media": "💳",
+          "options": [
+            "Credit card",
+            "Borrowed cash",
+            "Debit card",
+            "Loan agreement"
+          ],
+          "answer": 2,
+          "explain": "A debit card usually deducts the purchase amount from money available in the linked bank account."
+        },
+        {
+          "type": "mc",
+          "prompt": "A family has $2,500 in monthly net income and plans to spend $2,700. Which action would help balance the budget?",
+          "media": "📒",
+          "options": [
+            "Increase expenses by $200",
+            "Ignore the difference",
+            "Spend another $100",
+            "Reduce expenses by $200"
+          ],
+          "answer": 3,
+          "explain": "Expenses exceed income by $200. Reducing expenses by $200 would bring spending down to $2,500."
+        },
+        {
+          "type": "tf",
+          "prompt": "Gross income is the amount earned before taxes and other deductions.",
+          "media": "✅",
+          "answer": true,
+          "explain": "Gross income is earnings before deductions. Net income is what remains after deductions."
+        },
+        {
+          "type": "input",
+          "prompt": "A Texas family has $3,200 in monthly net income. Monthly expenses are $1,150 for housing, $650 for food, $400 for transportation, and $350 for other needs. How many dollars remain for saving or other goals?",
+          "media": "🏦",
+          "answer": "650|$650",
+          "explain": "Total expenses are $2,550. The remaining amount is $3,200 - $2,550 = $650."
+        },
+        {
+          "type": "order",
+          "prompt": "Put these payment amounts in order from least to greatest.",
+          "media": "📊",
+          "items": [
+            "Cash payment $12",
+            "Debit payment $25",
+            "Check payment $40",
+            "Credit payment $65"
+          ],
+          "explain": "The amounts are $12, $25, $40, and $65. A credit card purchase still creates an amount that must be repaid."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each financial term to its meaning.",
+          "media": "🔗",
+          "pairs": [
+            [
+              "Gross income",
+              "Earnings before deductions"
+            ],
+            [
+              "Net income",
+              "Earnings after deductions"
+            ],
+            [
+              "Property tax",
+              "Tax based on taxable property value"
+            ],
+            [
+              "Financial records",
+              "Receipts and account statements"
+            ]
+          ],
+          "explain": "Understanding income, taxes, and records helps people make responsible financial decisions."
+        }
+      ]
+    },
+    {
+      "type": "boss",
+      "title": "FINAL BOSS: The Ultimate Texas Math Guardian",
+      "icon": "🐉",
+      "desc": "BOSS BATTLE!",
+      "name": "Titan the Friendly Math Dragon",
+      "emoji": "🐲",
+      "hp": 14,
+      "hearts": 3,
+      "timer": 30
+    }
+  ]
+}

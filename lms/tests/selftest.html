@@ -1,0 +1,58 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Xplorers LMS self-test</title><link rel="stylesheet" href="../styles.css"></head><body>
+<div id="app"></div><pre id="out" style="white-space:pre-wrap;padding:20px"></pre>
+<script>localStorage.removeItem('xpLMS.v1');sessionStorage.clear();window.alert=()=>{};window.confirm=()=>true;window.print=()=>{};</script>
+<script src="../data/content.js"></script><script src="../js/store.js"></script><script src="../js/sync-core.js"></script><script src="../js/sync.js"></script><script src="../js/player.js"></script><script src="../js/app.js"></script><script src="../js/teacher.js"></script><script src="../js/student.js"></script><script src="../js/auth-ui.js"></script>
+<script>
+const R=[];let pass=0,fail=0;const ok=(name,c,extra)=>{if(c)pass++;else fail++;R.push((c?'PASS ':'FAIL ')+name+(extra?' :: '+extra:''))};
+window.addEventListener('error',e=>ok('uncaught error',false,e.message));
+setTimeout(()=>{try{
+  ok('sync local mode on file://',XPSync.mode==='local'&&XPSync.state==='local',XPSync.mode+'/'+XPSync.state);
+  // content
+  const C=DB.C;ok('10 grades',C.grades.length===10);ok('88 quizzes',C.grades.reduce((a,g)=>a+g.quizzes.length,0)===88,C.grades.reduce((a,g)=>a+g.quizzes.length,0));
+  ok('88 worksheets',C.grades.reduce((a,g)=>a+g.worksheets.length,0)===88);
+  // scoring
+  ok('input exact',Player.inputOk('7','7|seven'));ok('input alt',Player.inputOk(' Seven ','7|seven'));ok('input fraction=decimal',Player.inputOk('0.5','1/2'));ok('input wrong',!Player.inputOk('8','7|seven'));ok('input $ and comma',Player.inputOk('$1,200','1200'));
+  ok('levels table',DB.xpLevel(0).lvl===1&&DB.xpLevel(100).lvl===2&&DB.xpLevel(899).lvl===4&&DB.xpLevel(5000).lvl===10&&DB.xpLevel(6600).lvl===11);
+  ok('mastery thresholds',DB.levelName(59)==='Needs help'&&DB.levelName(60)==='Developing'&&DB.levelName(80)==='Mastered');
+  // seed
+  const D=DB.data;ok('seed users',D.users.length===9);ok('seed classes',D.classes.length===2);ok('seed attempts',D.attempts.length===11,D.attempts.length);
+  // render every tab for every role
+  ['t1','s1','s4','p1','p2'].forEach(id=>{sessionStorage.setItem('xpLMS.session',id);const u=DB.user(id);App.views[u.role].tabs.forEach(t=>{App.tab=t[0];try{App.render();const n=document.querySelector('#view').innerText.length;ok('render '+id+'/'+t[0],n>20,n)}catch(e){ok('render '+id+'/'+t[0],false,e.message)}})});
+  // student plays a quiz end-to-end by clicking
+  sessionStorage.setItem('xpLMS.session','s2');App.tab='home';App.render();const me=DB.user('s2');const before=DB.attemptsOf('s2').length;const xp0=me.xp;
+  const q=DB.quiz('G3-Q4');App.playQuiz(me,q,'homework',null);let guard=0;
+  while(document.querySelector('.player .qcard')&&guard++<60){const P=document.querySelector('.player');
+    if(P.querySelector('#nx')){P.querySelector('#nx').click();continue}
+    if(P.querySelector('#fin')){P.querySelector('#fin').click();break}
+    const qq=q.questions[[...P.querySelectorAll('.ph .mut')].pop().textContent.match(/Q (\d+)/)[1]-1];
+    if(qq.type==='mc'||qq.type==='tf'){const k=qq.type==='tf'?String(qq.answer):String(qq.answer);P.querySelector('.opt[data-k="'+k+'"]').click()}
+    else if(qq.type==='input'){P.querySelector('#ans').value=String(qq.answer).split('|')[0];P.querySelector('#sub').click()}
+    else if(qq.type==='order'){for(let k=0;k<qq.items.length;k++){document.querySelector('.player [data-p="'+k+'"]').click()}document.querySelector('.player #sub').click()}
+    else if(qq.type==='match'){P.querySelectorAll('[data-m]').forEach((s,k)=>s.value=qq.pairs[k][1]);P.querySelector('#sub').click()}}
+  const last=DB.attemptsOf('s2').slice(-1)[0];ok('quiz attempt saved',DB.attemptsOf('s2').length===before+1);ok('perfect score with correct answers',last&&last.pct===100,last&&last.pct);ok('xp gained',me.xp>xp0);ok('perfect badge',me.badges.includes('perfect'));
+  // wrong answers -> partial credit / redemption does not change score
+  App.playQuiz(me,q,'homework',{id:'tmp',timer:0,redemption:true});guard=0;
+  while(document.querySelector('.player .qcard')&&guard++<80){const P=document.querySelector('.player');if(P.querySelector('#nx')){P.querySelector('#nx').click();continue}
+    if(P.querySelector('#rd')){P.querySelector('#rd').click();continue}if(P.querySelector('#fin')){P.querySelector('#fin').click();break}
+    if(P.querySelector('.opt')){const o=[...P.querySelectorAll('.opt')].find(o=>!o.classList.contains('gone'));o.click()}else if(P.querySelector('#ans')){P.querySelector('#ans').value='zzz';P.querySelector('#sub').click()}
+    else if(P.querySelector('[data-p]')){P.querySelectorAll('[data-p]').forEach(()=>{const c=document.querySelector('.player [data-p]');c&&c.click()});document.querySelector('.player #sub').click()}
+    else if(P.querySelector('[data-m]')){P.querySelectorAll('[data-m]').forEach(s=>s.selectedIndex=1);P.querySelector('#sub').click()}}
+  const l2=DB.attemptsOf('s2').slice(-1)[0];ok('second attempt saved (with redemption)',l2&&l2.assignmentId==='tmp',l2&&(l2.pct+'% '+l2.score));ok('redemption flagged not counted',l2&&l2.responses.every(r=>!r.redeemed||r.correct===false));
+  // worksheet practice
+  const w=DB.WS['G3-W2'];App.worksheetPractice(w,me,null);const m=document.querySelector('.modal');m.querySelectorAll('[data-i]').forEach((i,k)=>i.value=w.problems[k].a);m.querySelector('#chk').click();
+  const lw=DB.attemptsOf('s2').slice(-1)[0];ok('worksheet answer key self-check 100%',lw.kind==='worksheet'&&lw.pct===100,lw.pct);m.remove();
+  // all worksheet answers pass their own key, all quizzes well-formed
+  let bad=0;C.grades.forEach(g=>g.worksheets.forEach(w=>w.problems.forEach(p=>{if(!Player.inputOk(p.a,p.a))bad++})));ok('every worksheet key self-validates',bad===0,bad);
+  let qb=0;C.grades.forEach(g=>g.quizzes.forEach(z=>z.questions.forEach(x=>{if(x.type==='mc'&&!(x.answer>=0&&x.answer<x.options.length))qb++;if(x.type==='order'&&!(x.items&&x.items.length>1))qb++;if(x.type==='match'&&!(x.pairs&&x.pairs.length>1))qb++;if(x.type==='tf'&&typeof x.answer!=='boolean')qb++})));ok('all 704 questions well-formed',qb===0,qb);
+  // teacher assign flow
+  sessionStorage.setItem('xpLMS.session','t1');const na=D.assignments.length;App.assignDialog('quiz','G6-Q4',DB.user('t1'));document.querySelector('.modal #ok').click();ok('teacher assign creates assignment',D.assignments.length===na+1);
+  // live game
+  localStorage.setItem('xpLive.123456.state',JSON.stringify({status:'running',quizId:'G6-Q1',title:'x'}));App.playQuiz(DB.user('s4'),DB.quiz('G6-Q1'),'live',null,{code:'123456',sid:'s4',name:'Omar',avatar:'🚀'});
+  setTimeout(()=>{const P=document.querySelector('.player');P.querySelector('.opt').click();const lp=JSON.parse(localStorage.getItem('xpLive.123456.p.s4')||'null');ok('live player writes leaderboard row',lp&&lp.answered===1,JSON.stringify(lp));
+    P.remove();localStorage.removeItem('xpLive.123456.state');localStorage.removeItem('xpLive.123456.p.s4');
+    // backup roundtrip
+    const ex=DB.exportJSON();DB.importJSON(ex);ok('export/import roundtrip',DB.data.users.length===9);
+    done()},1300);
+}catch(e){ok('test harness',false,e.stack);done()}},300);
+function done(){localStorage.removeItem('xpLMS.v1');document.getElementById('app').innerHTML='';document.getElementById('out').textContent='RESULT '+pass+' passed, '+fail+' failed\n'+R.join('\n');document.title='DONE '+pass+'/'+fail}
+</script></body></html>

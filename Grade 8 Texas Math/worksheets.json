@@ -1,0 +1,794 @@
+{
+  "worksheets": [
+    {
+      "unit": "TEKS 8.2",
+      "title": "Real Number Realm - Practice",
+      "objective": "I can classify real numbers, approximate square roots, use scientific notation, and order real numbers.",
+      "warmup": "Example: Approximate the square root of 50 to the nearest hundredth. Solution: The square root of 50 is approximately 7.071. Rounded to the nearest hundredth, it is 7.07.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "Is the square root of 49 rational or irrational?",
+              "a": "Rational"
+            },
+            {
+              "q": "Is the square root of 7 rational or irrational?",
+              "a": "Irrational"
+            },
+            {
+              "q": "Approximate the square root of 30 to the nearest tenth.",
+              "a": "5.5"
+            },
+            {
+              "q": "Approximate the square root of 72 to the nearest tenth.",
+              "a": "8.5"
+            },
+            {
+              "q": "Write 45,000 in scientific notation.",
+              "a": "4.5 x 10^4"
+            },
+            {
+              "q": "Write 0.000031 in scientific notation.",
+              "a": "3.1 x 10^-5"
+            },
+            {
+              "q": "Write 6.42 x 10^6 in standard form.",
+              "a": "6,420,000"
+            },
+            {
+              "q": "Order these numbers from least to greatest: -2.9, -3, -5/2, 0.2.",
+              "a": "-3, -2.9, -5/2, 0.2"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "A Houston science laboratory measures a tiny organism as 0.000078 meter long. Write this measurement in scientific notation.",
+              "a": "7.8 x 10^-5 meter"
+            },
+            {
+              "q": "A Texas wildlife report counts 640,000 animals across several regions. Write the number in scientific notation.",
+              "a": "6.4 x 10^5"
+            },
+            {
+              "q": "A square garden in Houston has an area of 45 square meters. Find its side length to the nearest tenth of a meter.",
+              "a": "6.7 meters"
+            },
+            {
+              "q": "A square exhibit in a Texas museum has an area of 70 square feet. Find its side length to the nearest tenth of a foot.",
+              "a": "8.4 feet"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "Order these real numbers from least to greatest: negative square root of 16, -3.8, negative square root of 9, -2.75.",
+              "a": "-4, -3.8, -3, -2.75"
+            },
+            {
+              "q": "A square has area 125 square centimeters. Find its side length in simplest radical form and approximate it to the nearest hundredth.",
+              "a": "5 square root of 5 cm; 11.18 cm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 8.3 & 8.10",
+      "title": "Transformation Tower - Practice",
+      "objective": "I can perform transformations, identify congruent and similar figures, and find the effects of dilation on perimeter and area.",
+      "warmup": "Example: Dilate the point (2,3) by scale factor 2 about the origin. Solution: Multiply both coordinates by 2. The image is (4,6).",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "Dilate point (-3,2) by scale factor 2 about the origin.",
+              "a": "(-6,4)"
+            },
+            {
+              "q": "Dilate point (4,-6) by scale factor 1/2 about the origin.",
+              "a": "(2,-3)"
+            },
+            {
+              "q": "Reflect point (-5,4) across the x-axis.",
+              "a": "(-5,-4)"
+            },
+            {
+              "q": "Reflect point (7,-3) across the y-axis.",
+              "a": "(-7,-3)"
+            },
+            {
+              "q": "Rotate point (2,-5) by 90 degrees counterclockwise about the origin.",
+              "a": "(5,2)"
+            },
+            {
+              "q": "Rotate point (-4,6) by 180 degrees about the origin.",
+              "a": "(4,-6)"
+            },
+            {
+              "q": "Rotate point (-3,2) by 270 degrees counterclockwise about the origin.",
+              "a": "(2,3)"
+            },
+            {
+              "q": "A figure has area 20 square units. It is dilated by scale factor 3. Find its new area.",
+              "a": "180 square units"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "On a Houston park coordinate map, a fountain is at (2,3). The map is translated 4 units right and 2 units down. Find the new coordinates.",
+              "a": "(6,1)"
+            },
+            {
+              "q": "A Texas artist enlarges a poster with perimeter 24 inches by scale factor 2.5. Find its new perimeter.",
+              "a": "60 inches"
+            },
+            {
+              "q": "A Houston mural measures 3 feet by 4 feet. Both dimensions are doubled. Find the new area.",
+              "a": "48 square feet"
+            },
+            {
+              "q": "A Texas school logo is reflected across a vertical line. Is the reflected logo congruent or only similar to the original?",
+              "a": "Congruent"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "Point (3,-4) is reflected across the y-axis and then rotated 90 degrees counterclockwise about the origin. Find the final coordinates.",
+              "a": "(4,-3)"
+            },
+            {
+              "q": "A figure has perimeter 18 cm and area 12 square centimeters. It is dilated by scale factor 3. Find its new perimeter and area.",
+              "a": "54 cm; 108 square centimeters"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 8.4",
+      "title": "Slope Summit - Practice",
+      "objective": "I can calculate slope from points, tables, and similar triangles and interpret slope as a rate of change.",
+      "warmup": "Example: Find the slope through (1,2) and (5,10). Solution: Slope = (10 - 2)/(5 - 1) = 8/4 = 2.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "Find the slope of the line through (1,2) and (5,10).",
+              "a": "2"
+            },
+            {
+              "q": "Find the slope through (-2,7) and (2,-1).",
+              "a": "-2"
+            },
+            {
+              "q": "A table shows x: 0, 2, 4 and y: 5, 11, 17. Find the slope.",
+              "a": "3"
+            },
+            {
+              "q": "A line falls 9 units while moving right 3 units. Find its slope.",
+              "a": "-3"
+            },
+            {
+              "q": "Find the slope of a horizontal line.",
+              "a": "0"
+            },
+            {
+              "q": "Find the slope of a vertical line.",
+              "a": "Undefined"
+            },
+            {
+              "q": "Find the slope of y = 4.5x.",
+              "a": "4.5"
+            },
+            {
+              "q": "Two similar slope triangles lie on the same line. One has rise 3 and run 5. The other has rise 9 and run 15. Find the common slope.",
+              "a": "3/5"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "A Houston cyclist travels 24 miles in 3 hours at a constant speed. Find the slope of the distance-time graph.",
+              "a": "8 miles per hour"
+            },
+            {
+              "q": "A Texas water tank has 80 gallons at minute 0 and 60 gallons at minute 4. Find the average rate of change.",
+              "a": "-5 gallons per minute"
+            },
+            {
+              "q": "A Houston rideshare trip costs $14 for 4 miles and $26 for 10 miles. Find the rate of change in dollars per mile.",
+              "a": "$2 per mile"
+            },
+            {
+              "q": "A Texas plant grows from 8 cm to 20 cm in 6 weeks at a constant rate. Find its growth rate.",
+              "a": "2 cm per week"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "Find the slope of the line passing through (-3,-2) and (5,10).",
+              "a": "3/2"
+            },
+            {
+              "q": "A line passes through (1,7) and (4,1). Find its slope and write its equation in y = mx + b form.",
+              "a": "Slope = -2; y = -2x + 9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 8.5",
+      "title": "Function Factory - Practice",
+      "objective": "I can identify functions, compare linear relationships, and interpret scatterplots and trend lines.",
+      "warmup": "Example: A table shows x: 0, 1, 2 and y: 5, 8, 11. Solution: The output increases by 3 each time, and the starting value is 5. The equation is y = 3x + 5.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "A mapping shows input 1 gives outputs 2 and 5. Is this relation a function?",
+              "a": "No"
+            },
+            {
+              "q": "A table shows x: 1, 2, 3 and y: 4, 4, 4. Is this relation a function?",
+              "a": "Yes"
+            },
+            {
+              "q": "Is y = 5x a proportional relationship?",
+              "a": "Yes"
+            },
+            {
+              "q": "Is y = 2x + 3 proportional or nonproportional?",
+              "a": "Nonproportional"
+            },
+            {
+              "q": "A table shows x: 0, 1, 2 and y: 5, 8, 11. Write the linear equation.",
+              "a": "y = 3x + 5"
+            },
+            {
+              "q": "A table shows x: 1, 2, 3 and y: 8, 12, 16. Find the rate of change.",
+              "a": "4"
+            },
+            {
+              "q": "A trend line follows y = 3x + 2. Predict y when x = 4.",
+              "a": "14"
+            },
+            {
+              "q": "A scatterplot has points (1,1), (2,4), (3,9), and (4,16). Is the pattern linear or nonlinear?",
+              "a": "Nonlinear"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "A Houston carnival charges $7 for entry and $3 per ride. Write the equation for total cost y after x rides. Find the cost for 5 rides.",
+              "a": "y = 3x + 7; $22"
+            },
+            {
+              "q": "A Texas school sells tickets for $6 each with no entry fee. Write the equation for total revenue y from x tickets. Is it proportional?",
+              "a": "y = 6x; proportional"
+            },
+            {
+              "q": "A Houston study tracks hours studied and scores: (1,60), (2,70), (3,80), and (4,90). Describe the association.",
+              "a": "Positive linear association"
+            },
+            {
+              "q": "A Texas delivery service charges $4 per package with no extra fees. How much does it charge for 9 packages?",
+              "a": "$36"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "A line passes through (0,-4) and (2,2). Write its equation in y = mx + b form. Find y when x = 5.",
+              "a": "y = 3x - 4; y = 11"
+            },
+            {
+              "q": "A relation contains (1,3), (2,5), (3,7), and (2,8). Is it a function? Give a brief reason.",
+              "a": "No; input 2 has two outputs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 8.6 & 8.7",
+      "title": "Volume Volcano - Practice",
+      "objective": "I can calculate volumes of cylinders, cones, and spheres and find lateral and total surface areas.",
+      "warmup": "Example: Find the volume of a cylinder with radius 3 cm and height 5 cm. Use 3.14 for pi. Solution: V = 3.14 x 3 x 3 x 5 = 141.3 cubic centimeters.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "Find the volume of a cylinder with radius 3 cm and height 4 cm. Use 3.14 for pi.",
+              "a": "113.04 cubic centimeters"
+            },
+            {
+              "q": "Find the volume of a cone with radius 3 cm and height 6 cm. Use 3.14 for pi.",
+              "a": "56.52 cubic centimeters"
+            },
+            {
+              "q": "Find the volume of a sphere with radius 3 cm. Use 3.14 for pi.",
+              "a": "113.04 cubic centimeters"
+            },
+            {
+              "q": "Find the lateral surface area of a cylinder with radius 2 cm and height 5 cm. Use 3.14 for pi.",
+              "a": "62.8 square centimeters"
+            },
+            {
+              "q": "Find the total surface area of a cylinder with radius 2 cm and height 5 cm. Use 3.14 for pi.",
+              "a": "87.92 square centimeters"
+            },
+            {
+              "q": "Find the total surface area of a rectangular prism measuring 3 cm by 4 cm by 5 cm.",
+              "a": "94 square centimeters"
+            },
+            {
+              "q": "A right prism has a base perimeter of 14 cm and height 6 cm. Find its lateral surface area.",
+              "a": "84 square centimeters"
+            },
+            {
+              "q": "A cylinder has volume 157 cubic centimeters and radius 5 cm. Find its height. Use 3.14 for pi.",
+              "a": "2 cm"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "A cylindrical Houston water tank has radius 4 meters and height 5 meters. Find its volume. Use 3.14 for pi.",
+              "a": "251.2 cubic meters"
+            },
+            {
+              "q": "A Texas ice cream shop uses cone-shaped containers with radius 2 cm and height 9 cm. Find the volume of one cone. Use 3.14 for pi.",
+              "a": "37.68 cubic centimeters"
+            },
+            {
+              "q": "A Houston science museum has a sphere with radius 3 meters. Find its volume. Use 3.14 for pi.",
+              "a": "113.04 cubic meters"
+            },
+            {
+              "q": "A Texas gift box is a rectangular prism measuring 2 inches by 3 inches by 6 inches. Find its total surface area.",
+              "a": "72 square inches"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "A closed cylinder has radius 3 cm and height 8 cm. Find its lateral surface area and total surface area. Use 3.14 for pi.",
+              "a": "150.72 square centimeters; 207.24 square centimeters"
+            },
+            {
+              "q": "A cone and a cylinder have the same radius of 6 cm and height of 9 cm. How much greater is the cylinder's volume than the cone's volume? Use 3.14 for pi.",
+              "a": "678.24 cubic centimeters"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 8.6 & 8.7",
+      "title": "Pythagorean Pyramid - Practice",
+      "objective": "I can use the Pythagorean theorem and its converse to find missing lengths and distances.",
+      "warmup": "Example: A right triangle has legs of 6 cm and 8 cm. Solution: c squared = 6 squared + 8 squared = 100. Therefore c = 10 cm.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "A right triangle has legs of 9 cm and 12 cm. Find its hypotenuse.",
+              "a": "15 cm"
+            },
+            {
+              "q": "A right triangle has hypotenuse 17 cm and one leg 8 cm. Find the other leg.",
+              "a": "15 cm"
+            },
+            {
+              "q": "Can sides of lengths 6, 8, and 11 form a right triangle?",
+              "a": "No"
+            },
+            {
+              "q": "Find the distance between points (1,2) and (4,6).",
+              "a": "5 units"
+            },
+            {
+              "q": "Find the distance between points (-4,1) and (3,1).",
+              "a": "7 units"
+            },
+            {
+              "q": "Find the distance between points (-1,-2) and (5,6).",
+              "a": "10 units"
+            },
+            {
+              "q": "A right triangle has legs of 5 cm and 7 cm. Find the hypotenuse to the nearest hundredth.",
+              "a": "8.60 cm"
+            },
+            {
+              "q": "A right triangle has hypotenuse 10 cm and one leg 6 cm. Find the other leg.",
+              "a": "8 cm"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "A Houston wheelchair ramp rises 5 feet and extends 12 feet horizontally. Find its sloped length.",
+              "a": "13 feet"
+            },
+            {
+              "q": "A Texas baseball diamond is a square with sides of 90 feet. Find the straight-line distance between opposite bases in simplest radical form and to the nearest hundredth.",
+              "a": "90 square root of 2 feet; 127.28 feet"
+            },
+            {
+              "q": "A Houston park map shows points (-2,3) and (4,11). Find the straight-line distance between them.",
+              "a": "10 units"
+            },
+            {
+              "q": "A 13-foot ladder leans against a wall at a Houston home. Its top reaches 12 feet high. How far is its base from the wall?",
+              "a": "5 feet"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "Find the exact distance between (-4,-3) and (8,2).",
+              "a": "13 units"
+            },
+            {
+              "q": "A triangle has side lengths 9 cm, 40 cm, and 41 cm. Use the converse of the Pythagorean theorem to decide whether it is a right triangle.",
+              "a": "Yes; it is a right triangle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 8.8",
+      "title": "Equation Fortress - Practice",
+      "objective": "I can solve equations and inequalities with variables on both sides and use angle relationships.",
+      "warmup": "Example: Solve 3x + 4 = x + 18. Solution: Subtract x to get 2x + 4 = 18. Subtract 4 and divide by 2. Therefore x = 7.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "Solve 3x + 4 = x + 18.",
+              "a": "x = 7"
+            },
+            {
+              "q": "Solve 5x - 9 = 2x + 12.",
+              "a": "x = 7"
+            },
+            {
+              "q": "Solve 4(x - 2) = 2x + 10.",
+              "a": "x = 9"
+            },
+            {
+              "q": "Solve 2x + 3 > x + 8.",
+              "a": "x > 5"
+            },
+            {
+              "q": "Solve -2x + 5 >= x - 7.",
+              "a": "x <= 4"
+            },
+            {
+              "q": "Two parallel lines are cut by a transversal. One angle is 68 degrees. Find its alternate interior angle.",
+              "a": "68 degrees"
+            },
+            {
+              "q": "A triangle has angles (x + 20) degrees, 2x degrees, and (3x + 40) degrees. Find x.",
+              "a": "20"
+            },
+            {
+              "q": "A triangle has remote interior angles of 45 degrees and 65 degrees. Find its exterior angle.",
+              "a": "110 degrees"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "Two Houston activity clubs charge different fees. Club A charges $8 plus $3 per visit. Club B charges $2 plus $5 per visit. After how many visits will the costs be equal?",
+              "a": "3 visits"
+            },
+            {
+              "q": "Two adjacent angles on a straight line measure (3x + 15) degrees and (x + 5) degrees. Find x and both angle measures.",
+              "a": "x = 40; 135 degrees and 45 degrees"
+            },
+            {
+              "q": "Two Texas bus plans charge $8 plus $4 per ride and $2 plus $6 per ride. After how many rides will both plans cost the same?",
+              "a": "3 rides"
+            },
+            {
+              "q": "A triangular Texas road sign has angles (2x + 10) degrees, (x + 20) degrees, and (3x - 30) degrees. Find x.",
+              "a": "30"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "Solve -3x + 7 < x - 9. Describe the number-line graph.",
+              "a": "x > 4; open circle at 4, shade right"
+            },
+            {
+              "q": "Two parallel lines are cut by a transversal. Corresponding angles measure (5x + 10) degrees and (3x + 38) degrees. Find x and the angle measure.",
+              "a": "x = 14; 80 degrees"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 8.9",
+      "title": "Systems Station - Practice",
+      "objective": "I can identify and verify solutions to systems of linear equations using tables, equations, and intersections.",
+      "warmup": "Example: Find where y = 2x + 1 and y = -x + 7 meet. Solution: Both equations give y = 5 when x = 2. The solution is (2,5).",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "Find the intersection of y = 2x + 1 and y = -x + 7.",
+              "a": "(2,5)"
+            },
+            {
+              "q": "Find the intersection of y = x + 4 and y = 3x.",
+              "a": "(2,6)"
+            },
+            {
+              "q": "Two tables show the same x-values: 0, 1, 2, 3. Line A has y-values 2, 4, 6, 8. Line B has y-values 8, 7, 6, 5. Find the intersection.",
+              "a": "(2,6)"
+            },
+            {
+              "q": "Does the point (1,5) solve both y = 2x + 3 and y = -x + 6?",
+              "a": "Yes"
+            },
+            {
+              "q": "How many solutions does the system y = 3x + 2 and y = 3x - 4 have?",
+              "a": "No solutions"
+            },
+            {
+              "q": "How many solutions does the system y = 2x + 1 and 2y = 4x + 2 have?",
+              "a": "Infinitely many"
+            },
+            {
+              "q": "Find the intersection of y = -x + 9 and y = x + 1.",
+              "a": "(4,5)"
+            },
+            {
+              "q": "Find the intersection of the lines x = 3 and y = 2x - 1.",
+              "a": "(3,5)"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "Two Houston rideshare companies charge different fares. Company A charges $4 plus $2 per mile. Company B charges $10 plus $1 per mile. At what distance do their fares match, and what is the fare?",
+              "a": "6 miles; $16"
+            },
+            {
+              "q": "Two Texas school activities have costs y = 3 + 5x and y = 9 + 3x, where x is the number of sessions. After how many sessions are the costs equal?",
+              "a": "3 sessions"
+            },
+            {
+              "q": "A Houston water tank has 40 gallons and loses 2 gallons per minute. Another has 20 gallons and gains 2 gallons per minute. After how many minutes will they contain the same amount?",
+              "a": "5 minutes"
+            },
+            {
+              "q": "Two Texas students save money. Maya starts with $10 and adds $4 weekly. Sam starts with $22 and adds $2 weekly. After how many weeks will their savings match?",
+              "a": "6 weeks"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "Find the intersection of y = 4x - 7 and y = -2x + 11.",
+              "a": "(3,5)"
+            },
+            {
+              "q": "Find the point that satisfies both 2x + 3y = 12 and x - y = 1.",
+              "a": "(3,2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 8.11",
+      "title": "Data Detective Island - Practice",
+      "objective": "I can describe scatterplot associations, use trend lines, calculate mean absolute deviation, and evaluate random samples.",
+      "warmup": "Example: Find the mean absolute deviation of 2, 2, 4, 4. Solution: The mean is 3. Each value is 1 unit from the mean. MAD = 1.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "A scatterplot has points (1,2), (2,4), and (3,6). Describe the association.",
+              "a": "Positive linear association"
+            },
+            {
+              "q": "A scatterplot has points (1,9), (2,6), and (3,3). Describe the association.",
+              "a": "Negative linear association"
+            },
+            {
+              "q": "A scatterplot has points (1,1), (2,4), (3,9), and (4,16). Is the pattern linear or nonlinear?",
+              "a": "Nonlinear"
+            },
+            {
+              "q": "A scatterplot shows points spread randomly with no clear upward, downward, or curved pattern. What association is shown?",
+              "a": "No association"
+            },
+            {
+              "q": "Find the mean absolute deviation of 2, 2, 4, 4.",
+              "a": "1"
+            },
+            {
+              "q": "Find the mean absolute deviation of 1, 3, 5, 7.",
+              "a": "2"
+            },
+            {
+              "q": "A trend line follows y = 5x + 40. Predict y when x = 6.",
+              "a": "70"
+            },
+            {
+              "q": "Which sampling method is less biased: randomly selecting names from all 800 students or asking only basketball players?",
+              "a": "Random selection from all students"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "A Houston survey shows that longer travel distances are generally linked with longer commute times. Describe the association.",
+              "a": "Positive association"
+            },
+            {
+              "q": "A random sample of 100 Texas students finds that 40 prefer riding the bus. Predict how many of 800 similar students might prefer riding the bus.",
+              "a": "320 students"
+            },
+            {
+              "q": "A Houston class records running times of 10, 12, 14, and 16 minutes. Find the mean absolute deviation.",
+              "a": "2 minutes"
+            },
+            {
+              "q": "A Texas ice cream shop records that as daily temperatures increase, ice cream sales generally increase. Describe the association.",
+              "a": "Positive association"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "Group A has data 2, 2, 4, 4. Group B has data 0, 0, 6, 6. Find both MAD values and identify which group has greater variability.",
+              "a": "MAD A = 1; MAD B = 3; Group B"
+            },
+            {
+              "q": "A scatterplot shows (1,50), (2,55), (3,60), and (4,65). Write the linear trend equation and predict y when x = 6.",
+              "a": "y = 5x + 45; y = 75"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "TEKS 8.12",
+      "title": "Money Master City - Practice",
+      "objective": "I can compare simple and compound interest, evaluate loans, plan budgets, and make informed savings decisions.",
+      "warmup": "Example: Deposit $1,000 at 10% interest compounded annually for 2 years. Solution: 1000 x 1.10 x 1.10 = $1,210.",
+      "sections": [
+        {
+          "heading": "Part A: Skill Practice",
+          "problems": [
+            {
+              "q": "Find the simple interest on $1,000 at 6% per year for 2 years.",
+              "a": "$120"
+            },
+            {
+              "q": "A savings account starts with $1,000 and earns 10% interest compounded annually. Find the balance after 2 years with no transactions.",
+              "a": "$1,210"
+            },
+            {
+              "q": "A student wants to save $2,400 in 12 months. How much must the student save each month?",
+              "a": "$200"
+            },
+            {
+              "q": "A monthly budget has $3,000 net income. Expenses and savings total $2,100. How much remains?",
+              "a": "$900"
+            },
+            {
+              "q": "A credit card balance of $400 is charged 15% simple annual interest for 1 year, with no payments. How much interest is charged?",
+              "a": "$60"
+            },
+            {
+              "q": "A $2,000 loan charges 6% simple annual interest for 3 years. Find the total repayment.",
+              "a": "$2,360"
+            },
+            {
+              "q": "Two loans have equal fees and repayment periods. One charges 12% APR and the other charges 18% APR. Which has the lower annual borrowing rate?",
+              "a": "12% APR loan"
+            },
+            {
+              "q": "What is one major financial risk of payday loans?",
+              "a": "High fees and short repayment periods"
+            }
+          ]
+        },
+        {
+          "heading": "Part B: Word Problems",
+          "problems": [
+            {
+              "q": "A Houston family earns $4,200 in monthly net income. It budgets $1,600 for rent, $700 for groceries, $450 for transportation, and $500 for savings. How much remains?",
+              "a": "$950"
+            },
+            {
+              "q": "A Texas student has $300 saved for college and adds $75 every month for 8 months. How much will be saved, ignoring interest?",
+              "a": "$900"
+            },
+            {
+              "q": "A Houston student carries a $600 credit card balance for 1 year at 20% simple annual interest with no payments. What is the total amount owed?",
+              "a": "$720"
+            },
+            {
+              "q": "A Texas family deposits $2,000 into a college savings account earning 5% interest compounded annually. Find the balance after 2 years, assuming no deposits or withdrawals.",
+              "a": "$2,205"
+            }
+          ]
+        },
+        {
+          "heading": "Part C: Challenge",
+          "problems": [
+            {
+              "q": "Compare simple and compound interest on $1,000 at 10% annually for 3 years. Interest compounds annually with no additional transactions. How much more does the compound-interest account contain?",
+              "a": "$31"
+            },
+            {
+              "q": "A Houston family has monthly net income of $3,600. Expenses include rent $1,400, groceries $600, utilities $250, transportation $350, savings $400, and debt payments $150. How much money remains?",
+              "a": "$450"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
