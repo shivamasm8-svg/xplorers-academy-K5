@@ -1,0 +1,21 @@
+{
+  "batchId": "grade-1-science",
+  "reviewStatus": "needs-review",
+  "safeForDraftPreview": true,
+  "checks": {
+    "noStudentManagedHeat": true,
+    "noFlamesOrUnknownMaterials": true,
+    "adultSupervisionForToolsAndOutdoorWork": true,
+    "noWildAnimalHandling": true,
+    "noTastingOrIngestion": true,
+    "weatherAndSunObservationCautions": true,
+    "answerKeyRestrictedInRuntime": true
+  },
+  "notes": [
+    "Heat content uses adult demonstrations only and explicitly forbids unsupervised hot plates or touching hot materials.",
+    "Soil, water, motion, and animal lessons use safe classroom samples, pictures, or models.",
+    "Outdoor observations require adult direction and weather-appropriate choices.",
+    "This checklist requires certified educator and local safety review before classroom publication."
+  ],
+  "createdAt": "2026-11-26"
+}

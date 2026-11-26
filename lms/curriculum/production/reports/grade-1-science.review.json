@@ -1,0 +1,15 @@
+{
+  "batchId": "grade-1-science",
+  "reviewStatus": "needs-review",
+  "contentStatus": "draft",
+  "verificationStatus": "needs-review",
+  "academicReviewRequired": true,
+  "items": [
+    "Confirm the Grade 1 Science map and local pacing with a certified science educator.",
+    "Review the explanations, vocabulary, illustrations, and quiz distractors for Grade 1 age appropriateness.",
+    "Confirm all safety language and adult-supervision notes before classroom use.",
+    "Confirm the full TEKS mapping against the currently effective TEA Chapter 112 source before publication.",
+    "Review the draft lesson sequence and approve the use of demonstrations instead of student-managed heat or unknown materials."
+  ],
+  "createdAt": "2026-11-26"
+}
