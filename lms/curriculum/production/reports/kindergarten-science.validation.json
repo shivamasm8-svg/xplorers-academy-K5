@@ -1,0 +1,9 @@
+{
+  "batchId": "kindergarten-science",
+  "valid": true,
+  "errors": [],
+  "warnings": [],
+  "summary": {"lessons": 10, "standards": 39, "quizQuestions": 50, "worksheets": 10, "answerKeys": 10, "errors": 0, "warnings": 0},
+  "teksCoverageStatus": "covered",
+  "validatedAt": "2026-11-26"
+}

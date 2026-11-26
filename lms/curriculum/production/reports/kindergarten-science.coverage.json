@@ -1,0 +1,22 @@
+{
+  "batchId": "kindergarten-science",
+  "grade": "kindergarten",
+  "subject": "science",
+  "sourceUrl": "https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-tac-currently-effect/ch112a.pdf",
+  "status": "covered",
+  "standards": [
+    {"code":"K.1(A-G)","lessons":[1,4,6,7],"quizAssessed":true,"worksheetPractised":true,"reviewStatus":"needs-review"},
+    {"code":"K.2(A-D)","lessons":[1,2,3,6],"quizAssessed":true,"worksheetPractised":true,"reviewStatus":"needs-review"},
+    {"code":"K.3(A-C)","lessons":[1,3,4,6],"quizAssessed":true,"worksheetPractised":true,"reviewStatus":"needs-review"},
+    {"code":"K.4(A-B)","lessons":[1,7,8],"quizAssessed":false,"worksheetPractised":false,"reviewStatus":"needs-review"},
+    {"code":"K.5(A-G)","lessons":[2,3,4,5,6,8],"quizAssessed":true,"worksheetPractised":true,"reviewStatus":"needs-review"},
+    {"code":"K.6","lessons":[2,3],"quizAssessed":true,"worksheetPractised":true,"reviewStatus":"needs-review"},
+    {"code":"K.7","lessons":[4],"quizAssessed":true,"worksheetPractised":true,"reviewStatus":"needs-review"},
+    {"code":"K.8(A-B)","lessons":[5],"quizAssessed":true,"worksheetPractised":true,"reviewStatus":"needs-review"},
+    {"code":"K.9(A-B)","lessons":[6],"quizAssessed":true,"worksheetPractised":true,"reviewStatus":"needs-review"},
+    {"code":"K.10(A-C)","lessons":[6,7],"quizAssessed":true,"worksheetPractised":true,"reviewStatus":"needs-review"},
+    {"code":"K.11","lessons":[7],"quizAssessed":true,"worksheetPractised":true,"reviewStatus":"needs-review"},
+    {"code":"K.12(A-B)","lessons":[8,9,10],"quizAssessed":true,"worksheetPractised":true,"reviewStatus":"needs-review"},
+    {"code":"K.13(A-D)","lessons":[9,10],"quizAssessed":true,"worksheetPractised":true,"reviewStatus":"needs-review"}
+  ]
+}
