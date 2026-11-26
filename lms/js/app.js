@@ -101,8 +101,8 @@ App.worksheetPractice=function(w,student,assignment,after){
 };
 
 // shared: run a quiz for a student and save
-App.playQuiz=function(student,quiz,mode,assignment,live,afterFinish){
-  Player.open({title:quiz.title,questions:quiz.questions,mode,acc:student?student.acc||{}:{},timerMin:assignment?assignment.timer:0,redemption:assignment?assignment.redemption:mode!=='test',live,
+  App.playQuiz=function(student,quiz,mode,assignment,live,afterFinish){
+    Player.open({title:quiz.title,questions:quiz.questions,mode,acc:student?student.acc||{}:{},timerMin:assignment?assignment.timer:0,redemption:assignment?assignment.redemption:mode!=='test',live,deferredCheck:!!quiz.deferredCheck,curriculumMeta:quiz.curriculumMeta,
     onFinish:student?res=>{const r=DB.recordAttempt({studentId:student.id,assignmentId:assignment?assignment.id:null,kind:'quiz',refId:quiz.id,gradeId:quiz.gradeId,teks:quiz.teks,mode,score:res.score,total:res.total,pct:res.pct,responses:res.responses,secs:res.secs,warnings:res.warnings,xp:res.xp});
       App.toast(`Saved ${res.pct}% · +${r.gained} XP`+(r.newBadges.length?' · 🏅 '+r.newBadges.map(b=>DB.BADGES[b][1]).join(', '):''));if(afterFinish)afterFinish(res);App.render()}:null});
 };
