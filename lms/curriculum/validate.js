@@ -1,7 +1,7 @@
 /* Curriculum validation for build-time reports. Does not publish or mutate records. */
 const { GRADES, SUBJECTS, LESSON_STATUSES, STANDARD_STATUSES } = require('./model');
 function validateCurriculum({ lessons = [], standards = [] } = {}) {
-  const errors = [], warnings = [], lessonIds = new Set(), lessonNumbers = new Set(), standardIds = new Set();
+  const errors = [], warnings = [], lessonIds = new Set(lessons.map(l => l.id).filter(Boolean)), lessonNumbers = new Set(), standardIds = new Set();
   const add = (list, code, message, context) => list.push({ code, message, context: context || null });
   standards.forEach((s, i) => {
     const c = `standards[${i}]`;
@@ -16,8 +16,7 @@ function validateCurriculum({ lessons = [], standards = [] } = {}) {
   lessons.forEach((l, i) => {
     const c = `lessons[${i}]`, key = `${l.grade}|${l.subject}|${l.lessonNumber}`;
     if (!l.id) add(errors, 'MISSING_LESSON_ID', 'Lesson id is required.', c);
-    if (lessonIds.has(l.id)) add(errors, 'DUPLICATE_LESSON_ID', `Duplicate lesson id: ${l.id}.`, c);
-    lessonIds.add(l.id);
+    if (lessons.slice(0, i).some(previous => previous.id === l.id)) add(errors, 'DUPLICATE_LESSON_ID', `Duplicate lesson id: ${l.id}.`, c);
     if (!GRADES.includes(l.grade)) add(errors, 'INVALID_GRADE', `Invalid grade: ${l.grade}.`, c);
     if (!SUBJECTS.includes(l.subject)) add(errors, 'INVALID_SUBJECT', `Invalid subject: ${l.subject}.`, c);
     if (lessonNumbers.has(key)) add(errors, 'DUPLICATE_LESSON_NUMBER', `Duplicate lesson number: ${key}.`, c);

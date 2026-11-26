@@ -1,0 +1,8 @@
+{
+  "batchId": "kindergarten-elar",
+  "valid": true,
+  "errors": [],
+  "warnings": [],
+  "summary": {"lessons": 8, "standards": 16, "quizQuestions": 40, "worksheets": 8, "answerKeys": 8, "errors": 0, "warnings": 0},
+  "validatedAt": "2026-11-26"
+}

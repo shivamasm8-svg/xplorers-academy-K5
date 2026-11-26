@@ -1,0 +1,14 @@
+{
+  "batchId": "kindergarten-elar",
+  "reviewStatus": "needs-review",
+  "contentStatus": "draft",
+  "verificationStatus": "needs-review",
+  "academicReviewRequired": true,
+  "items": [
+    "Confirm lesson sequencing and local pacing.",
+    "Review original passages, oral-response prompts, and answer-key rubrics with a Kindergarten ELAR educator.",
+    "Confirm accessibility and multilingual learner accommodations before approval.",
+    "Confirm TEKS mapping against the currently effective Chapter 110 source before publication."
+  ],
+  "createdAt": "2026-11-26"
+}
