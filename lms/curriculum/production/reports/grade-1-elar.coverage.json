@@ -1,0 +1,24 @@
+{
+  "batchId": "grade-1-elar",
+  "grade": "grade-1",
+  "subject": "elar",
+  "source": "https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-tac-currently-effect/ch110a.pdf",
+  "adoptedYear": 2017,
+  "effectiveYear": 2019,
+  "status": "covered-needs-academic-review",
+  "officialStandardsRepresented": 86,
+  "manifestMissingCodes": [],
+  "lessonCoverage": [
+    {"lessonNumber":1,"title":"Talk, Listen, and Follow Directions","strands":["oral language"]},
+    {"lessonNumber":2,"title":"Hear Sounds and Build Words","strands":["phonological awareness","phonics"]},
+    {"lessonNumber":3,"title":"Decode, Spell, and Read Common Words","strands":["phonics","spelling"]},
+    {"lessonNumber":4,"title":"Books, Fluency, and Word Meaning","strands":["print awareness","vocabulary","fluency","independent reading"]},
+    {"lessonNumber":5,"title":"Find Evidence in a Passage","strands":["comprehension","written response"],"passageId":"g1-elar-p1"},
+    {"lessonNumber":6,"title":"Main Idea, Details, and Sequence","strands":["comprehension","genres"],"passageId":"g1-elar-p2"},
+    {"lessonNumber":7,"title":"Author Purpose and Craft","strands":["author craft","genres"]},
+    {"lessonNumber":8,"title":"Write, Revise, and Edit","strands":["composition","conventions"],"passageId":"g1-elar-p3"},
+    {"lessonNumber":9,"title":"Research a Question","strands":["inquiry"]},
+    {"lessonNumber":10,"title":"Connect Ideas Across Texts","strands":["comprehension","response","genres"],"passageId":"g1-elar-p1"}
+  ],
+  "notes": ["All official Grade 1 ELAR codes in the source registry are mapped to one or more draft lessons.","Academic review must confirm sequencing, code interpretation, passage suitability, and assessment alignment before publication."]
+}

@@ -1,0 +1,13 @@
+{
+  "batchId": "grade-1-elar",
+  "status": "draft-needs-review",
+  "reviewItems": [
+    "Confirm every standard description and the adopted/effective-year metadata against the current TEA Chapter 110 publication.",
+    "Review phonological-awareness, phonics, spelling, fluency, and writing progression for Grade 1 pacing.",
+    "Review original passages for readability, cultural fairness, classroom appropriateness, and oral-reading support.",
+    "Review quiz distractors, teacher-review short responses, worksheet scoring guidance, and accessibility text.",
+    "Approve final video assets and transcripts; all lessons intentionally show Lesson Video Coming Soon until assets are reviewed."
+  ],
+  "notForPublication": true,
+  "reviewedAt": null
+}

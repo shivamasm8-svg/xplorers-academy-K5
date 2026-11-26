@@ -1,0 +1,16 @@
+{
+  "batchId": "grade-1-elar",
+  "valid": true,
+  "errors": [],
+  "warnings": [],
+  "summary": {
+    "lessons": 10,
+    "standards": 86,
+    "quizQuestions": 50,
+    "worksheets": 10,
+    "answerKeys": 10,
+    "originalPassages": 3
+  },
+  "validatedAt": "2026-11-26",
+  "validationMethod": "lms/curriculum/validate.js plus lms/tests/grade1_elar_batch_test.js"
+}
