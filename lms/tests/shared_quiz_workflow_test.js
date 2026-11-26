@@ -20,6 +20,7 @@ pass('shared player supports gated checking and passage questions', () => {
 });
 pass('shared player supports multiple select and teacher review', () => {
   assert(player.includes("q.type==='multiple'"));
+  assert(player.includes("q.type==='input'||q.type==='short'||q.type==='numeric'"));
   assert(player.includes("reviewStatus:review?'teacher-review'"));
   assert(player.includes('reviewCount'));
 });
