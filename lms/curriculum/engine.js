@@ -5,7 +5,7 @@ function scoreQuestion(question, value) {
   if (question.type === 'tf') return String(value) === String(question.answer);
   return String(value == null ? '' : value).trim().toLowerCase() === String(question.answer).trim().toLowerCase();
 }
-function scoreQuiz(questions, answers) { const correct = questions.reduce((n, q, i) => n + (scoreQuestion(q, answers[i]) ? 1 : 0), 0); return { correct, total: questions.length, pct: questions.length ? Math.round(correct / questions.length * 100) : 0 }; }
+function scoreQuiz(questions, answers) { const objective = questions.filter(q => !q.requiresTeacherReview); const correct = objective.reduce((n, q) => n + (scoreQuestion(q, answers[questions.indexOf(q)]) ? 1 : 0), 0); const result = { correct, total: objective.length || questions.length, pct: objective.length ? Math.round(correct / objective.length * 100) : 0 }; if (objective.length !== questions.length) result.reviewCount = questions.length - objective.length; return result; }
 function lessonReady(progress) { return !!(progress.videoWatched && progress.quizSubmitted && progress.keyPointsOpened && progress.worksheetCompleted); }
 const XAQuizEngine = { scoreQuestion, scoreQuiz, lessonReady };
 if (typeof module !== 'undefined' && module.exports) module.exports = XAQuizEngine;

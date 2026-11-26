@@ -15,8 +15,10 @@
       lessonNumber: input.order, title: '', shortDescription: '', learningObjective: '', estimatedDurationMinutes: 0,
       standardIds: [], standardsVersion: '', standardsVerifiedAt: null, verificationStatus: 'Unverified',
       videoTitle: '', videoUrl: '', videoThumbnail: '', videoDurationSeconds: 0, videoCaptions: '', videoTranscript: '', videoAudioDescription: '',
-      quiz: { questions: [] }, keyPoints: [], vocabulary: [], commonMisconceptions: [], worksheet: null, answerKey: null,
-      passingScore: 80, prerequisiteLessonIds: [], nextLessonId: null, order: input.order, status: 'Draft'
+      slug: '', strand: '', description: '', estimatedDuration: 0, primaryTeksCode: '', supportingTeksCodes: [], standardsSource: '',
+      prerequisiteSkills: [], vocabulary: [], commonMisconceptions: [], quizStatus: 'available', worksheetStatus: 'available', answerKeyStatus: 'available',
+      videoStatus: 'coming-soon', quiz: { questions: [] }, keyPoints: [], worksheet: null, answerKey: null,
+      passingScore: 80, prerequisiteLessonIds: [], nextLessonId: null, order: input.order, contentStatus: 'draft', status: 'Draft'
     }, input);
   }
   return { GRADES, SUBJECTS, LESSON_STATUSES, STANDARD_STATUSES, lessonId, createLesson };
