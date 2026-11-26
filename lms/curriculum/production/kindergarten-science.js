@@ -9,6 +9,7 @@
   function Q(n,type,prompt,options,answer,explanation,hint,difficulty,teks,review=false){return {n,type,questionType:type,prompt,options,answer,correctAnswer:answer,acceptableAnswers:[],explanation,explain:explanation,hint,difficulty,points:1,teksCodes:teks,requiresTeacherReview:review,reviewStatus:review?'teacher-review':'auto-scored',accessibilityText:prompt};}
   function lesson(n,title,strand,teks,objective,description,vocab,keyPoints,misconception,remember,questions,worksheetQuestions){
     teks = teks.filter(code => code !== 'K.12(C)');
+    if (n === 1) teks = teks.concat(['K.4(A)', 'K.4(B)']);
     const id='kindergarten-science-lesson-'+n;
     const qs=questions.map((x,i)=>Object.assign({},x,{id:id+'-q'+(i+1),lessonId:id,grade:'kindergarten',subject:'science'}));
     const vocabulary=vocab;
