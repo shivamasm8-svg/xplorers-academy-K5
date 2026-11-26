@@ -1,0 +1,28 @@
+{
+  "batchId":"grade-2-elar",
+  "sourceUrl":"https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-tac-currently-effect/ch110a.pdf",
+  "coverageStatus":"covered",
+  "standardCount":90,
+  "lessonCount":12,
+  "quizQuestionCount":90,
+  "worksheetQuestionCount":90,
+  "answerKeyCount":12,
+  "standardsWithoutLessons":[],
+  "standardsWithoutQuizAssessment":[],
+  "standardsWithoutWorksheetPractice":[],
+  "reviewStatus":"needs-review",
+  "lessonMappings":[
+    {"lesson":1,"codes":["2.1(A)","2.1(B)","2.1(C)","2.1(D)","2.1(E)","2.2(A)(i)","2.2(A)(ii)","2.2(A)(iii)"],"quizQuestions":8,"worksheetQuestions":8,"coverage":"covered"},
+    {"lesson":2,"codes":["2.2(A)(iv)","2.2(B)(i)","2.2(B)(ii)","2.2(B)(iii)","2.2(B)(iv)","2.2(B)(v)","2.2(B)(vi)","2.2(B)(vii)"],"quizQuestions":8,"worksheetQuestions":8,"coverage":"covered"},
+    {"lesson":3,"codes":["2.2(C)(i)","2.2(C)(ii)","2.2(C)(iii)","2.2(C)(iv)","2.2(C)(v)","2.2(C)(vi)","2.2(D)","2.2(E)"],"quizQuestions":8,"worksheetQuestions":8,"coverage":"covered"},
+    {"lesson":4,"codes":["2.3(A)","2.3(B)","2.3(C)","2.3(D)","2.4","2.5","2.6(A)","2.6(B)"],"quizQuestions":8,"worksheetQuestions":8,"coverage":"covered"},
+    {"lesson":5,"codes":["2.6(C)","2.6(D)","2.6(E)","2.6(F)","2.6(G)","2.6(H)","2.6(I)","2.7(A)"],"quizQuestions":8,"worksheetQuestions":8,"coverage":"covered"},
+    {"lesson":6,"codes":["2.7(B)","2.7(C)","2.7(D)","2.7(E)","2.7(F)","2.8(A)","2.8(B)","2.8(C)"],"quizQuestions":8,"worksheetQuestions":8,"coverage":"covered"},
+    {"lesson":7,"codes":["2.8(D)","2.9(A)","2.9(B)","2.9(C)","2.9(D)(i)","2.9(D)(ii)","2.9(D)(iii)","2.9(E)(i)"],"quizQuestions":8,"worksheetQuestions":8,"coverage":"covered"},
+    {"lesson":8,"codes":["2.9(E)(ii)","2.9(F)","2.10(A)","2.10(B)","2.10(C)","2.10(D)","2.10(E)","2.10(F)"],"quizQuestions":8,"worksheetQuestions":8,"coverage":"covered"},
+    {"lesson":9,"codes":["2.11(A)","2.11(B)(i)","2.11(B)(ii)","2.11(C)","2.11(D)(i)","2.11(D)(ii)","2.11(D)(iii)","2.11(D)(iv)"],"quizQuestions":8,"worksheetQuestions":8,"coverage":"covered"},
+    {"lesson":10,"codes":["2.11(D)(v)","2.11(D)(vi)","2.11(D)(vii)","2.11(D)(viii)","2.11(D)(ix)","2.11(D)(x)","2.11(D)(xi)","2.11(E)"],"quizQuestions":8,"worksheetQuestions":8,"coverage":"covered"},
+    {"lesson":11,"codes":["2.12(A)","2.12(B)","2.12(C)","2.13(A)","2.13(B)","2.13(C)","2.13(D)","2.13(E)"],"quizQuestions":8,"worksheetQuestions":8,"coverage":"covered"},
+    {"lesson":12,"codes":["2.13(F)","2.13(G)"],"quizQuestions":2,"worksheetQuestions":2,"coverage":"covered"}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "batchId":"grade-2-elar",
+  "contentStatus":"draft",
+  "verificationStatus":"needs-review",
+  "lessonCount":12,
+  "sequence":[
+    {"lessonId":"grade-2-elar-lesson-1","lessonNumber":1,"title":"Listen, Speak, and Collaborate","strand":"oral language","objective":"I can listen, speak clearly, and build on a classmate’s idea.","passageRequirements":false,"prerequisiteLessonIds":[],"nextLessonId":"grade-2-elar-lesson-2"},
+    {"lessonId":"grade-2-elar-lesson-2","lessonNumber":2,"title":"Build and Decode Words","strand":"foundational language skills","objective":"I can use sound and syllable patterns to read unfamiliar words.","passageRequirements":false,"prerequisiteLessonIds":["grade-2-elar-lesson-1"],"nextLessonId":"grade-2-elar-lesson-3"},
+    {"lessonId":"grade-2-elar-lesson-3","lessonNumber":3,"title":"Spell, Alphabetize, and Write","strand":"foundational language skills","objective":"I can spell, alphabetize, and write words clearly.","passageRequirements":false,"prerequisiteLessonIds":["grade-2-elar-lesson-2"],"nextLessonId":"grade-2-elar-lesson-4"},
+    {"lessonId":"grade-2-elar-lesson-4","lessonNumber":4,"title":"Grow Vocabulary and Fluency","strand":"foundational language skills","objective":"I can use context and resources to understand words and read fluently.","passageRequirements":true,"prerequisiteLessonIds":["grade-2-elar-lesson-3"],"nextLessonId":"grade-2-elar-lesson-5"},
+    {"lessonId":"grade-2-elar-lesson-5","lessonNumber":5,"title":"Read Independently and Monitor Meaning","strand":"comprehension and response","objective":"I can choose a purpose, read independently, and repair confusion.","passageRequirements":true,"prerequisiteLessonIds":["grade-2-elar-lesson-4"],"nextLessonId":"grade-2-elar-lesson-6"},
+    {"lessonId":"grade-2-elar-lesson-6","lessonNumber":6,"title":"Ask Questions and Make Inferences","strand":"comprehension and response","objective":"I can ask questions, predict, infer, and connect ideas.","passageRequirements":true,"prerequisiteLessonIds":["grade-2-elar-lesson-5"],"nextLessonId":"grade-2-elar-lesson-7"},
+    {"lessonId":"grade-2-elar-lesson-7","lessonNumber":7,"title":"Respond with Evidence","strand":"comprehension and response","objective":"I can respond to sources using evidence and clear vocabulary.","passageRequirements":true,"prerequisiteLessonIds":["grade-2-elar-lesson-6"],"nextLessonId":"grade-2-elar-lesson-8"},
+    {"lessonId":"grade-2-elar-lesson-8","lessonNumber":8,"title":"Study Literary Elements","strand":"multiple genres","objective":"I can describe characters, plot, setting, and theme.","passageRequirements":true,"prerequisiteLessonIds":["grade-2-elar-lesson-7"],"nextLessonId":"grade-2-elar-lesson-9"},
+    {"lessonId":"grade-2-elar-lesson-9","lessonNumber":9,"title":"Explore Genres and Text Structures","strand":"multiple genres","objective":"I can identify genre features, organization, and persuasive choices.","passageRequirements":true,"prerequisiteLessonIds":["grade-2-elar-lesson-8"],"nextLessonId":"grade-2-elar-lesson-10"},
+    {"lessonId":"grade-2-elar-lesson-10","lessonNumber":10,"title":"Notice Author Choices","strand":"author purpose and craft","objective":"I can explain an author’s purpose, craft, and point of view.","passageRequirements":true,"prerequisiteLessonIds":["grade-2-elar-lesson-9"],"nextLessonId":"grade-2-elar-lesson-11"},
+    {"lessonId":"grade-2-elar-lesson-11","lessonNumber":11,"title":"Plan, Revise, and Edit Writing","strand":"composition","objective":"I can plan, draft, revise, edit, publish, and share writing.","passageRequirements":false,"prerequisiteLessonIds":["grade-2-elar-lesson-10"],"nextLessonId":"grade-2-elar-lesson-12"},
+    {"lessonId":"grade-2-elar-lesson-12","lessonNumber":12,"title":"Research and Share Learning","strand":"inquiry and research","objective":"I can research a question, evaluate sources, and present results.","passageRequirements":false,"prerequisiteLessonIds":["grade-2-elar-lesson-11"],"nextLessonId":null}
+  ]
+}
