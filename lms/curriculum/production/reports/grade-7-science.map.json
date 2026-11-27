@@ -1,0 +1,14 @@
+{
+  "grade": "grade-7",
+  "subject": "science",
+  "standardsSource": "https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-tac-currently-effect/ch112b.pdf",
+  "documentVersion": "Chapter 112, Subchapter B, August 2024 Update",
+  "standardSection": "§112.27 Grade 7, Adopted 2021",
+  "adoptionDate": "April 26, 2022",
+  "effectiveDate": "2024-2025 school year",
+  "verificationStatus": "needs-review",
+  "standardsCount": 52,
+  "lessonCount": 16,
+  "units": ["Scientific Practices","Recurring Themes","Matter and Energy","Force, Motion, and Energy","Earth and Space","Organisms and Environments"],
+  "coverage": "All 52 Grade 7 knowledge-and-skills codes 7.1(A)-7.14(B) are mapped to lessons."
+}

@@ -1,0 +1,5 @@
+{
+  "batch": "grade-8-elar",
+  "status": "passed",
+  "checks": {"uniqueLessonIds": true, "uniqueSlugs": true, "completeStandardsCoverage": true, "fiveQuestionsPerLesson": true, "oneCorrectAnswerPerQuestion": true, "quizAnswerAlignment": true, "worksheetAnswerKeyAlignment": true, "originalShortPassages": true, "draftMetadata": true, "developmentOnly": true, "comingSoonVideoHasNoFakeUrl": true, "validPreviousNextReferences": true}
+}

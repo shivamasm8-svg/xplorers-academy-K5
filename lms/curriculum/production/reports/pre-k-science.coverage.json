@@ -1,0 +1,7 @@
+{
+  "framework": "2022 Texas Prekindergarten Guidelines",
+  "source": "https://tea.texas.gov/educators/early-childhood-education/2022-texas-pkg-comprehensive-guide.pdf",
+  "officialMappings": ["PK4.VI.A.1", "PK4.VI.A.2", "PK4.VI.A.3", "PK4.VI.B.1", "PK4.VI.B.3", "PK4.VI.C.1", "PK4.VI.C.2", "PK4.VI.C.3", "PK4.VI.C.4"],
+  "internalMappings": [],
+  "status": "needs-review"
+}

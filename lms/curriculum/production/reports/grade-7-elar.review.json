@@ -1,0 +1,6 @@
+{
+  "batch": "grade-7-elar",
+  "academicReviewRequired": true,
+  "items": ["Confirm each lesson's TEKS-to-instruction alignment against the current TEA text.","Review question difficulty, distractors, and open-response worksheet rubric.","Review accessibility wording and route visibility before publication.","Confirm all draft content before changing verificationStatus from needs-review."],
+  "source": "https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-tac-currently-effect/ch110b.pdf"
+}

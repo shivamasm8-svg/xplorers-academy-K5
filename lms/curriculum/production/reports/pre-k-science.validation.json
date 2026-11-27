@@ -1,0 +1,10 @@
+{
+  "grade": "pre-k",
+  "subject": "science",
+  "lessons": 15,
+  "questions": 75,
+  "questionsPerLesson": 5,
+  "contentStatus": "draft",
+  "verificationStatus": "needs-review",
+  "checks": ["unique lesson ids", "unique slugs", "five questions per lesson", "one correct answer per question", "answer keys match quiz answers", "valid official guideline references", "oral administration", "shared quiz schema", "worksheet and answer key present"]
+}

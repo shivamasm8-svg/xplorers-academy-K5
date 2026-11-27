@@ -1,0 +1,5 @@
+{
+  "batchId":"grade-6-science","lessons":16,"questions":80,"questionsPerLesson":5,"standards":49,
+  "status":"passed","contentStatus":"draft","verificationStatus":"needs-review",
+  "checks":["unique ids","unique slugs","all official standard references registered","five questions per lesson","one correct answer per question","answer-key alignment","worksheet-to-answer-key alignment","shared quiz schema","draft-only status"]
+}

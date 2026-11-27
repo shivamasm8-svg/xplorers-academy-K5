@@ -1,0 +1,10 @@
+{
+  "grade": "pre-k",
+  "subject": "science",
+  "framework": "2022 Texas Prekindergarten Guidelines",
+  "source": "https://tea.texas.gov/educators/early-childhood-education/2022-texas-pkg-comprehensive-guide.pdf",
+  "contentStatus": "draft",
+  "verificationStatus": "needs-review",
+  "lessons": 15,
+  "sequence": ["senses", "living things", "plants", "animals", "weather", "seasons", "day and night", "sky objects", "object properties", "sorting", "motion", "earth materials", "resources", "environmental care", "investigation and safety"]
+}

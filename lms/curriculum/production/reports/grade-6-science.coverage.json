@@ -1,0 +1,6 @@
+{
+  "batchId":"grade-6-science",
+  "source":"https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-tac-currently-effect/ch112b.pdf",
+  "status":"needs-review","totalStandards":49,"coveredStandards":49,"missingStandards":[],
+  "coverage":[{"unit":"Scientific Practices","codes":["6.1(A)","6.1(B)","6.1(C)","6.1(D)","6.1(E)","6.1(F)","6.1(G)","6.1(H)","6.2(A)","6.2(B)","6.2(C)","6.2(D)","6.3(A)","6.3(B)","6.3(C)","6.4(A)","6.4(B)","6.4(C)","6.5(A)","6.5(B)","6.5(C)","6.5(D)","6.5(E)","6.5(F)","6.5(G)"]},{"unit":"Matter and Energy","codes":["6.6(A)","6.6(B)","6.6(C)","6.6(D)","6.6(E)"]},{"unit":"Force, Motion, and Energy","codes":["6.7(A)","6.7(B)","6.7(C)","6.8(A)","6.8(B)","6.8(C)"]},{"unit":"Earth and Space","codes":["6.9(A)","6.9(B)","6.10(A)","6.10(B)","6.10(C)","6.11(A)","6.11(B)"]},{"unit":"Organisms and Environments","codes":["6.12(A)","6.12(B)","6.12(C)","6.13(A)","6.13(B)","6.13(C)"]}]
+}
