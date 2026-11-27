@@ -20,7 +20,8 @@ App.bar=(p,x)=>`<div class="bar ${x?'x':''}"><i style="width:${Math.max(0,Math.m
 App.render=function(){
   const me=App.me();const root=$('#app');
   if(!me){root.innerHTML=loginHTML();return wireLogin()}
-  const curriculumRoute=window.XACurriculum&&XACurriculum.match(location.pathname);
+  const routedPath=new URLSearchParams(location.search).get('route')||location.pathname;
+  const curriculumRoute=window.XACurriculum&&XACurriculum.match(routedPath);
   if(curriculumRoute){root.innerHTML=XACurriculum.render(curriculumRoute,me);return}
   const V=App.views[me.role];if(!App.tab||!V.tabs.find(t=>t[0]===App.tab))App.tab=V.tabs[0][0];
   root.innerHTML=`<div class="top"><div class="logo">🪐 <span>Xplorers LMS</span></div><span class="pill info">${me.role}</span><a class="small noprint" href="../index.html">← Academy hub</a><div class="sp"></div>
