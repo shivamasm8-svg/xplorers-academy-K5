@@ -26,7 +26,7 @@
   function quiz(l){
     var me=App.me&&App.me();
     if(l.grade==='pre-k'&&window.PreKQuizAdapter&&PreKQuizAdapter.available(l)){
-      PreKQuizAdapter.open(l,me,function(res){var p=progress(l);save(l,{quizSubmitted:true,quizScore:res.pct,quizAttempts:p.quizAttempts+1});});
+      PreKQuizAdapter.open(l,me,function(res){var p=progress(l);save(l.id,{quizSubmitted:true,quizScore:res.pct,quizAttempts:p.quizAttempts+1});});
       return;
     }
     if(l.legacyQuizId&&window.LegacyMathQuizAdapter&&LegacyMathQuizAdapter.available(l)){
