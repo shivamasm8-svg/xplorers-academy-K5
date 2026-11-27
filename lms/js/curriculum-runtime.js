@@ -25,6 +25,10 @@
   function wireLesson(l,prev,next){wire();document.querySelector('#watch')?.addEventListener('click',function(){save(l.id,{videoWatched:true});App.render();});document.querySelector('#open-points')?.addEventListener('click',function(){save(l.id,{keyPointsOpened:true});App.render();});document.querySelector('#worksheet-done')?.addEventListener('click',function(){save(l.id,{worksheetCompleted:true});finish(l);App.render();});document.querySelector('#print-worksheet')?.addEventListener('click',function(){print();});document.querySelector('#subject')?.addEventListener('click',function(){go(url(l.grade,l.subject));});document.querySelector('#prev')?.addEventListener('click',function(){if(prev)go(url(prev.grade,prev.subject,'lesson-'+prev.order));});document.querySelector('#next')?.addEventListener('click',function(){if(next)go(url(next.grade,next.subject,'lesson-'+next.order));});document.querySelector('#start-quiz')?.addEventListener('click',function(){quiz(l);});document.querySelector('#retry')?.addEventListener('click',function(){quiz(l);});}
   function quiz(l){
     var me=App.me&&App.me();
+    if(l.grade==='pre-k'&&window.PreKQuizAdapter&&PreKQuizAdapter.available(l)){
+      PreKQuizAdapter.open(l,me,function(res){var p=progress(l);save(l,{quizSubmitted:true,quizScore:res.pct,quizAttempts:p.quizAttempts+1});});
+      return;
+    }
     if(l.legacyQuizId&&window.LegacyMathQuizAdapter&&LegacyMathQuizAdapter.available(l)){
       LegacyMathQuizAdapter.open(l,me,function(res){var p=progress(l);save(l,{quizSubmitted:true,quizScore:res.pct,quizAttempts:p.quizAttempts+1});});
       return;

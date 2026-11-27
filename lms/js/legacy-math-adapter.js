@@ -22,23 +22,34 @@
     n.accessibilityText = q.accessibilityText || q.altText || '';
     return n;
   }
+  function openCanonical(lesson, student, after) {
+    if (!window.App || !App.playQuiz || !lesson || !lesson.quiz || !Array.isArray(lesson.quiz.questions) || !lesson.quiz.questions.length) return false;
+    var quiz = {
+      id: lesson.id,
+      title: lesson.title,
+      gradeId: lesson.grade,
+      teks: (lesson.teksTags || lesson.guidelineIdentifiers || []).join(', '),
+      questions: lesson.quiz.questions.map(normalizeQuestion),
+      deferredCheck: true,
+      curriculumMeta: { subject: lesson.subject, teksTags: lesson.teksTags || lesson.guidelineIdentifiers || [] }
+    };
+    App.playQuiz(student, quiz, 'selfpaced', null, false, after);
+    return true;
+  }
+  window.PreKQuizAdapter = {
+    available: function (lesson) {
+      return !!(lesson && lesson.grade === 'pre-k' && lesson.quiz && Array.isArray(lesson.quiz.questions) && lesson.quiz.questions.length);
+    },
+    open: function (lesson, student, after) {
+      return this.available(lesson) && openCanonical(lesson, student, after);
+    }
+  };
   window.SharedQuizAdapter = {
     available: function (lesson) {
       return !!(lesson && lesson.quiz && Array.isArray(lesson.quiz.questions) && lesson.quiz.questions.length);
     },
     open: function (lesson, student, after) {
-      if (!window.App || !App.playQuiz || !this.available(lesson)) return false;
-      var quiz = {
-        id: lesson.id,
-        title: lesson.title,
-        gradeId: lesson.grade,
-        teks: (lesson.teksTags || []).join(', '),
-        questions: lesson.quiz.questions.map(normalizeQuestion),
-        deferredCheck: true,
-        curriculumMeta: { subject: lesson.subject, teksTags: lesson.teksTags || [] }
-      };
-      App.playQuiz(student, quiz, 'homework', null, false, after);
-      return true;
+      return this.available(lesson) && openCanonical(lesson, student, after);
     }
   };
 }());
