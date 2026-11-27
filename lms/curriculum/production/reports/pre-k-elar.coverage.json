@@ -1,0 +1,10 @@
+{
+  "framework": "2022 Texas Prekindergarten Guidelines",
+  "source": "https://tea.texas.gov/educators/early-childhood-education/2022-texas-pkg-comprehensive-guide.pdf",
+  "domainCoverage": {
+    "Emergent Literacy: Language and Communication": ["PK4.II.A.1", "PK4.II.A.2", "PK4.II.B.2", "PK4.II.D.1", "PK4.II.D.3"],
+    "Emergent Literacy: Reading": ["PK4.III.B.5", "PK4.III.B.6", "PK4.III.B.7", "PK4.III.C.1", "PK4.III.C.2", "PK4.III.D.1", "PK4.III.D.3", "PK4.III.D.4", "PK4.III.E.1", "PK4.III.E.2"],
+    "Emergent Literacy: Writing": ["PK4.IV.A.1", "PK4.IV.C.1", "PK4.IV.C.4"]
+  },
+  "status": "needs-review"
+}

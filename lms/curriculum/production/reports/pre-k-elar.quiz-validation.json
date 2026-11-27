@@ -1,0 +1,11 @@
+{
+  "grade": "pre-k",
+  "subject": "elar",
+  "lessonCount": 10,
+  "questionCount": 40,
+  "questionTypes": ["mc", "tf", "order"],
+  "contentStatus": "draft",
+  "verificationStatus": "needs-review",
+  "reviewStatus": "pending",
+  "checks": ["quiz per lesson", "correct answer", "explanation", "unique question ids", "unique choices per question", "accessibility text", "valid lesson references", "development-only visibility"]
+}

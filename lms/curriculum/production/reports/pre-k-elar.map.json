@@ -1,0 +1,11 @@
+{
+  "grade": "pre-k",
+  "subject": "elar",
+  "displaySubject": "English",
+  "framework": "2022 Texas Prekindergarten Guidelines",
+  "source": "https://tea.texas.gov/educators/early-childhood-education/2022-texas-pkg-comprehensive-guide.pdf",
+  "verificationStatus": "needs-review",
+  "contentStatus": "draft",
+  "lessons": 10,
+  "sequence": ["oral language and listening", "phonological awareness", "alphabet knowledge", "concepts of print", "comprehension of text", "emergent writing"]
+}
