@@ -4,6 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Xplorers LMS · Xplorers Academy</title>
+<script>
+(function () {
+  var marker = '/lms/';
+  var at = location.pathname.indexOf(marker);
+  var base = at >= 0 ? location.pathname.slice(0, at) + marker : marker;
+  document.write('<base href="' + base.replace(/"/g, '&quot;') + '">');
+}());
+</script>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>

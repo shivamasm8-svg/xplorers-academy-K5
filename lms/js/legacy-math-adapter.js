@@ -15,7 +15,11 @@
     var n = Object.assign({}, q);
     n.type = q.type || q.questionType || 'mc';
     n.options = q.options || q.choices;
+    n.answer = q.answer !== undefined ? q.answer : q.correctAnswer;
     n.explain = q.explain || q.explanation || '';
+    n.passage = q.passage || q.passageData;
+    n.media = q.media || q.visual || '';
+    n.accessibilityText = q.accessibilityText || q.altText || '';
     return n;
   }
   window.SharedQuizAdapter = {
