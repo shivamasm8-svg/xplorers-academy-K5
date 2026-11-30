@@ -38,7 +38,7 @@
   }
   window.PreKQuizAdapter = {
     available: function (lesson) {
-      return !!(lesson && (lesson.grade === 'pre-k' || lesson.grade === 'kindergarten' || lesson.grade === 'grade-1' || lesson.grade === 'grade-2' || lesson.grade === 'grade-3' || lesson.grade === 'grade-4' || lesson.grade === 'grade-5' || lesson.grade === 'grade-6' || lesson.grade === 'grade-7') && lesson.quiz && Array.isArray(lesson.quiz.questions) && lesson.quiz.questions.length);
+      return !!(lesson && (lesson.grade === 'pre-k' || lesson.grade === 'kindergarten' || lesson.grade === 'grade-1' || lesson.grade === 'grade-2' || lesson.grade === 'grade-3' || lesson.grade === 'grade-4' || lesson.grade === 'grade-5' || lesson.grade === 'grade-6' || lesson.grade === 'grade-7' || lesson.grade === 'grade-8') && lesson.quiz && Array.isArray(lesson.quiz.questions) && lesson.quiz.questions.length);
     },
     open: function (lesson, student, after, onUpdate, retry) {
       if (!this.available(lesson)) return false;
