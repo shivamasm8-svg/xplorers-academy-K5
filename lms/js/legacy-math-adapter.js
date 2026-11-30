@@ -41,7 +41,34 @@
       return !!(lesson && lesson.grade === 'pre-k' && lesson.quiz && Array.isArray(lesson.quiz.questions) && lesson.quiz.questions.length);
     },
     open: function (lesson, student, after) {
-      return this.available(lesson) && openCanonical(lesson, student, after);
+      if (!this.available(lesson)) return false;
+      if (!window.FrontPageInteractiveQuiz) return openCanonical(lesson, student, after);
+      return FrontPageInteractiveQuiz.open({
+        lesson: lesson,
+        student: student,
+        onFinish: function (res) {
+          var r = null;
+          if (student && DB.recordAttempt) r = DB.recordAttempt({
+            studentId: student.id,
+            assignmentId: null,
+            kind: 'quiz',
+            refId: lesson.id,
+            gradeId: lesson.grade,
+            teks: (lesson.teksTags || []).join(', '),
+            mode: 'selfpaced',
+            score: res.score,
+            total: res.total,
+            pct: res.pct,
+            responses: res.responses,
+            secs: res.secs,
+            warnings: 0,
+            xp: res.xp
+          });
+          if (r) App.toast('Saved ' + res.pct + '% · +' + r.gained + ' XP');
+          if (after) after(res);
+          App.render();
+        }
+      });
     }
   };
   window.SharedQuizAdapter = {
