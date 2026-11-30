@@ -28,6 +28,7 @@ assert.ok(renderer.includes('FrontPageInteractiveQuiz'));
 assert.ok(renderer.includes('AudioContext'));
 assert.ok(renderer.includes('onpointerdown') && renderer.includes('onpointerup'));
 assert.ok(adapter.includes('FrontPageInteractiveQuiz.open'));
-assert.ok(runtime.includes("if(l.grade==='pre-k')"));
+// Exercise adapter dispatch and the unavailable-renderer path for both grades.
+require('./pre_k_quiz_unification_test');
 assert.ok(runtime.includes("'xa.lesson.'+id"));
 console.log('PASS all six Pre-K Math quizzes use the canonical interactive renderer contract');

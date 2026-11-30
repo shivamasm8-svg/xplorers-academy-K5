@@ -7,8 +7,8 @@ const context = { window: {}, document: { querySelector: () => box }, console: {
 context.window.App = context.App;
 vm.createContext(context);
 vm.runInContext(fs.readFileSync('lms/js/legacy-math-adapter.js', 'utf8'), context);
-for (const subject of ['math', 'elar', 'science']) {
-  const lesson = { id: `pre-k-${subject}-lesson-1`, grade: 'pre-k', subject, quiz: { questions: [{ prompt: 'Question', options: ['Yes'], answer: 0 }] } };
+for (const grade of ['pre-k', 'kindergarten']) for (const subject of ['math', 'elar', 'science']) {
+  const lesson = { id: `${grade}-${subject}-lesson-1`, grade, subject, quiz: { questions: [{ prompt: 'Question', options: ['Yes'], answer: 0 }] } };
   assert.strictEqual(context.window.PreKQuizAdapter.open(lesson, null, null), false);
   assert.match(box.textContent, /Development error/);
   let received;
@@ -18,4 +18,5 @@ for (const subject of ['math', 'elar', 'science']) {
   delete context.window.FrontPageInteractiveQuiz;
 }
 assert.deepStrictEqual(calls, []);
-console.log('PASS all Pre-K subjects require the interactive renderer without falling back to the old player');
+assert.strictEqual(context.window.PreKQuizAdapter.available({grade:'grade-1',quiz:{questions:[{}]}}), false);
+console.log('PASS Pre-K and Kindergarten subjects require the interactive renderer without falling back to the old player');
