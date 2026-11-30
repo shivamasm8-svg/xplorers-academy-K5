@@ -40,7 +40,7 @@
     available: function (lesson) {
       return !!(lesson && lesson.grade === 'pre-k' && lesson.quiz && Array.isArray(lesson.quiz.questions) && lesson.quiz.questions.length);
     },
-    open: function (lesson, student, after, onUpdate) {
+    open: function (lesson, student, after, onUpdate, retry) {
       if (!this.available(lesson)) return false;
       if (!window.FrontPageInteractiveQuiz || typeof FrontPageInteractiveQuiz.open !== 'function') {
         var box = document.querySelector('#quiz-step');
@@ -52,6 +52,7 @@
         lesson: lesson,
         student: student,
         onUpdate: onUpdate,
+        retry: retry,
         onFinish: function (res) {
           var r = null;
           if (student && DB.recordAttempt) r = DB.recordAttempt({
