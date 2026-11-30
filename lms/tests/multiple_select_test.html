@@ -1,0 +1,18 @@
+<!doctype html><meta charset="utf-8"><title>Multiple-select quiz test</title>
+<pre id="report">Running…</pre>
+<script>window.Player={esc:s=>String(s==null?'':s)};</script>
+<script src="../js/front-page-quiz.js"></script>
+<script>
+try {
+  function assert(x,m){if(!x)throw Error(m)}
+  for(const type of ['multiple','multiple-select','multi','checkbox']) {
+    let result; FrontPageInteractiveQuiz.open({lesson:{title:'Test',quiz:{questions:[{id:type,type,prompt:'Choose',options:['a','b','c'],answer:[0,2],explain:'Explanation'}]}},onFinish:r=>result=r});
+    const root=document.querySelector('.front-page-quiz-root'), check=root.querySelector('.fpi-check'), options=root.querySelectorAll('.fpi-opts button');
+    assert(check.disabled,'initial gating');options[2].click();options[0].click();assert(!check.disabled,'selection gating');options[1].click();options[1].click();check.click();
+    assert(root.querySelector('.fpi-good'),'exact set in reverse order');assert(root.querySelector('.fpi-explain').textContent.includes('Explanation'),'explanation');assert([...options].every(b=>b.disabled),'locked');root.querySelector('.fpi-next').click();root.querySelector('#fpi-done').click();assert(result.responses[0].correct,'saved correct');
+    FrontPageInteractiveQuiz.open({lesson:{title:'Test',quiz:{questions:[{id:type,type,prompt:'Choose',options:['a','b','c'],answer:[0,2],explain:'Explanation'}]}},onFinish:()=>{}});
+    const wrong=document.querySelector('.front-page-quiz-root');wrong.querySelector('.fpi-opts button').click();wrong.querySelector('.fpi-check').click();assert(wrong.querySelector('.fpi-bad'),'incomplete set graded correct');wrong.querySelector('.fpi-next').click();assert(!wrong.querySelector('#fpi-retry').disabled,'retry missing');wrong.querySelector('#fpi-retry').click();assert(wrong.querySelector('.fpi-prompt').textContent==='Choose','retry question');wrong.querySelector('.fpi-exit').click();
+  }
+  document.querySelector('#report').textContent='PASS multiple-select behavior';document.querySelector('#report').dataset.status='pass';
+} catch(e) {document.querySelector('#report').textContent='FAIL '+e.stack;document.querySelector('#report').dataset.status='fail'}
+</script>
