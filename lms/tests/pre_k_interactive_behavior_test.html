@@ -1,0 +1,31 @@
+<!doctype html><meta charset="utf-8"><title>Pre-K quiz behavior tests</title>
+<pre id="report">Running…</pre>
+<script>window.Player={esc:s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),open:()=>{throw Error('old player called')}}; window.App={playQuiz:()=>{throw Error('fallback called')},render:()=>{}};</script>
+<script src="../js/legacy-math-adapter.js"></script><script src="../js/front-page-quiz.js"></script>
+<script>
+(function(){
+  const report=document.getElementById('report'), soundKey='xa.frontPageQuiz.soundMuted', oldSound=localStorage.getItem(soundKey);
+  function assert(x,m){if(!x)throw Error(m)}
+  function click(s){const e=document.querySelector(s);assert(e,'missing '+s);e.click()}
+  try {
+    for(const subject of ['elar','science']) {
+      let result, updates=[], lesson={id:'pre-k-'+subject+'-lesson-1',grade:'pre-k',subject,title:'Test',quiz:{questions:[
+        {id:'one',type:'mc',prompt:'Choose',options:['yes','no'],answer:0,explain:'First explanation'},
+        {id:'two',type:'input',prompt:'Type',answer:'ok',explain:'Input explanation'},
+        {id:'three',type:'order',prompt:'Order',items:['A','B'],explain:'Order explanation'},
+        {id:'four',type:'match',prompt:'Match',pairs:[['A','1'],['B','2']],explain:'Match explanation'}]}};
+      assert(PreKQuizAdapter.open(lesson,null,r=>{result=r},r=>updates.push(r)), 'adapter did not open');
+      assert(document.querySelector('.fpi-check').disabled && document.querySelector('.fpi-next').disabled,'initial gating');
+      click('.fpi-opts [data-k="1"]');click('.fpi-check');assert(document.querySelector('.fpi-explain').textContent.includes('First explanation'),'incorrect explanation');click('.fpi-next');
+      const input=document.querySelector('.fpi-ans');assert(document.querySelector('.fpi-check').disabled,'empty input enabled');input.value='ok';input.dispatchEvent(new Event('input'));click('.fpi-check');assert(input.disabled,'input not locked');assert(document.querySelector('.fpi-explain').textContent.includes('Input explanation'),'correct explanation');click('.fpi-next');
+      assert(document.querySelector('.fpi-check').disabled,'ordering enabled');let chips=document.querySelectorAll('.fpi-orow .fpi-chip');chips[0].click();chips[1].click();assert(!document.querySelector('.fpi-check').disabled,'order not enabled');click('.fpi-check');click('.fpi-next');
+      assert(document.querySelector('.fpi-check').disabled,'matching enabled');for(let i=0;i<2;i++){click('.fpi-mpool .fpi-chip');click('.fpi-mslot[data-i="'+i+'"]')}assert(!document.querySelector('.fpi-check').disabled,'matching not enabled');click('.fpi-check');click('.fpi-next');
+      assert(document.querySelector('.fpi-results'),'missing results');assert(updates.length===1 && !updates[0].responses[0].correct,'initial result not saved');click('#fpi-retry');assert(document.querySelector('.fpi-prompt').textContent==='Choose','retry did not start with incorrect question');click('.fpi-opts [data-k="0"]');click('.fpi-check');click('.fpi-next');
+      while(!document.querySelector('.fpi-results')){let chips=document.querySelectorAll('.fpi-orow .fpi-chip');if(chips.length){chips[0].click();chips[1].click()}else{for(let i=0;i<2;i++){click('.fpi-mpool .fpi-chip');click('.fpi-mslot[data-i="'+i+'"]')}}click('.fpi-check');click('.fpi-next')}
+      assert(updates.length===2 && updates[1].responses[0].correct,'retried result not saved');click('#fpi-done');assert(result.responses[0].id==='one' && result.responses[0].correct,'retry result was not updated');
+    }
+    report.textContent='PASS Pre-K renderer behavior'; report.dataset.status='pass';
+  } catch(e) {report.textContent='FAIL '+e.stack;report.dataset.status='fail'}
+  finally {if(oldSound===null)localStorage.removeItem(soundKey);else localStorage.setItem(soundKey,oldSound)}
+}());
+</script>

@@ -40,12 +40,18 @@
     available: function (lesson) {
       return !!(lesson && lesson.grade === 'pre-k' && lesson.quiz && Array.isArray(lesson.quiz.questions) && lesson.quiz.questions.length);
     },
-    open: function (lesson, student, after) {
+    open: function (lesson, student, after, onUpdate) {
       if (!this.available(lesson)) return false;
-      if (!window.FrontPageInteractiveQuiz) return openCanonical(lesson, student, after);
+      if (!window.FrontPageInteractiveQuiz || typeof FrontPageInteractiveQuiz.open !== 'function') {
+        var box = document.querySelector('#quiz-step');
+        if (box) box.textContent = 'Development error: the Pre-K interactive quiz renderer is unavailable.';
+        console.error('Pre-K interactive quiz renderer is unavailable for ' + lesson.id);
+        return false;
+      }
       return FrontPageInteractiveQuiz.open({
         lesson: lesson,
         student: student,
+        onUpdate: onUpdate,
         onFinish: function (res) {
           var r = null;
           if (student && DB.recordAttempt) r = DB.recordAttempt({
