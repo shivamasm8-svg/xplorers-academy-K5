@@ -18,6 +18,7 @@ const ROOT=path.resolve(__dirname,'..','..');            // Xplorers Academy fol
 const DATA_DIR=process.env.XP_DATA||path.join(__dirname,'data');
 const DOC_FILE=path.join(DATA_DIR,'school.json');
 const KV_TTL=6*3600e3;
+const Worksheets=require('./interactive-worksheets.js').create(DATA_DIR);
 fs.mkdirSync(DATA_DIR,{recursive:true});
 
 let state={rev:0,doc:null};
@@ -138,6 +139,7 @@ async function api(req,res,u){
   if(p==='/api/kv'&&M==='GET'){const pre=u.searchParams.get('prefix')||'';const out={};kv.forEach((x,k)=>{if(k.startsWith(pre))out[k]=x.v});return send(res,200,out)}
   if(p==='/api/kv'&&M==='POST'){const b=await body(req);if(typeof b.k!=='string'||!b.k.startsWith('xpLive.')||b.k.length>200)return send(res,400,{error:'bad key'});
     if(b.v==null)kv.delete(b.k);else{const v=String(b.v);if(v.length>200e3)return send(res,400,{error:'too large'});kv.set(b.k,{v,t:Date.now()})}return send(res,200,{ok:true})}
+  {const w=await Worksheets.handle(p,M,me,u,()=>body(req));if(w)return send(res,w.code,w.body)}
   if(p==='/api/info')return send(res,200,{name:'Xplorers LMS school server',rev:state.rev,users:users().length,addresses:me.role==='teacher'?lan():[]});
   send(res,404,{error:'not found'});
 }
