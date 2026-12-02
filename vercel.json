@@ -1,0 +1,22 @@
+{
+  "redirects": [
+    { "source": "/", "destination": "/lms/", "permanent": false }
+  ],
+  "rewrites": [
+    { "source": "/lms/academic-hub", "destination": "/lms/index.html" },
+    { "source": "/lms/academic-hub/:path*", "destination": "/lms/index.html" },
+    { "source": "/academic-hub/:path*", "destination": "/lms/index.html" },
+    { "source": "/lms/:grade(pre-k|kindergarten|grade-[1-8])/:path*", "destination": "/lms/index.html" },
+    { "source": "/:grade(pre-k|kindergarten|grade-[1-8])/:path*", "destination": "/lms/index.html" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow" },
+        { "key": "Cache-Control", "value": "no-cache" }
+      ]
+    }
+  ]
+}

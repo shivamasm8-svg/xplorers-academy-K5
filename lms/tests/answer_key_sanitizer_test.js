@@ -1,0 +1,16 @@
+'use strict';
+const assert = require('assert');
+const { splitLessons } = require('../server/answer-key-sanitizer.js');
+const source = [{ id: 'grade-1-elar-lesson-1', quiz: { questions: [{ id: 'q1', answer: 1, explanation: 'quiz feedback' }] }, worksheet: { instructions: 'Write.', questions: [{ prompt: 'Question', answer: 'private', explanation: 'private explanation', acceptable: 'alternative' }] }, answerKey: { answers: ['private'], teacherNotes: 'private guidance' } }];
+const snapshot = JSON.stringify(source);
+const output = splitLessons(source), again = splitLessons(source);
+assert.deepStrictEqual(output, again, 'output must be deterministic');
+assert.strictEqual(JSON.stringify(source), snapshot, 'input must not be modified');
+assert.deepStrictEqual(output.lessons[0].quiz, source[0].quiz, 'quiz data must be unchanged');
+assert.deepStrictEqual(output.lessons[0].worksheet.questions, [{ prompt: 'Question' }]);
+assert.strictEqual(output.lessons[0].answerKey, undefined);
+assert.deepStrictEqual(output.registry[source[0].id].answerKey, source[0].answerKey);
+assert.deepStrictEqual(output.registry[source[0].id].worksheet[0].fields, { answer: 'private', explanation: 'private explanation', acceptable: 'alternative' });
+assert.throws(() => splitLessons([source[0], source[0]]), /Duplicate lesson ID/);
+assert.throws(() => splitLessons([{ id: '../private' }]), /Invalid lesson ID/);
+console.log('PASS worksheet answer-key separation preserves quiz data');

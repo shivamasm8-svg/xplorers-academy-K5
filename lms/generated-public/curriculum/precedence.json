@@ -1,0 +1,37 @@
+[
+  {
+    "id": "grade-1-science-lesson-1",
+    "excludedSource": "pilots",
+    "authoritativeSource": "grade-1-science"
+  },
+  {
+    "id": "grade-3-elar-lesson-1",
+    "excludedSource": "pilots",
+    "authoritativeSource": "grade-3-elar"
+  },
+  {
+    "id": "grade-3-science-lesson-1",
+    "excludedSource": "pilots",
+    "authoritativeSource": "grade-3-science"
+  },
+  {
+    "id": "kindergarten-elar-lesson-1",
+    "excludedSource": "nonmath-pilots",
+    "authoritativeSource": "kindergarten-elar"
+  },
+  {
+    "id": "kindergarten-science-lesson-1",
+    "excludedSource": "nonmath-pilots",
+    "authoritativeSource": "kindergarten-science"
+  },
+  {
+    "id": "grade-5-elar-lesson-1",
+    "excludedSource": "nonmath-pilots",
+    "authoritativeSource": "grade-5-elar"
+  },
+  {
+    "id": "grade-5-science-lesson-1",
+    "excludedSource": "nonmath-pilots",
+    "authoritativeSource": "grade-5-science"
+  }
+]

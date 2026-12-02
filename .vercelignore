@@ -1,0 +1,5 @@
+# Never deploy the repository root: it holds source curriculum, answer keys and PDFs.
+# Deploy only the sanitized Preview artifact:
+#   node lms/server/prepare-static-preview.js <new folder outside the repo>
+#   cd <that folder> && vercel deploy
+/*

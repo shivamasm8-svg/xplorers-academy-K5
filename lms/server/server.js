@@ -1,5 +1,5 @@
 /* Xplorers LMS school server — zero dependencies (Node 18+).
-   Serves the whole Xplorers Academy folder and a sync API so every device on the school Wi-Fi shares one database.
+   Serves only allowlisted student-safe files (see public-assets.js) and a sync API so every device on the school Wi-Fi shares one database.
    Everyone signs in: teachers with email + password, students with class code + PIN, parents with family code + PIN.
    Each person only receives (and may only change) the records they are allowed to see.
    Run:  node lms/server/server.js   (or double-click Start-LMS-Server.cmd)
@@ -10,6 +10,7 @@
 const http=require('http'),fs=require('fs'),path=require('path'),os=require('os');
 const Core=require('../js/sync-core.js');
 const Auth=require('./auth.js');
+const PublicAssets=require('./public-assets.js');
 
 const args=process.argv.slice(2);
 const PORT=+(process.env.XP_PORT||args.find(a=>/^\d+$/.test(a))||8080);
@@ -149,15 +150,14 @@ const server=http.createServer(async(req,res)=>{
     if(req.method==='OPTIONS')return send(res,204,'');
     if(u.pathname.startsWith('/api/'))return await api(req,res,u);
     if(u.pathname==='/')return res.writeHead(302,{Location:'/lms/'}).end();
-    let rel=decodeURIComponent(u.pathname);if(rel.endsWith('/'))rel+='index.html';
-    const f=path.resolve(ROOT,'.'+rel);
-    if(!f.startsWith(ROOT+path.sep))return send(res,403,{error:'forbidden'});
-    if(f.startsWith(path.resolve(DATA_DIR))||f.startsWith(__dirname+path.sep))return send(res,403,{error:'forbidden'});   // never serve the database or server folder
-    fs.stat(f,(e,st)=>{if(e||!st.isFile()){
-      // History routes use the LMS shell; the client validates the grade, subject, and lesson.
-      if(/^\/(?:lms\/)?(?:academic-hub(?:\/(pre-k|kindergarten|grade-[1-8]))?(\/(math|elar|science)(\/[^/]+)?)?|(?:pre-k|kindergarten|grade-[1-8])(\/(math|elar|science)(\/[^/]+)?)?)\/?$/.test(u.pathname)) return fs.createReadStream(path.join(ROOT,'lms','index.html')).on('open',()=>{res.writeHead(200,{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-cache'});}).pipe(res);
-      return send(res,404,'Not found','text/plain');}
-      res.writeHead(200,{'Content-Type':MIME[path.extname(f).toLowerCase()]||'application/octet-stream','Content-Length':st.size,'Cache-Control':'no-cache','X-Content-Type-Options':'nosniff'});fs.createReadStream(f).pipe(res)});
+    let rel;try{rel=decodeURIComponent(u.pathname)}catch(_){return send(res,400,'Bad request','text/plain')}
+    if(rel.endsWith('/'))rel+='index.html';
+    // Allowlist only: source curriculum, answer keys, PDFs, server files, data, Git and env files are never served.
+    const asset=PublicAssets.resolve(rel),data=asset&&PublicAssets.read(asset);
+    if(data){res.writeHead(200,{'Content-Type':MIME[path.extname(asset.file).toLowerCase()]||'application/octet-stream','Content-Length':data.length,'Cache-Control':'no-cache','X-Content-Type-Options':'nosniff'});return res.end(data)}
+    // History routes use the LMS shell; the client validates the grade, subject, and lesson.
+    if(/^\/(?:lms\/)?(?:academic-hub(?:\/(pre-k|kindergarten|grade-[1-8]))?(\/(math|elar|science)(\/[^/]+)?)?|(?:pre-k|kindergarten|grade-[1-8])(\/(math|elar|science)(\/[^/]+)?)?)\/?$/.test(u.pathname)){const shell=fs.readFileSync(path.join(ROOT,'lms','index.html'));res.writeHead(200,{'Content-Type':'text/html; charset=utf-8','Content-Length':shell.length,'Cache-Control':'no-cache','X-Content-Type-Options':'nosniff'});return res.end(shell)}
+    return send(res,404,'Not found','text/plain');
   }catch(e){send(res,500,{error:String(e.message||e)})}
 });
 

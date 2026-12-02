@@ -3,7 +3,7 @@
 const esc=App.esc;let PR={grade:null};
 const itemTitle=t=>{const it=t.kind==='quiz'?DB.quiz(t.refId):DB.WS[t.refId];return it?it.title:t.refId};
 function startAssignment(s,a){const it=DB.item(a);if(!it)return App.toast('This activity is no longer available',1);
-  if(a.kind==='worksheet'){if(a.mode==='paper'){App.modal(`<h2>🖨 ${esc(it.title)}</h2><p>This is a <b>paper assignment</b>. Print it, solve it, and hand it to your teacher, who will enter your score.</p><div class="row"><a class="btn pri" target="_blank" href="${esc(it.pdf)}">Open PDF</a><button class="btn" data-close>Close</button></div>`);return}
+  if(a.kind==='worksheet'){if(a.mode==='paper'){App.modal(`<h2>🖨 ${esc(it.title)}</h2><p>This is a <b>paper assignment</b>. Print it, solve it, and hand it to your teacher, who will enter your score.</p><div class="row"><a class="btn pri" target="_blank" href="${esc(it.pdf||it.html)}">${it.pdf?'Open PDF':'Open worksheet'}</a><button class="btn" data-close>Close</button></div>`);return}
     return App.worksheetPractice(it,s,a,App.render)}
   App.playQuiz(s,it,a.mode,a)}
 function masteryRows(sid,gid){const m=DB.mastery(sid);return App.teksList(gid).map(k=>{const p=m[k];const prov=p!=null&&DB.provisional(sid,k);

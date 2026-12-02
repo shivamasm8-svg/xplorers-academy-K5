@@ -124,9 +124,10 @@ try{
   r=await J('/api/kv',{k:'other',v:'x'},tA);ok('non-live kv rejected',r.status===400);
   r=await J('/api/logout',{},tS);r=await J('/api/doc',null,tS);ok('logout ends session',r.status===401);
   r=await J('/lms/index.html');ok('serves LMS',r.status===200&&/auth-ui\.js/.test(r.body));
-  r=await J('/lms/data/content.js');ok('serves content',r.status===200);
-  r=await J('/lms/server/data/school.json');ok('database file not served',r.status===403);
-  r=await J('/lms/server/data/auth.json');ok('auth file not served',r.status===403);
+  r=await J('/lms/generated-public/curriculum/math-content.js');ok('serves sanitized content',r.status===200&&/XP_CONTENT/.test(r.body));
+  r=await J('/lms/data/content.js');ok('unsanitized content not served',r.status===404);
+  r=await J('/lms/server/data/school.json');ok('database file not served',r.status===403||r.status===404);
+  r=await J('/lms/server/data/auth.json');ok('auth file not served',r.status===403||r.status===404);
   r=await J('/..%2f..%2fWindows/win.ini');ok('path traversal blocked',r.status===403||r.status===404);
   await new Promise(r=>setTimeout(r,500));const disk=JSON.parse(fs.readFileSync(path.join(dataDir,'school.json'),'utf8'));ok('database persisted, still no secrets',disk.doc.users.some(u=>u.id==='s9')&&noSecrets(disk.doc));
 }catch(e){ok('server tests',false,e.stack)}

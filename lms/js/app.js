@@ -93,12 +93,9 @@ App.assignDialog=function(kind,refId,me,after){
 App.worksheetPractice=function(w,student,assignment,after){
   App.modal(`<div class="row between"><h2>📝 ${esc(w.title)}</h2><button class="btn sm" data-close>✕</button></div><p class="small mut">${esc(w.unit)} · ${esc(w.objective)}</p>
     <div class="list">${w.problems.map((p,i)=>`<div><div><b>${i+1}.</b> ${esc(p.q)}</div><div class="row" style="margin-top:6px"><input data-i="${i}" placeholder="Answer" style="width:220px"><span class="small" id="r${i}"></span></div></div>`).join('')}</div>
-    <div class="row" style="margin-top:14px"><button class="btn pri" id="chk">Check & save</button>${w.pdf?`<a class="btn" target="_blank" href="${esc(w.pdf)}">PDF</a>`:''}</div>`,(m,x)=>{
-    m.querySelector('#chk').onclick=()=>{let sc=0;const resp=w.problems.map((p,i)=>{const v=m.querySelector(`[data-i="${i}"]`).value;const ok=Player.inputOk(v,p.a);if(ok)sc++;
-        m.querySelector('#r'+i).innerHTML=ok?'<span class="pill ok">✓</span>':`<span class="pill bad">✗</span> <span class="mut">Answer: ${esc(p.a)}</span>`;return{i,type:'input',correct:ok,given:v.slice(0,80)}});
-      if(!student){App.toast(`${sc}/${w.problems.length} correct`);return}
-      const pct=Math.round(sc/w.problems.length*100);const r=DB.recordAttempt({studentId:student.id,assignmentId:assignment?assignment.id:null,kind:'worksheet',refId:w.id,gradeId:w.gradeId,teks:w.unit,mode:assignment?assignment.mode:'practice',score:sc,total:w.problems.length,pct,responses:resp,secs:0});
-      m.querySelector('#chk').disabled=true;App.toast(`Saved: ${pct}% · +${r.gained} XP`+(r.newBadges.length?' · New badge!':''));after&&after()}});
+    <p>Automatic worksheet grading requires the authenticated LMS.</p><div class="row" style="margin-top:14px"><button class="btn pri" id="chk">Done</button><button class="btn" id="print">Print</button>${w.pdf?`<a class="btn" target="_blank" href="${esc(w.pdf)}">PDF</a>`:''}</div>`,(m,x)=>{
+    m.querySelector('#print').onclick=()=>window.print();
+    m.querySelector('#chk').onclick=()=>{x();after&&after()}});
 };
 
 // shared: run a quiz for a student and save
