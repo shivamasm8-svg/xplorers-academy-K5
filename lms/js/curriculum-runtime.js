@@ -16,7 +16,14 @@
       'pre-k-math-lesson-3':'little-garden-math.mp4',
       'pre-k-math-lesson-4':'shape-town.mp4',
       'pre-k-math-lesson-5':'measurement-mission.mp4',
-      'pre-k-math-lesson-6':'pattern-parade.mp4'
+      'pre-k-math-lesson-6':'pattern-parade.mp4',
+      'grade-1-math-lesson-1':'grade1-math-number-castle.mp4',
+      'grade-1-math-lesson-2':'grade1-math-addition-adventure.mp4',
+      'grade-1-math-lesson-3':'grade1-math-coin-treasure-hunt.mp4',
+      'grade-1-math-lesson-5':'grade1-math-shape-explorer.mp4',
+      'grade-1-math-lesson-6':'grade1-math-measurement-mission.mp4',
+      'grade-1-math-lesson-7':'grade1-math-data-detective.mp4',
+      'grade-1-math-lesson-8':'grade1-math-money-hero.mp4'
     };
     out.forEach(function(l){
       var file=legacyMathVideos[l.id];
