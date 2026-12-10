@@ -390,6 +390,11 @@
     body.addEventListener('click', onClick);
     body.addEventListener('keydown', onKey);
 
+    if (!server() && submitted && opts.restoreCompletion && opts.onSubmitted) {
+      setTimeout(function () {
+        if (root.isConnected && submitted) opts.onSubmitted(submitted, false);
+      }, 0);
+    }
     if (submitted) setStatus('✅ Submitted', 'ok'); else if (server()) setStatus('🔐 Connected to school server', 'ok'); else offline();
     render(celebrate ? '.iws-heading' : null);
     if (!celebrate) restoreFocus(body, 'iws:' + l.id);
@@ -403,7 +408,7 @@
         var fresh = !submitted; changed = fresh;
         submitted = r.submitted; writeLocal(doneKey, submitted); writeLocal(localKey, null);
         // A submission made on another device still completes the lesson here.
-        if (fresh && opts.onSubmitted) opts.onSubmitted(submitted, false);
+        if ((fresh || opts.restoreCompletion) && opts.onSubmitted) opts.onSubmitted(submitted, false);
       } else {
         if (submitted) { submitted = null; writeLocal(doneKey, null); changed = true; }
         if (r.draft && (!st.updatedAt || r.draft.updatedAt > st.updatedAt) && r.draft.answers.length === n) {

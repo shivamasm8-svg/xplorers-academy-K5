@@ -1,6 +1,7 @@
 (async function () {
   const report = document.querySelector('#report'), frame = document.querySelector('#app');
   const subjects = ['math', 'elar', 'science'], keys = subjects.map(s => 'xa.lesson.pre-k-' + s + '-lesson-1');
+  keys[0] += '.video-workflow.retry-test';
   const previous = keys.map(k => localStorage.getItem(k));
   const malformed = localStorage.getItem('xa.lesson.[object Object]');
   function assert(value, message) { if (!value) throw Error(message); }
@@ -31,7 +32,23 @@
     keys.forEach(k => localStorage.setItem(k, JSON.stringify({lessonCompleted:true,quizBestScore:95})));
     for (let n = 0; n < subjects.length; n++) {
       const subject = subjects[n], key = keys[n]; let w = await open(subject), d = w.document;
-      const qs = w.XACurriculum.lessons().find(l => l.id === key.slice(10)).quiz.questions;
+      const qs = w.XACurriculum.lessons().find(l => l.id === 'pre-k-' + subject + '-lesson-1').quiz.questions;
+      if (subject === 'math') {
+        const video = d.querySelector('#lesson-video');
+        assert(video && !d.querySelector('#start-quiz'), 'Math quiz opens before the video');
+        let start = 8;
+        Object.defineProperties(video, {
+          duration: {value: 12},
+          played: {get: () => ({length: 1, start: () => start, end: () => 12})}
+        });
+        video.dispatchEvent(new w.Event('ended'));
+        assert(!d.querySelector('#start-quiz'), 'Skipping to the end unlocked the quiz');
+        start = 0;
+        video.dispatchEvent(new w.Event('ended'));
+        await tick();
+        assert(d.querySelector('#start-quiz') && !d.querySelector('#open-points') && !d.querySelector('#iws-root'),
+          'Finishing the video should unlock only the quiz');
+      }
       click(d, '#start-quiz'); qs.forEach((q, i) => answer(w, q, i !== 0 && i !== 2));
       let before = JSON.parse(localStorage.getItem(key));
       const ids = [0, 2].map(i => String(qs[i].id == null ? i : qs[i].id));

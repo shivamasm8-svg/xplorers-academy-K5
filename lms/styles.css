@@ -82,6 +82,13 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:8px 10px;
 .answer-key-protected{padding:10px 14px;border:1px dashed var(--line);border-radius:10px}
 @media print{.worksheet-choice,.order-box,.draw-box{border-color:#000!important;color:#000!important}}
 
+/* Worksheet reference box and paper-friendly answer spaces */
+.worksheet-ref{border:2px dashed var(--pri);border-radius:12px;padding:12px 14px;margin:12px 0 16px;break-inside:avoid;page-break-inside:avoid}
+.worksheet-ref h3{margin:0 0 8px;font-size:17px}.worksheet-ref h4{margin:0 0 4px;font-size:14px;text-transform:uppercase;letter-spacing:.04em;color:var(--pri)}
+.worksheet-ref-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}.worksheet-ref ul{margin:0;padding-left:18px}.worksheet-ref li{margin:2px 0}.worksheet-ref p{margin:0}
+.worksheet-q{break-inside:avoid;page-break-inside:avoid}
+@media print{.worksheet-ref{border-color:#000!important;color:#000!important}.worksheet-ref h4{color:#000!important}}
+
 /* Pre-K pilot: Key Points and interactive worksheet (js/key-points.js, js/interactive-worksheet.js).
    Bright cards on the dark space background, 18px+ body text, 44px+ touch targets. */
 .sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}

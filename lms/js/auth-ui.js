@@ -10,7 +10,7 @@ let ready=!/^https?:/.test(location.protocol)||(S.cfg().mode==='local');
 S.ready.then(()=>{ready=true;App.render()});
 
 App.me=()=>{if(S.auth){if(!S.token)return null;return DB.user(S.userId)||null}return origMe()};
-App.pinCell=s=>S.auth?`<button class="btn sm" data-setpin="${esc(s.id)}" title="Set a new PIN for ${esc(s.name)}">🔑 Reset PIN</button>`:esc(s.pin);
+App.pinCell=s=>`<button class="btn sm" data-setpin="${esc(s.id)}" title="Set a new PIN for ${esc(s.name)}">🔑 Reset PIN</button>`;
 
 App.render=function(){
   const root=$('#app');
@@ -103,10 +103,22 @@ function pwModal(force){const me=App.me();if(!me)return;const T=me.role==='teach
 App.changePassword=()=>pwModal(false);
 
 /* ---------- teacher: reset a student's / parent's PIN ---------- */
-document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.closest('[data-setpin]');if(!b||!S.auth)return;const u=DB.user(b.dataset.setpin);if(!u)return;
-  App.modal(`<h2>🔑 New PIN for ${esc(u.avatar||'')} ${esc(u.name)}</h2><p class="small mut">PINs are stored encrypted, so nobody (not even you) can read the old one. Set a new one and tell the student privately.</p>
+document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.closest('[data-setpin]');if(!b)return;const u=DB.user(b.dataset.setpin);if(!u)return;
+  const canResetLocalPin=()=>{
+    const teacher=App.me();
+    return teacher?.role==='teacher'&&u.role==='student'&&DB.classesOfTeacher(teacher.id).some(c=>c.studentIds.includes(u.id));
+  };
+  if(!S.auth&&!canResetLocalPin())return;
+  App.modal(`<h2>🔑 New PIN for ${esc(u.avatar||'')} ${esc(u.name)}</h2><p class="small mut">Set a new PIN and share it privately with the student.</p>
   <label>New PIN (4–6 digits)</label><div class="row"><input id="np" inputmode="numeric" maxlength="6" style="width:140px"><button class="btn sm" id="rnd">🎲 Random</button></div>
   <div class="row" style="margin-top:14px"><button class="btn pri" id="ok">Save PIN</button><button class="btn" data-close>Cancel</button></div>`,(m,x)=>{
   m.querySelector('#rnd').onclick=()=>{const a=new Uint32Array(1);crypto.getRandomValues(a);m.querySelector('#np').value=String(1000+a[0]%9000)};
-  m.querySelector('#ok').onclick=busy(async()=>{const pin=m.querySelector('#np').value.trim();await S.api('/api/setpin',{userId:u.id,pin});x();App.toast('New PIN saved for '+u.name+': '+pin)})})});
+  m.querySelector('#ok').onclick=busy(async()=>{const pin=m.querySelector('#np').value.trim();if(!/^\d{4,6}$/.test(pin))throw new Error('Enter a 4?6 digit PIN.');
+    if(S.auth)await S.api('/api/setpin',{userId:u.id,pin});
+    else{
+      if(!canResetLocalPin())throw new Error('You can only reset PINs for students in your classes.');
+      u.pin=pin;
+      DB.save();
+    }
+    x();App.toast('New PIN saved for '+u.name);})})});
 })();

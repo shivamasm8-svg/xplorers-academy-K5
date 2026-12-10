@@ -19,8 +19,15 @@ for (const lesson of lessons) {
   assert.strictEqual(lesson.contentStatus, 'draft');
   assert.strictEqual(lesson.verificationStatus, 'needs-review');
   assert.strictEqual(lesson.videoStatus, 'coming-soon');
-  assert.strictEqual(lesson.worksheetStatus, 'coming-soon');
-  assert.strictEqual(lesson.answerKeyStatus, 'coming-soon');
+  assert.strictEqual(lesson.worksheetStatus, 'available');
+  assert.strictEqual(lesson.answerKeyStatus, 'available');
+  assert.strictEqual(lesson.worksheet.questions.length, lesson.quiz.questions.length + 1, 'quiz tasks plus one draw-and-tell task');
+  assert.strictEqual(lesson.answerKey.answers.length, lesson.worksheet.questions.length);
+  lesson.worksheet.questions.forEach(item => {
+    assert.ok(typeof item.prompt === 'string' && item.prompt.length, `worksheet prompt ${lesson.id}`);
+    assert.ok(item.answer && item.explanation, `worksheet answer ${lesson.id}`);
+    if (item.response !== 'draw') assert.ok(item.choices.includes(item.answer) || item.response === 'order', `worksheet answer not a choice ${lesson.id}`);
+  });
   assert.strictEqual(lesson.quiz.questions.length, 4);
   lesson.guidelineIdentifiers.forEach(code => assert.ok(codes.has(code), `unregistered guideline ${code}`));
   lesson.quiz.questions.forEach(question => {

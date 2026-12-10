@@ -146,6 +146,28 @@ async function api(req,res,u){
 
 function lan(){const out=[];Object.values(os.networkInterfaces()).forEach(l=>(l||[]).forEach(a=>{if(a.family==='IPv4'&&!a.internal)out.push('http://'+a.address+':'+PORT+'/lms/')}));return out}
 
+function serveLessonVideo(req,res,file){
+  const size=fs.statSync(file).size;
+  const headers={'Content-Type':'video/mp4','Accept-Ranges':'bytes','Cache-Control':'no-cache','X-Content-Type-Options':'nosniff'};
+  let start=0,end=size-1,status=200;
+  if(req.headers.range){
+    const range=/^bytes=(\d*)-(\d*)$/.exec(req.headers.range);
+    if(!range||(!range[1]&&!range[2]))return res.writeHead(416,{'Content-Range':'bytes */'+size}).end();
+    start=range[1]?Number(range[1]):Math.max(0,size-Number(range[2]));
+    end=range[1]&&range[2]?Math.min(end,Number(range[2])):end;
+    if(start>=size||start>end)return res.writeHead(416,{'Content-Range':'bytes */'+size}).end();
+    status=206;
+    headers['Content-Range']='bytes '+start+'-'+end+'/'+size;
+  }
+  headers['Content-Length']=end-start+1;
+  res.writeHead(status,headers);
+  if(req.method==='HEAD')return res.end();
+  const stream=fs.createReadStream(file,{start,end});
+  stream.on('error',function(error){res.destroy(error);});
+  res.on('close',function(){stream.destroy();});
+  stream.pipe(res);
+}
+
 const server=http.createServer(async(req,res)=>{
   try{
     const u=new URL(req.url,'http://x');
@@ -155,7 +177,9 @@ const server=http.createServer(async(req,res)=>{
     let rel;try{rel=decodeURIComponent(u.pathname)}catch(_){return send(res,400,'Bad request','text/plain')}
     if(rel.endsWith('/'))rel+='index.html';
     // Allowlist only: source curriculum, answer keys, PDFs, server files, data, Git and env files are never served.
-    const asset=PublicAssets.resolve(rel),data=asset&&PublicAssets.read(asset);
+    const asset=PublicAssets.resolve(rel);
+    if(asset&&asset.kind==='video')return serveLessonVideo(req,res,asset.file);
+    const data=asset&&PublicAssets.read(asset);
     if(data){res.writeHead(200,{'Content-Type':MIME[path.extname(asset.file).toLowerCase()]||'application/octet-stream','Content-Length':data.length,'Cache-Control':'no-cache','X-Content-Type-Options':'nosniff'});return res.end(data)}
     // History routes use the LMS shell; the client validates the grade, subject, and lesson.
     if(/^\/(?:lms\/)?(?:academic-hub(?:\/(pre-k|kindergarten|grade-[1-8]))?(\/(math|elar|science)(\/[^/]+)?)?|(?:pre-k|kindergarten|grade-[1-8])(\/(math|elar|science)(\/[^/]+)?)?)\/?$/.test(u.pathname)){const shell=fs.readFileSync(path.join(ROOT,'lms','index.html'));res.writeHead(200,{'Content-Type':'text/html; charset=utf-8','Content-Length':shell.length,'Cache-Control':'no-cache','X-Content-Type-Options':'nosniff'});return res.end(shell)}

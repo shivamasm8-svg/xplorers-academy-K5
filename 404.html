@@ -2,13 +2,19 @@
 <html lang="en">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Xplorers Academy</title></head>
 <body>
-<p>Loading Xplorers Academy…</p>
+<p id="status">Loading Xplorers Academy…</p>
 <script>
 (function () {
-  var base = '/xplorers-academy-K5/';
-  var target = base + 'lms/index.html?route=' + encodeURIComponent(location.pathname);
+  var path = location.pathname;
+  var match = path.match(/^(.*?)(?:\/lms)?\/(academic-hub(?:\/|$)|(?:pre-k|kindergarten|grade-[1-8])\/(?:math|elar|science)(?:\/|$))/);
+  if (!match) {
+    document.getElementById('status').textContent = 'Page not found. Return to the Xplorers Academy home page.';
+    return;
+  }
+  var base = (match[1] || '') + '/lms/index.html';
+  var target = base + '?route=' + encodeURIComponent(path);
   if (location.search) target += '&' + location.search.slice(1);
-  location.replace(target);
+  location.replace(target + location.hash);
 }());
 </script>
 </body>
