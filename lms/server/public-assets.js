@@ -8,6 +8,14 @@ const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..', '..');
 const GRADE_FOLDER = /^(?:Pre-K|Kindergarten|Grade [1-8]) Texas Math$/;
+const LESSON_VIDEOS = new Set([
+  'videos/counting-stars.mp4',
+  'videos/exploring-with-our-senses.mp4',
+  'videos/living-and-nonliving.mp4',
+  'videos/what-plants-need.mp4',
+  'videos/animals-and-their-needs.mp4',
+  'videos/weather-watchers.mp4',
+]);
 const LMS_FILES = new Set(['index.html', 'styles.css']);
 const LMS_CURRICULUM = new Set(['engine.js', 'pilot-standards.js', 'routes.js']);
 const SAFE_NAME = /^[A-Za-z0-9][A-Za-z0-9._-]*$/;
@@ -35,7 +43,8 @@ function resolve(urlPath) {
   const [top, ...rest] = parts;
   let found = null;
   if (top === 'lms') {
-    if (rest.length === 1 && LMS_FILES.has(rest[0])) found = {kind: 'file', file: at('lms', rest[0])};
+    if (LESSON_VIDEOS.has(rest.join('/'))) found = {kind: 'video', file: at('lms', ...rest)};
+    else if (rest.length === 1 && LMS_FILES.has(rest[0])) found = {kind: 'file', file: at('lms', rest[0])};
     else if (rest.length === 2 && rest[0] === 'js' && /^[a-z0-9-]+\.js$/.test(rest[1])) found = {kind: 'file', file: at('lms', 'js', rest[1])};
     else if (rest.length === 3 && rest[0] === 'generated-public' && rest[1] === 'curriculum' && /^[a-z0-9-]+\.js$/.test(rest[2])) found = {kind: 'file', file: at('lms', 'generated-public', 'curriculum', rest[2])};
     else if (rest.length === 2 && rest[0] === 'curriculum' && LMS_CURRICULUM.has(rest[1])) found = {kind: 'file', file: at('lms', 'curriculum', rest[1])};
@@ -65,6 +74,7 @@ function list() {
   const out = [];
   const add = urlPath => { if (resolve(urlPath)) out.push(urlPath); };
   const names = dir => { try { return fs.readdirSync(path.join(ROOT, dir)).sort(); } catch (_) { return []; } };
+  for (const v of LESSON_VIDEOS) add('/lms/' + v);
   for (const f of LMS_FILES) add('/lms/' + f);
   for (const f of names('lms/js')) add('/lms/js/' + f);
   for (const f of names('lms/generated-public/curriculum')) add('/lms/generated-public/curriculum/' + f);
