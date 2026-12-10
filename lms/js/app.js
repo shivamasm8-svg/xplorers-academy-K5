@@ -24,7 +24,7 @@ App.render=function(){
   const curriculumRoute=window.XACurriculum&&XACurriculum.match(routedPath);
   if(curriculumRoute){root.innerHTML=XACurriculum.render(curriculumRoute,me);return}
   const V=App.views[me.role];if(!App.tab||!V.tabs.find(t=>t[0]===App.tab))App.tab=V.tabs[0][0];
-  root.innerHTML=`<div class="top"><div class="logo">🪐 <span>Xplorers LMS</span></div><span class="pill info">${me.role}</span><a class="small noprint" href="../index.html">← Academy hub</a><div class="sp"></div>
+  root.innerHTML=`<div class="top"><div class="logo">🪐 <span>Xplorers LMS</span></div><span class="pill info">${me.role}</span><a class="small noprint" href="academic-hub">← Academic Hub</a><div class="sp"></div>
     <div class="who"><div class="av">${esc(me.avatar||'🙂')}</div><b style="color:var(--txt)">${esc(me.name)}</b><button class="btn sm" id="out">Log out</button></div></div>
     <div class="tabs">${V.tabs.map(t=>`<div class="tab ${t[0]===App.tab?'on':''}" data-t="${t[0]}">${t[1]}</div>`).join('')}</div><main><div class="view" id="view"></div></main>`;
   root.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{App.tab=t.dataset.t;App.render()});
@@ -42,14 +42,36 @@ function loginHTML(){
   ${r?`<div class="card"><h3>Who's signing in?</h3><div class="users">${users.map(u=>`<div class="ubtn ${App.pickUser===u.id?'on':''}" data-u="${u.id}"><span style="font-size:22px">${esc(u.avatar)}</span>${esc(u.name)}</div>`).join('')||'<span class="mut">No accounts yet.</span>'}</div>
     ${App.pickUser?`<div class="row" style="margin-top:14px"><input id="pin" type="password" inputmode="numeric" maxlength="6" placeholder="PIN" style="width:140px"><button class="btn pri" id="go">Sign in ➜</button></div>`:''}
     <div class="row" style="margin-top:14px">${r==='student'?'<button class="btn sm" id="newS">➕ New student? Join with class code</button>':''}${r==='parent'?'<button class="btn sm" id="newP">➕ New parent? Link with family code</button>':''}${r==='teacher'?'<button class="btn sm" id="newT">➕ Create teacher account</button>':''}</div>
-    <p class="small mut">Demo PINs: Ms. Anwar 1234 · students 1111–6666 · Mr. Lopez 7777 · Mrs. Hassan 8888</p></div>`:''}
+    <p class="small mut">${r==='student'?'Use the PIN for the selected student. If you forgot it, ask your teacher to reset it.':'Use the PIN for the selected account.'}</p>
+    ${users.some(u=>['s1','s2','s3','s4','s5','s6','t1','p1','p2'].includes(u.id))?'<details class="small mut"><summary>Demo account PINs</summary>Ms. Anwar 1234 ? demo students 1111?6666 ? Mr. Lopez 7777 ? Mrs. Hassan 8888</details>':''}</div>`:''}
   <div class="row noprint" style="justify-content:center;margin-top:22px"><button class="btn sm ghost" id="exp">⬇ Export backup</button><label class="btn sm ghost" style="margin:0;color:var(--txt)">⬆ Import backup<input type="file" id="imp" accept=".json" hidden></label><button class="btn sm ghost" id="rst">↺ Reset demo data</button></div>
   <p class="small mut" style="text-align:center">${window.XPSync&&XPSync.mode!=='local'?'Shared school database · syncs across devices ('+XPSync.mode+')':'Works offline · data is saved in this browser'} · Gigatech Services</p></div>`;
 }
 function wireLogin(){
   document.querySelectorAll('.role').forEach(e=>e.onclick=()=>{App.role=e.dataset.r;App.pickUser=null;App.render()});
   document.querySelectorAll('.ubtn').forEach(e=>e.onclick=()=>{App.pickUser=e.dataset.u;App.render();setTimeout(()=>$('#pin')&&$('#pin').focus(),0)});
-  const go=$('#go');if(go){const f=()=>{const u=DB.user(App.pickUser);if(u&&$('#pin').value===u.pin){sessionStorage.setItem('xpLMS.session',u.id);App.render()}else App.toast('Wrong PIN',1)};go.onclick=f;$('#pin').onkeydown=e=>{if(e.key==='Enter')f()}}
+  const go=$('#go');
+  if(go){
+    const input=$('#pin');
+    const signIn=()=>{
+      const u=DB.user(App.pickUser);
+      const stored=String(u?.pin??'').trim();
+      const entered=input.value.trim();
+      if(!/^\d{4,6}$/.test(entered))return App.toast('Enter a 4?6 digit PIN.',1);
+      if(!u||u.role!==App.role||!/^\d{4,6}$/.test(stored)){
+        return App.toast('This account has no device PIN. Ask your teacher for help.',1);
+      }
+      if(entered!==stored){
+        input.focus();
+        input.select();
+        return App.toast(u.role==='student'?'PIN did not match '+u.name+'. Ask your teacher to reset it if needed.':'PIN did not match this account.',1);
+      }
+      sessionStorage.setItem('xpLMS.session',u.id);
+      App.render();
+    };
+    go.onclick=signIn;
+    input.onkeydown=e=>{if(e.key==='Enter')signIn();};
+  }
   const nS=$('#newS');if(nS)nS.onclick=()=>App.modal(`<h2>Join a class</h2><label>Class code</label><input id="jc" style="text-transform:uppercase"><label>Your name</label><input id="nm"><label>Choose a 4-digit PIN</label><input id="pn" maxlength="6" inputmode="numeric">
     <label>Avatar</label><div class="row" id="avs">${App.AVATARS.slice(0,12).map((a,i)=>`<span class="chip ${i?'':'on'}" data-a="${a}" style="${i?'':'border-color:#ffd54a'}">${a}</span>`).join('')}</div><div class="row" style="margin-top:14px"><button class="btn pri" id="ok">Join</button><button class="btn" data-close>Cancel</button></div>`,(m,x)=>{
     let av=App.AVATARS[0];m.querySelectorAll('[data-a]').forEach(c=>c.onclick=()=>{m.querySelectorAll('[data-a]').forEach(z=>z.style.borderColor='');c.style.borderColor='#ffd54a';av=c.dataset.a});
