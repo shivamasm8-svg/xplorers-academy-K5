@@ -23,6 +23,11 @@ const SAFE_NAME = /^[A-Za-z0-9][A-Za-z0-9._-]*$/;
 // served only after the key page is removed and no answer remains.
 const WORKSHEET_FILE = /^(?:\d\d_[a-z0-9_-]+|(?:PreK|Kindergarten|Grade[1-8])_Workbook_ALL)\.html$/;
 const GAME_FILE = /^Texas_Math_Quest_(?:PreK|Kindergarten|Grade[1-8])\.html$/;
+// The combined workbook PDF has no answer key (make_worksheets.js builds it from
+// sheet() alone); per-unit worksheet PDFs and *_AnswerKey_ALL.pdf embed answers
+// and are deliberately not in this allowlist.
+const WORKBOOK_PDF = /^(?:PreK|Kindergarten|Grade[1-8])_Workbook_ALL\.pdf$/;
+const ROOT_FILES = new Set(['index.html']);
 
 // Remove answer-key pages from a printable worksheet. Returns null (fail closed)
 // when answers would remain or the student page is missing.
@@ -48,10 +53,13 @@ function resolve(urlPath) {
     else if (rest.length === 2 && rest[0] === 'js' && /^[a-z0-9-]+\.js$/.test(rest[1])) found = {kind: 'file', file: at('lms', 'js', rest[1])};
     else if (rest.length === 3 && rest[0] === 'generated-public' && rest[1] === 'curriculum' && /^[a-z0-9-]+\.js$/.test(rest[2])) found = {kind: 'file', file: at('lms', 'generated-public', 'curriculum', rest[2])};
     else if (rest.length === 2 && rest[0] === 'curriculum' && LMS_CURRICULUM.has(rest[1])) found = {kind: 'file', file: at('lms', 'curriculum', rest[1])};
+  } else if (parts.length === 1 && ROOT_FILES.has(parts[0])) {
+    found = {kind: 'file', file: at(parts[0])};
   } else {
     // Grade folders exist both at the root (teacher links) and under dist/ (lesson links).
     const grade = top === 'dist' ? rest : parts, prefix = top === 'dist' ? ['dist'] : [];
     if (grade.length === 3 && GRADE_FOLDER.test(grade[0]) && grade[1] === 'Worksheets' && WORKSHEET_FILE.test(grade[2])) found = {kind: 'worksheet', file: at(...prefix, ...grade)};
+    else if (grade.length === 3 && GRADE_FOLDER.test(grade[0]) && grade[1] === 'Worksheets' && WORKBOOK_PDF.test(grade[2])) found = {kind: 'file', file: at(...prefix, ...grade)};
     else if (grade.length === 2 && GRADE_FOLDER.test(grade[0]) && GAME_FILE.test(grade[1])) found = {kind: 'file', file: at(...prefix, ...grade)};
   }
   if (!found || !found.file.startsWith(ROOT + path.sep) || !SAFE_NAME.test(path.basename(found.file))) return null;
@@ -74,6 +82,7 @@ function list() {
   const out = [];
   const add = urlPath => { if (resolve(urlPath)) out.push(urlPath); };
   const names = dir => { try { return fs.readdirSync(path.join(ROOT, dir)).sort(); } catch (_) { return []; } };
+  for (const f of ROOT_FILES) add('/' + f);
   for (const v of LESSON_VIDEOS) add('/lms/' + v);
   for (const f of LMS_FILES) add('/lms/' + f);
   for (const f of names('lms/js')) add('/lms/js/' + f);

@@ -19,8 +19,13 @@ function vercelConfig() {
   return config;
 }
 
+// The combined workbook PDF has no answer key (make_worksheets.js builds it from
+// sheet() alone, unlike per-unit worksheet PDFs and *_AnswerKey_ALL.pdf); it is the
+// one .pdf extension this scan allows through.
+const ALLOWED_PDF = /^(?:PreK|Kindergarten|Grade[1-8])_Workbook_ALL\.pdf$/;
 const FORBIDDEN_FILE = [
-  [/\.(?:pdf|png|jpe?g|gif|webp|map|md|cmd|ps1|sql|env)$/i, 'non-approved file type'],
+  [/\.pdf$/i, 'non-approved file type', rel => ALLOWED_PDF.test(path.basename(rel))],
+  [/\.(?:png|jpe?g|gif|webp|map|md|cmd|ps1|sql|env)$/i, 'non-approved file type'],
   [/(?:^|\/)\.(?!vercel\/)/, 'hidden file'],
   [/answer.?key|AnswerKey|registry\.json|worksheets\.json|quest\.json|inventory|precedence\.json/i, 'protected filename'],
   [/^lms\/(?:server|data|tests|curriculum\/production)\//, 'source-only path']
@@ -44,10 +49,13 @@ function walk(dir, base = dir, out = []) {
 function scan(dir) {
   const problems = [], files = walk(dir).filter(f => !f.startsWith('.vercel/'));
   for (const rel of files) {
-    for (const [re, what] of FORBIDDEN_FILE) if (re.test(rel)) problems.push(rel + ': ' + what);
+    for (const [re, what, except] of FORBIDDEN_FILE) if (re.test(rel) && !except?.(rel)) problems.push(rel + ': ' + what);
     if (rel === 'vercel.json') continue;
+    if (['video'].includes(PublicAssets.resolve('/' + rel)?.kind) || rel.endsWith('.pdf')) continue;
     const text = fs.readFileSync(path.join(dir, rel), 'utf8');
-    for (const [re, what] of FORBIDDEN_TEXT) if (re.test(text)) problems.push(rel + ': ' + what);
+    // index.html links to (still-blocked) Answer Key PDFs by filename only; that
+    // reference alone isn't a leak, so it is exempt from the protected-filename check.
+    for (const [re, what] of FORBIDDEN_TEXT) if (re.test(text) && !(rel === 'index.html' && what === 'protected answer-key filename')) problems.push(rel + ': ' + what);
     // Worksheet documents: no answer spans or answer-key pages may remain.
     if (/\/Worksheets\/[^/]+\.html$/.test(rel) && (/class="a"|class="ws key"|answer key/i.test(text) || PublicAssets.sanitizeWorksheetHtml(text) !== text)) problems.push(rel + ': worksheet answer-key content');
     // Curriculum data: structure-aware scan (approved interactive quiz fields allowed).

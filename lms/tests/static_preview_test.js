@@ -15,7 +15,8 @@ try {
   walk(out);
   assert.strictEqual(files.length, result.files);
   assert.ok(files.includes('lms/index.html') && files.includes('lms/generated-public/curriculum/math-content.js') && files.includes('vercel.json'));
-  assert.ok(!files.some(f => /\.pdf$|AnswerKey|answer.?key|registry|worksheets\.json|quest\.json|^lms\/(?:server|data|tests)\/|curriculum\/production|\.png$|\.jpe?g$|^\.|\/\./i.test(f)), 'protected file in artifact');
+  assert.ok(files.some(f => /_Workbook_ALL\.pdf$/.test(f)), 'combined workbook PDF in artifact');
+  assert.ok(!files.some(f => (/\.pdf$/.test(f) && !/_Workbook_ALL\.pdf$/.test(f)) || /AnswerKey|answer.?key|registry|worksheets\.json|quest\.json|^lms\/(?:server|data|tests)\/|curriculum\/production|\.png$|\.jpe?g$|^\.|\/\./i.test(f)), 'protected file in artifact');
   const worksheets = files.filter(f => /\/Worksheets\/.+\.html$/.test(f));
   assert.strictEqual(worksheets.length, 196, '98 student-safe worksheet/workbook pages at the root and under dist/');
   for (const f of worksheets) assert.ok(!/class="a"|ws key|answer key/i.test(fs.readFileSync(path.join(out, f), 'utf8')), 'answers in ' + f);

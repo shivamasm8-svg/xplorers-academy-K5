@@ -29,6 +29,14 @@ const check = (ok, msg) => { console.log((ok ? 'PASS ' : 'FAIL ') + msg); if (!o
   for (const p of ['/lms/styles.css', '/lms/js/app.js', '/lms/js/front-page-quiz.js', '/lms/curriculum/routes.js', '/lms/curriculum/engine.js', '/lms/generated-public/curriculum/math-content.js', '/lms/generated-public/curriculum/grade-8-elar.js'])
     check((await get(p)).status === 200, 'asset ' + p);
 
+  const video = '/lms/videos/counting-stars.mp4';
+  const metadata = await fetch(U + video, {method: 'HEAD'});
+  const videoSize = Number(metadata.headers.get('content-length'));
+  check(metadata.status === 200 && metadata.headers.get('content-type') === 'video/mp4' && videoSize > 0, 'Counting Stars MP4 metadata');
+  const firstBytes = await fetch(U + video, {headers: {Range: 'bytes=0-15'}});
+  check(firstBytes.status === 206 && firstBytes.headers.get('content-range') === 'bytes 0-15/' + videoSize &&
+    Buffer.from(await firstBytes.arrayBuffer()).subarray(4, 8).toString() === 'ftyp', 'Counting Stars MP4 supports browser byte ranges');
+
   // Student-safe worksheet pages: served with the answer-key page removed.
   for (const p of ['/dist/Pre-K Texas Math/Worksheets/01_pk-v-a_counting-castle.html', '/Grade 8 Texas Math/Worksheets/01_teks-8-2_real-number-realm.html', '/dist/Grade 3 Texas Math/Worksheets/Grade3_Workbook_ALL.html']) {
     const r = await get(enc(p));
@@ -36,14 +44,21 @@ const check = (ok, msg) => { console.log((ok ? 'PASS ' : 'FAIL ') + msg); if (!o
   }
   check((await get(enc('/Pre-K Texas Math/Texas_Math_Quest_PreK.html'))).status === 200, 'game page served');
 
+  // Public landing page and answer-free combined workbook PDFs.
+  check((await get('/index.html')).status === 200, 'root landing page served');
+  {
+    const r = await get(enc('/dist/Pre-K Texas Math/Worksheets/PreK_Workbook_ALL.pdf'));
+    check(r.status === 200, 'combined workbook PDF served');
+  }
+
   // Protected: must be 403 or 404.
   const blocked = [
     '/lms/data/content.js', '/lms/data/pilots.js', '/lms/data/nonmath-pilots.js', '/lms/curriculum/production/grade-8-elar.js', '/lms/curriculum/production/manifest.json',
     '/lms/server/private-data/answer-keys/registry.json', '/lms/server/server.js', '/lms/server/auth.js', '/lms/server/data/school.json', '/lms/server/data/auth.json',
     '/dist/Pre-K Texas Math/Worksheets/PreK_AnswerKey_ALL.pdf', '/dist/Pre-K Texas Math/Worksheets/PreK_AnswerKey_ALL.html', '/Grade 8 Texas Math/Worksheets/Grade8_AnswerKey_ALL.pdf',
-    '/dist/Pre-K Texas Math/Worksheets/01_pk-v-a_counting-castle.pdf', '/dist/Pre-K Texas Math/Worksheets/PreK_Workbook_ALL.pdf', '/dist/Pre-K Texas Math/worksheets.json',
+    '/dist/Pre-K Texas Math/Worksheets/01_pk-v-a_counting-castle.pdf', '/dist/Pre-K Texas Math/worksheets.json',
     '/dist/Pre-K Texas Math/prek-texas.quest.json', '/dist/Pre-K Texas Math/Worksheets/make_worksheets.js', '/dist/lms/data/content.js', '/dist/lms/server/server.js',
-    '/answer-key-inventory.preliminary.json', '/.git/config', '/.git/HEAD', '/.gitignore', '/.env', '/.github/workflows/deploy-pages.yml', '/vercel.json', '/404.html', '/index.html',
+    '/answer-key-inventory.preliminary.json', '/.git/config', '/.git/HEAD', '/.gitignore', '/.env', '/.github/workflows/deploy-pages.yml', '/vercel.json', '/404.html',
     '/pre-k-math-lesson-1-q1.png', '/grade1-math-lesson1-q1.jpg', '/_hub/build_lms_content.js', '/lms/tests/sync_test.js', '/lms/README.md', '/lms/Start-LMS-Server.cmd',
     '/lms/generated-public/curriculum/precedence.json', '/lms/../.git/config', '/..%2f..%2fWindows/win.ini', '/lms/%2e%2e/server/data/auth.json'];
   for (const p of blocked) {
