@@ -15,6 +15,23 @@ const LESSON_VIDEOS = new Set([
   'videos/what-plants-need.mp4',
   'videos/animals-and-their-needs.mp4',
   'videos/weather-watchers.mp4',
+  'videos/seasons-change.mp4',
+  'videos/day-and-night.mp4',
+  'videos/sun-moon-and-stars.mp4',
+  'videos/properties-of-objects.mp4',
+  'videos/sort-objects-by-properties.mp4',
+  'videos/caring-for-earth.mp4',
+  'videos/science-investigations-and-safety.mp4',
+  'videos/listen-and-follow-directions.mp4',
+  'videos/talk-and-take-turns.mp4',
+  'videos/words-that-describe.mp4',
+  'videos/rhyme-time.mp4',
+  'videos/clap-the-syllables.mp4',
+  'videos/beginning-sounds.mp4',
+  'videos/letters-and-their-sounds.mp4',
+  'videos/books-pictures-and-print.mp4',
+  'videos/story-beginning-middle-end.mp4',
+  'videos/draw-write-and-sign-my-name.mp4',
 ]);
 const LMS_FILES = new Set(['index.html', 'styles.css']);
 const LMS_CURRICULUM = new Set(['engine.js', 'pilot-standards.js', 'routes.js']);

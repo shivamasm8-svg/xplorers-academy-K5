@@ -18,7 +18,8 @@ for (const lesson of lessons) {
   assert.strictEqual(lesson.subject, 'elar');
   assert.strictEqual(lesson.contentStatus, 'draft');
   assert.strictEqual(lesson.verificationStatus, 'needs-review');
-  assert.strictEqual(lesson.videoStatus, 'coming-soon');
+  assert.strictEqual(lesson.videoStatus, 'available');
+  assert.ok(/^\/lms\/videos\/[a-z0-9-]+\.mp4$/.test(lesson.video.url), `video url ${lesson.id}`);
   assert.strictEqual(lesson.worksheetStatus, 'available');
   assert.strictEqual(lesson.answerKeyStatus, 'available');
   assert.strictEqual(lesson.worksheet.questions.length, lesson.quiz.questions.length + 1, 'quiz tasks plus one draw-and-tell task');

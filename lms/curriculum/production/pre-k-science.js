@@ -19,7 +19,17 @@
     {file:'living-and-nonliving.mp4',minutes:2},
     {file:'what-plants-need.mp4',minutes:2},
     {file:'animals-and-their-needs.mp4',minutes:2},
-    {file:'weather-watchers.mp4',minutes:2}
+    {file:'weather-watchers.mp4',minutes:2},
+    {file:'seasons-change.mp4',minutes:2},
+    {file:'day-and-night.mp4',minutes:2},
+    {file:'sun-moon-and-stars.mp4',minutes:2},
+    {file:'properties-of-objects.mp4',minutes:2},
+    {file:'sort-objects-by-properties.mp4',minutes:2},
+    undefined,
+    undefined,
+    undefined,
+    {file:'caring-for-earth.mp4',minutes:2},
+    {file:'science-investigations-and-safety.mp4',minutes:2}
   ];
   function q(id,n,c,p,choices,a,ex,h,media){return {id:id+'-q'+n,lessonId:id,guidelineIdentifiers:c,questionType:'mc',type:'mc',prompt:p,media:media||'',choices,options:choices,correctAnswer:a,answer:a,acceptableAnswers:[],explanation:ex,explain:ex,hint:h,difficulty:'foundational',points:1,requiresTeacherReview:false,accessibilityText:'Three answer choices for an orally administered Pre-K Science question about '+p.toLowerCase(),contentStatus:'draft',verificationStatus:'needs-review',reviewStatus:'pending'};}
   const rows=[
