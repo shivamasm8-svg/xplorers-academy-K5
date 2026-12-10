@@ -11,12 +11,22 @@
   }
   function saveProgress(l,patch){save(progressId(l),patch);}
   function legacy(){if(!window.DB||!DB.C)return [];var map={PK:'pre-k',K:'kindergarten','1':'grade-1','2':'grade-2','3':'grade-3','4':'grade-4','5':'grade-5','6':'grade-6','7':'grade-7','8':'grade-8'},out=[];(DB.C.grades||[]).forEach(function(g){var grade=map[g.id];if(!grade)return;(g.quizzes||[]).filter(function(q){return q.kind!=='boss';}).forEach(function(q,i){var w=(g.worksheets||[])[i]||null,folder=g.folder,file=function(v){return v?'/dist/'+folder+'/'+v.replace('../'+folder+'/',''):null;},key=g.id==='PK'?'PreK':g.id==='K'?'Kindergarten':'Grade'+g.id;out.push({id:grade+'-math-lesson-'+(i+1),grade:grade,subject:'math',order:i+1,title:q.title,shortDescription:q.desc||'',objective:w&&w.objective||'',duration:8,teksTags:q.teks?[q.teks]:[],videoStatus:'coming-soon',video:{title:'Lesson video coming soon.',transcript:'No transcript is available until the video is reviewed.'},quiz:{questions:q.questions||[]},legacyQuizId:q.id,quizStatus:q.questions&&q.questions.length?'available':'missing',worksheet:w?{html:w.html,pdf:w.pdf,problems:w.problems||[],questions:(w.problems||[]).map(function(x){return x.q;}),instructions:w.objective||'Complete the practice problems.'}:null,worksheetStatus:w?'available':'missing',worksheetUrl:w&&file(w.html||w.pdf),answerKeyStatus:'available',keyPoints:window.XAKeyPoints?XAKeyPoints.points({id:grade+'-math-lesson-'+(i+1)}):[],remember:w&&w.objective||'Show your thinking.',status:'Published',developmentOnly:false});});});
-    var countingStars=out.find(function(l){return l.id===countingStarsId;});
-    if(countingStars)Object.assign(countingStars,{
-      status:'Published',
-      developmentOnly:false,
-      videoStatus:'available',
-      video:{title:'Counting Stars',url:base+'videos/counting-stars.mp4'}
+    var legacyMathVideos={
+      'pre-k-math-lesson-1':'counting-stars.mp4',
+      'pre-k-math-lesson-3':'little-garden-math.mp4',
+      'pre-k-math-lesson-4':'shape-town.mp4',
+      'pre-k-math-lesson-5':'measurement-mission.mp4',
+      'pre-k-math-lesson-6':'pattern-parade.mp4'
+    };
+    out.forEach(function(l){
+      var file=legacyMathVideos[l.id];
+      if(!file)return;
+      Object.assign(l,{
+        status:'Published',
+        developmentOnly:false,
+        videoStatus:'available',
+        video:{title:l.title,url:base+'videos/'+file}
+      });
     });
     return dev?out:out.filter(function(l){return l.status==='Published';});
   }

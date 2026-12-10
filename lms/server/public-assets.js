@@ -10,6 +10,10 @@ const ROOT = path.resolve(__dirname, '..', '..');
 const GRADE_FOLDER = /^(?:Pre-K|Kindergarten|Grade [1-8]) Texas Math$/;
 const LESSON_VIDEOS = new Set([
   'videos/counting-stars.mp4',
+  'videos/little-garden-math.mp4',
+  'videos/shape-town.mp4',
+  'videos/measurement-mission.mp4',
+  'videos/pattern-parade.mp4',
   'videos/exploring-with-our-senses.mp4',
   'videos/living-and-nonliving.mp4',
   'videos/what-plants-need.mp4',
