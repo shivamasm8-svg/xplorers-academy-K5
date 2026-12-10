@@ -25,9 +25,9 @@
     {file:'sun-moon-and-stars.mp4',minutes:2},
     {file:'properties-of-objects.mp4',minutes:2},
     {file:'sort-objects-by-properties.mp4',minutes:2},
-    undefined,
-    undefined,
-    undefined,
+    {file:'pushes-pulls-and-movement.mp4',minutes:2},
+    {file:'water-soil-and-rocks.mp4',minutes:2},
+    {file:'natural-resources.mp4',minutes:2},
     {file:'caring-for-earth.mp4',minutes:2},
     {file:'science-investigations-and-safety.mp4',minutes:2}
   ];
