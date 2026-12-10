@@ -1,6 +1,7 @@
 {
   "redirects": [
-    { "source": "/", "destination": "/lms/", "permanent": false }
+    { "source": "/", "destination": "/lms/", "permanent": false },
+    { "source": "/index.html", "destination": "/lms/", "permanent": false }
   ],
   "rewrites": [
     { "source": "/lms/academic-hub", "destination": "/lms/index.html" },
