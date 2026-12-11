@@ -32,6 +32,7 @@ const LESSON_VIDEOS = new Set([
   'videos/kindergarten-math-counting-castle.mp4',
   'videos/kindergarten-math-number-safari.mp4',
   'videos/kindergarten-math-number-builders.mp4',
+  'videos/kindergarten-math-addition-garden.mp4',
   'videos/kindergarten-math-coin-treasure-hunt.mp4',
   'videos/kindergarten-math-shape-explorer.mp4',
   'videos/kindergarten-math-measurement-mission.mp4',

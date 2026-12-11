@@ -35,6 +35,7 @@
       'kindergarten-math-lesson-1':'kindergarten-math-counting-castle.mp4',
       'kindergarten-math-lesson-2':'kindergarten-math-number-safari.mp4',
       'kindergarten-math-lesson-3':'kindergarten-math-number-builders.mp4',
+      'kindergarten-math-lesson-4':'kindergarten-math-addition-garden.mp4',
       'kindergarten-math-lesson-5':'kindergarten-math-coin-treasure-hunt.mp4',
       'kindergarten-math-lesson-6':'kindergarten-math-shape-explorer.mp4',
       'kindergarten-math-lesson-7':'kindergarten-math-measurement-mission.mp4',
