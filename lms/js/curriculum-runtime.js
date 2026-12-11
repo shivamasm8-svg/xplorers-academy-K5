@@ -23,7 +23,15 @@
       'grade-1-math-lesson-5':'grade1-math-shape-explorer.mp4',
       'grade-1-math-lesson-6':'grade1-math-measurement-mission.mp4',
       'grade-1-math-lesson-7':'grade1-math-data-detective.mp4',
-      'grade-1-math-lesson-8':'grade1-math-money-hero.mp4'
+      'grade-1-math-lesson-8':'grade1-math-money-hero.mp4',
+      'grade-3-math-lesson-1':'grade3-math-number-castle.mp4',
+      'grade-3-math-lesson-2':'grade3-math-fraction-adventure.mp4',
+      'grade-3-math-lesson-3':'grade3-math-operation-arena.mp4',
+      'grade-3-math-lesson-4':'grade3-math-robot-equation-lab.mp4',
+      'grade-3-math-lesson-5':'grade3-math-shape-architect.mp4',
+      'grade-3-math-lesson-6':'grade3-math-measurement-mission.mp4',
+      'grade-3-math-lesson-7':'grade3-math-data-detective.mp4',
+      'grade-3-math-lesson-8':'grade3-math-money-master.mp4'
     };
     out.forEach(function(l){
       var file=legacyMathVideos[l.id];
