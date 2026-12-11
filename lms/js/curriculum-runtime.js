@@ -31,7 +31,14 @@
       'grade-3-math-lesson-5':'grade3-math-shape-architect.mp4',
       'grade-3-math-lesson-6':'grade3-math-measurement-mission.mp4',
       'grade-3-math-lesson-7':'grade3-math-data-detective.mp4',
-      'grade-3-math-lesson-8':'grade3-math-money-master.mp4'
+      'grade-3-math-lesson-8':'grade3-math-money-master.mp4',
+      'kindergarten-math-lesson-1':'kindergarten-math-counting-castle.mp4',
+      'kindergarten-math-lesson-2':'kindergarten-math-number-safari.mp4',
+      'kindergarten-math-lesson-3':'kindergarten-math-number-builders.mp4',
+      'kindergarten-math-lesson-5':'kindergarten-math-coin-treasure-hunt.mp4',
+      'kindergarten-math-lesson-6':'kindergarten-math-shape-explorer.mp4',
+      'kindergarten-math-lesson-7':'kindergarten-math-measurement-mission.mp4',
+      'kindergarten-math-lesson-8':'kindergarten-math-data-and-money-heroes.mp4'
     };
     out.forEach(function(l){
       var file=legacyMathVideos[l.id];
