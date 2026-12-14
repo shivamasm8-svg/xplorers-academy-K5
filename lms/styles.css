@@ -157,6 +157,19 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:8px 10px;
 .kp-practice{border-style:dashed;border-color:#3b82f6}
 .kp-practice.done{border-style:solid;border-color:#22c55e;box-shadow:0 0 0 5px rgba(34,197,94,.25)}
 .kp-tray .kp-o{width:60px;height:60px;font-size:36px}
+/* Labelled pictures (every picture carries a visible word) and shared activity options */
+.kp-o.kp-fig{width:auto;height:auto;min-width:72px;min-height:72px;padding:8px 10px 6px;display:inline-flex;flex-direction:column;gap:4px;font-size:32px}
+.kp-svg{width:40px;height:40px;display:block}
+.kp-emo{line-height:1}
+.kp-lbl{font-size:16px;font-weight:800;color:var(--ink);line-height:1.15;text-align:center;max-width:9em}
+.kp-scene-lbl{margin:6px 0 10px;font-weight:800;color:var(--ink2)}
+.kp-acts{margin-top:4px}
+.kp-act-opt{cursor:pointer;min-width:88px;min-height:72px}
+.kp-act-opt .kp-lbl{font-size:19px}
+.kp-act-opt.good{border-color:var(--good);background:var(--goodbg)}
+.kp-act-opt.bad{border-color:var(--badc);background:var(--badbg)}
+.kp-act-opt.lit .kp-badge{display:grid}
+.kp-round{margin:0 0 4px;font-weight:800;color:var(--accent);font-size:18px}
 .kp-foot{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
 .kp-q{border:0;margin:0 0 14px;padding:0}
 .kp-q legend{font-weight:800;margin-bottom:8px;font-size:20px;padding:0}
@@ -261,7 +274,7 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:8px 10px;
 .iws-summary div{background:var(--card2);border-radius:16px;padding:10px 16px;min-width:150px}
 .iws-summary dt{font-size:16px;color:var(--ink2);font-weight:700}.iws-summary dd{margin:2px 0 0;font-size:22px;font-weight:900}
 .iws-marks{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
-.iws-marks li{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:16px;background:var(--card);color:var(--ink);border:3px solid #86efac}
+.iws-marks li{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:10px 12px;border-radius:16px;background:var(--card);color:var(--ink);border:3px solid #86efac;min-width:0}
 .iws-marks li.bad{border-color:#fcd34d}
 .iws-marks .iws-pill-ans{margin-left:auto}
 .iws-mark{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-weight:900;color:#fff;background:#16a34a;flex:none}
@@ -269,6 +282,65 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:8px 10px;
 .iws-confetti{position:absolute;inset:0;pointer-events:none}
 .iws-confetti span{position:absolute;top:-10px;font-size:24px;animation:xa-fall 2.2s ease-in forwards}
 .iws-locked{border:2px dashed var(--line);border-radius:18px;padding:14px 18px;font-size:18px}.iws-locked p{margin:6px 0 0;color:var(--mut)}
+/* Worksheet: picture choices, ordering, two-part answers, draw-or-tell with teacher review */
+.iws-opt.iws-opt-pic{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-width:96px;padding:8px 14px}
+.iws-opt-img{font-size:34px;line-height:1}
+.iws-svg{width:44px;height:44px;display:block}
+.iws-obj .iws-svg{width:40px;height:40px}
+.iws-opt-pic .iws-opt-v{font-size:20px;font-weight:800}
+.iws-slot{margin-bottom:12px}.iws-slot-lbl{margin:0 0 8px;font-weight:800;font-size:19px}
+.iws-sketch-wrap{position:relative}
+.iws-sketch{display:block;width:100%;aspect-ratio:2/1;max-height:320px;border-radius:18px;background:#fff;border:3px dashed #a5b4fc;cursor:crosshair;touch-action:none}
+.iws-sketch-wrap .iws-canvas-empty{pointer-events:none}
+.iws-note-lbl{display:block;margin:12px 0 6px;font-weight:800;font-size:18px}
+.iws-note-in{width:100%;box-sizing:border-box;min-height:64px;font:inherit;font-size:18px;border-radius:14px;border:3px solid var(--edge);padding:10px 12px;color:var(--ink);background:#fff}
+.iws-review-note{margin:10px 0 0;padding:10px 12px;border-radius:14px;background:#ede9fe;color:#3b2a8c;font-weight:700}
+.iws-marks li.rv{border-color:#a78bfa}.iws-marks li.rv .iws-mark{background:#7c3aed}
+.iws-rv{flex-basis:100%;font-size:15px;font-weight:700;color:#5b21b6}
+.iws-feedback{flex-basis:100%;font-size:16px;font-weight:700;color:#065f46;background:#ecfdf5;border-radius:10px;padding:6px 10px;min-width:0;overflow-wrap:anywhere}
+.iws-marks .iws-pill-ans,.iws-marks .iws-rv{min-width:0;overflow-wrap:anywhere}
+/* Teacher Review tab (js/teacher-review.js) */
+.trv{display:grid;gap:14px;max-width:1100px}
+.trv .btn,.trv select,.trv input,.trv textarea{min-height:44px;font-size:16px}
+.trv .btn{min-width:44px}
+.trv :focus-visible,.tabs .tab:focus-visible{outline:3px solid #ffd54a;outline-offset:2px}
+.trv-sub{margin:0;color:var(--mut)}
+.trv-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.trv-stats .stat b{display:block;font-size:30px}
+.trv-filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;align-items:end}
+.trv-filters label{display:grid;gap:4px;font-weight:700;font-size:14px;margin:0}
+.trv-filters select,.trv-filters input{width:100%;box-sizing:border-box}
+.trv-count{margin:0;font-weight:700}
+.trv-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.trv-item{display:grid;gap:6px}
+.trv-item-top{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.trv-name{font-size:18px}
+.trv-status{margin-left:auto;font-weight:800;border-radius:99px;padding:4px 10px;background:#fef3c7;color:#78350f}
+.trv-status.s-reviewed{background:#dcfce7;color:#14532d}.trv-status.s-needs-follow-up{background:#ede9fe;color:#4c1d95}
+.trv-lesson,.trv-q,.trv-prompt{margin:0}.trv-q{font-weight:700}
+.trv-meta{margin:0;display:flex;flex-wrap:wrap;gap:6px 14px;color:var(--mut);font-size:14px}
+.trv-open{justify-self:start}
+.trv-nav{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.trv-nav .sp{flex:1}
+.trv-kicker{margin:0;color:var(--mut);font-weight:700}
+.trv-review h3{margin:6px 0}
+.trv-work{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:14px;align-items:start}
+.trv-draw-wrap canvas{display:block;width:100%;height:auto;aspect-ratio:2/1;border-radius:14px;border:2px solid var(--line);background:#fff}
+.trv-note-box{background:var(--panel2);border-radius:14px;padding:12px}
+.trv-label{margin:0 0 6px;font-weight:800}.trv-note{margin:0;white-space:pre-wrap;font-size:18px}
+.trv-none{color:var(--mut);font-style:italic}
+.trv-choices{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.trv-choice.on{outline:3px solid #22c55e;font-weight:800}
+.trv-field{display:grid;gap:6px;margin:0 0 12px;font-weight:700}
+.trv-field small{font-weight:400;color:var(--mut)}
+.trv-field textarea{width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:10px;border-radius:12px}
+.trv-save-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.trv-msg{margin:0;font-weight:700;color:#16a34a}.trv-msg.bad{color:#dc2626}
+.trv-empty p,.trv-error p{margin:0 0 6px}
+/* Phones: let the signed-in top bar wrap instead of widening the page (it pushed the page past 390px,
+   which made phones zoom out and mis-place taps on the dashboard). */
+@media (max-width:560px){.top{flex-wrap:wrap;gap:8px;padding:10px 14px}.top .sp{display:none}.who{flex-wrap:wrap;min-width:0;max-width:100%}.tabs{padding:10px 14px 0}}
+@media (max-width:700px){.trv-stats{grid-template-columns:1fr}.trv-work{grid-template-columns:1fr}.trv-status{margin-left:0}.trv-nav .sp{display:none}}
+@media (prefers-reduced-motion:reduce){.trv *{animation:none!important;transition:none!important}}
 @media (prefers-reduced-motion:reduce){.kp *,.kp,.iws *,.iws{animation:none!important;transition:none!important}}
 @media(max-width:560px){
   .kp-hero{flex-direction:column;padding:16px}.kp-card,.iws-card{padding:16px}
@@ -280,3 +352,62 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:8px 10px;
   .iws-steps{gap:6px}.iws-step{min-width:44px;height:44px;font-size:16px}
   .iws-obj{width:56px;height:56px;font-size:32px}
 }
+/* ---------- shared visual models (js/visual-models.js) and Grade 1 presentation ---------- */
+.xv{display:block}.kp-svg.xv,.iws-svg.xv{width:44px;height:44px}.xv-clock{width:72px;height:72px}.xv-tens{height:56px;width:auto;max-width:180px}.xv-arrow{width:64px;height:48px}
+.kp-o.kp-fig .xv-clock{width:60px;height:60px}.kp-o.kp-fig .xv-tens{height:48px}
+.xv-frames{display:flex;flex-wrap:wrap;gap:12px}
+.xv-frame{display:grid;grid-template-columns:repeat(5,40px);grid-template-rows:repeat(2,40px);border:3px solid var(--ink);border-radius:8px;overflow:hidden;background:#fff}
+.xv-cell{position:relative;width:40px;height:40px;border:1px solid #9ca3af;display:grid;place-items:center;border-radius:0;font-size:0}
+.kp-o.xv-cell{width:40px;height:40px;border-width:1px;border-color:#9ca3af;border-radius:0;transform:none}
+.xv-dot{width:26px;height:26px;border-radius:50%;background:#cbd5e1;border:2px solid var(--ink)}
+.kp-o.xv-cell.lit{background:#fef9c3;transform:none}.kp-o.xv-cell.lit .xv-dot{background:#ef4444}
+.xv-line{position:relative;height:84px;margin:8px 18px 4px;min-width:240px}
+.xv-axis{position:absolute;left:0;right:0;top:44px;height:3px;background:var(--ink)}
+.xv-tick{position:absolute;top:36px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center}
+.xv-tick i{display:block;width:3px;height:18px;background:var(--ink)}.xv-tick b{font-size:15px;margin-top:2px;color:var(--ink)}
+.xv-tick.xv-start b{background:#fde68a;border-radius:6px;padding:0 4px}
+.kp-o.xv-hop{position:absolute;top:6px;height:34px;border:3px solid transparent;border-top-color:#94a3b8;border-radius:50% 50% 0 0;background:transparent;width:auto;min-width:0;transform:none}
+.kp-o.xv-hop.lit{border-top-color:#2563eb;background:transparent;transform:none}.xv-hop .kp-badge{top:-10px}
+.xv-blocks{display:flex;flex-wrap:wrap;align-items:flex-end;gap:6px}
+.kp-o.xv-rod{width:18px;height:120px;border-radius:4px;background:repeating-linear-gradient(#bfdbfe 0 11px,#1f1b3d 11px 12px);border:2px solid var(--ink)}
+.kp-o.xv-cube{width:18px;height:18px;border-radius:3px;background:#fde68a;border:2px solid var(--ink)}
+.kp-o.xv-rod.lit,.kp-o.xv-cube.lit{transform:translateY(-4px);border-color:#16a34a}
+.xv-tiles{display:flex;flex-wrap:wrap;gap:8px}
+.kp-o.xv-tile{width:auto;min-width:52px;height:56px;padding:0 12px;font-size:28px;font-weight:900;font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif}
+.xv-steps{list-style:none;margin:0;padding:0;display:grid;gap:8px;width:100%}
+.kp-o.xv-step{display:flex;justify-content:flex-start;gap:10px;width:100%;height:auto;min-height:48px;padding:6px 12px;font-size:18px;font-weight:700;text-align:left}
+.xv-num{display:grid;place-items:center;flex:0 0 32px;height:32px;border-radius:50%;background:#ede9fe;color:var(--ink);font-size:16px}
+.xv-chart{display:grid;gap:6px;width:100%;max-width:520px}
+.xv-row{display:grid;grid-template-columns:minmax(70px,9em) 1fr 36px;align-items:center;gap:8px;font-size:17px}
+.kp-o.xv-row{width:100%;height:auto;min-height:40px;padding:4px 8px;font-size:17px;justify-items:stretch}
+.xv-lbl{font-weight:800;color:var(--ink);overflow-wrap:anywhere}.xv-val{min-height:22px;display:flex;align-items:center;color:#b45309;letter-spacing:2px;overflow-wrap:anywhere}
+.xv-bar{display:block;height:20px;border-radius:5px;background:#60a5fa;border:2px solid var(--ink)}
+.xv-tchart .xv-val{display:none}.xv-tchart .xv-row{grid-template-columns:1fr 48px;border-bottom:2px solid var(--ink)}
+.xv-n{font-weight:900;text-align:right;color:var(--ink)}
+/* Grade 1: same component, slightly smaller text than Pre-K, one idea per card */
+.kp-g1 .kp-big{font-size:clamp(22px,4.2vw,28px)}.kp-g1 .kp-title{font-size:clamp(21px,3.8vw,26px)}.kp-g1 .kp-text{font-size:18px}
+.kp-g1 .kp-act-opt .kp-lbl{font-size:17px}.kp-g1 .kp-choice-wide{font-size:17px}.kp-g1 .kp-lbl{max-width:11em}
+.kp-g1 .kp-demo{overflow-x:auto}
+/* Kindergarten decks keep Pre-K-sized text; long labels wrap and wide models scroll. */
+.kp-k .kp-lbl{max-width:10em}
+/* Grades 2-5 decks use the Grade 1 sizes. */
+.kp-g2 .kp-big,.kp-g3 .kp-big,.kp-g4 .kp-big,.kp-g5 .kp-big{font-size:clamp(22px,4.2vw,28px)}.kp-g2 .kp-title,.kp-g3 .kp-title,.kp-g4 .kp-title,.kp-g5 .kp-title{font-size:clamp(21px,3.8vw,26px)}
+.kp-g2 .kp-text,.kp-g3 .kp-text,.kp-g4 .kp-text,.kp-g5 .kp-text{font-size:18px}.kp-g2 .kp-act-opt .kp-lbl,.kp-g3 .kp-act-opt .kp-lbl,.kp-g4 .kp-act-opt .kp-lbl,.kp-g5 .kp-act-opt .kp-lbl{font-size:17px}
+.kp-g2 .kp-lbl,.kp-g3 .kp-lbl,.kp-g4 .kp-lbl,.kp-g5 .kp-lbl{max-width:12em}.kp-g2 .kp-demo,.kp-g3 .kp-demo,.kp-g4 .kp-demo,.kp-g5 .kp-demo{overflow-x:auto}.kp-k .kp-demo{overflow-x:auto}
+/* Interactive worksheet: picture or data shown with the question; typed answers */
+.iws-stim{margin:8px 0 4px;display:flex;justify-content:center}.iws-stim .xv-clock{width:120px;height:120px}.iws-stim .xv-tens{height:90px;max-width:100%}.iws-stim .iws-svg,.iws-stim .kp-svg{width:80px;height:80px}
+.iws-chart{flex-direction:column;align-items:stretch}
+.iws-in-lbl{display:block;font-weight:800;margin:4px 0 6px;color:var(--ink)}
+.iws-in{width:100%;max-width:420px;min-height:56px;font-size:24px;font-weight:800;padding:8px 14px;border:3px solid var(--edge);border-radius:14px;background:#fff;color:var(--ink);box-sizing:border-box}
+.iws-in-num{max-width:180px;text-align:center;font-size:30px;letter-spacing:2px}
+.iws-in:focus-visible{outline:4px solid #ffd54a;outline-offset:3px}
+.iws-opt-img .xv-clock{width:64px;height:64px}.iws-opt-img .xv-tens{height:56px}
+@media (max-width:520px){.xv-frame{grid-template-columns:repeat(5,32px);grid-template-rows:repeat(2,32px)}.xv-cell,.kp-o.xv-cell{width:32px;height:32px}.xv-dot{width:20px;height:20px}.xv-line{min-width:0;margin:8px 10px 4px}.xv-tick b{font-size:12px}.kp-o.xv-rod{height:96px}}
+.kp-progress{flex:1 1 120px;min-width:80px;max-width:240px;height:12px;border-radius:99px;background:#ede9fe;border:2px solid var(--edge);overflow:hidden}
+.kp-progress>span{display:block;height:100%;background:linear-gradient(90deg,#6d4aff,#22c55e);border-radius:99px;transition:width .3s}
+.iws-confirm{border:3px solid #f59e0b;background:#fffbeb}.iws-confirm p{font-size:18px;margin:4px 0 12px}
+
+.fpi-emedia,.qmedia{max-width:100%;white-space:normal;overflow-wrap:anywhere;word-break:break-word;line-height:1.28;font-size:clamp(32px,8vw,76px)}
+.lesson-media video{max-width:100%}
+#key-release{overflow-wrap:anywhere}
+#key-release select{max-width:100%;padding:.6rem}

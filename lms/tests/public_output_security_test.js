@@ -37,7 +37,13 @@ assert.ok(scripts.length > 30, 'index.html script list');
 assert.ok(!scripts.some(s => /^data\/|curriculum\/production\//.test(s)), 'index.html loads unsanitized curriculum');
 for (const s of scripts) assert.ok(PublicAssets.resolve('/lms/' + s), 'index.html script is not publicly approved: ' + s);
 const curriculumScripts = scripts.filter(s => s.startsWith('generated-public/'));
-assert.strictEqual(curriculumScripts.length, 23, 'math + 2 pilot + 20 production curriculum scripts');
+// The Pre-K ELAR worksheets (student-safe build) load after pre-k-elar.js and are scanned with everything else below.
+assert.ok(curriculumScripts.indexOf('generated-public/curriculum/pre-k-elar-worksheets.js') > curriculumScripts.indexOf('generated-public/curriculum/pre-k-elar.js'), 'ELAR worksheets load after the ELAR lessons');
+// Authored worksheets (lms/server/worksheet-sets.js, Kindergarten to Grade 5) are student-safe builds too; each
+// loads after its grade's lesson scripts and is scanned below with everything else.
+const authoredSheets = require('../server/worksheet-sets').SETS.filter(s => s.grade !== 'pre-k').map(s => ({grade: s.grade, file: s.public.replace(/^lms\//, '')}));
+authoredSheets.forEach(s => assert.ok(curriculumScripts.indexOf(s.file) > curriculumScripts.indexOf('generated-public/curriculum/' + s.grade + '-science.js'), s.file + ' loads after the ' + s.grade + ' lessons'));
+assert.strictEqual(curriculumScripts.length, 24 + authoredSheets.length, 'math + 2 pilot + 20 production curriculum scripts + Pre-K ELAR worksheets + authored worksheets');
 
 // 4. Simulated student browser globals.
 const win = {};

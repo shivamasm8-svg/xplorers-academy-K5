@@ -106,9 +106,39 @@
     return Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0');
   }
   function progressId(l){
-    if(!lessonVideos(l).length)return l.id;
     var me=App.me&&App.me();
     return l.id+'.video-workflow.'+encodeURIComponent(me&&me.id||'guest');
+  }
+  function lessonData(l){
+    var sheet=(window.XA_AUTHORED_WORKSHEETS||{})[l.id]||(window.XA_PREK_ELAR_WORKSHEETS||{})[l.id];
+    if(sheet) l.worksheet=sheet;
+    if(/^grade-[678]$/.test(l.grade)){
+      if(!window.XA_KEY_POINTS[l.id]){
+        var questions=l.quiz.questions.filter(function(q){
+          return Array.isArray(q.options)&&Number.isInteger(q.answer)&&q.options[q.answer]!=null;
+        });
+        var ideas=(l.keyPoints||[]).slice();
+        if(!ideas.length)ideas=[l.objective].concat(questions.map(function(q){return q.explain||q.explanation;}).filter(Boolean).slice(0,3));
+        var review=function(q){return {q:q.prompt,options:q.options.map(String),answer:q.answer};};
+        var checks=questions.slice(-2).map(review);
+        if(checks.length===1){
+          var other=window.XA_PRODUCTION_LESSONS.find(function(x){return x.grade===l.grade&&x.subject!==l.subject&&x.objective;});
+          checks.push({q:'Which objective belongs to this lesson?',options:[other.objective,l.objective],answer:1});
+        }
+        window.XA_KEY_POINTS[l.id]={
+          bigIdea:l.title,intro:l.objective,requireTry:true,remember:ideas[0],
+          vocabulary:(l.vocabulary||[]).map(function(v){return typeof v==='string'?[v,'']:[v.term||v.word||'',v.definition||''];}),
+          home:'Explain this lesson in your own words. Give an example and describe how you checked it.',
+          points:ideas.map(function(text,i){
+            var q=questions[i%questions.length];
+            return {title:'Key point '+(i+1),text:text,icon:'??',demo:{type:'scene',items:[{label:text,pic:'??'}]},
+              tryIt:{type:'choose',prompt:q.prompt,options:q.options.map(function(x){return {label:String(x)};}),answer:q.answer,done:q.explain||q.explanation||'Correct!'}};
+          }),check:checks
+        };
+      }
+      l.keyPoints=XAKeyPoints.points(l);
+    }
+    return attachVideos(l);
   }
   function saveProgress(l,patch){save(progressId(l),patch);}
   function legacy(){if(!window.DB||!DB.C)return [];var map={PK:'pre-k',K:'kindergarten','1':'grade-1','2':'grade-2','3':'grade-3','4':'grade-4','5':'grade-5','6':'grade-6','7':'grade-7','8':'grade-8'},out=[];(DB.C.grades||[]).forEach(function(g){var grade=map[g.id];if(!grade)return;(g.quizzes||[]).filter(function(q){return q.kind!=='boss';}).forEach(function(q,i){var w=(g.worksheets||[])[i]||null,folder=g.folder,file=function(v){return v?'/dist/'+folder+'/'+v.replace('../'+folder+'/',''):null;},key=g.id==='PK'?'PreK':g.id==='K'?'Kindergarten':'Grade'+g.id;out.push({id:grade+'-math-lesson-'+(i+1),grade:grade,subject:'math',order:i+1,title:q.title,shortDescription:q.desc||'',objective:w&&w.objective||'',teksTags:q.teks?[q.teks]:[],videoStatus:'coming-soon',video:{title:'Lesson video coming soon.',transcript:'No transcript is available until the video is reviewed.'},quiz:{questions:q.questions||[]},legacyQuizId:q.id,quizStatus:q.questions&&q.questions.length?'available':'missing',worksheet:w?{html:w.html,pdf:w.pdf,problems:w.problems||[],questions:(w.problems||[]).map(function(x){return x.q;}),instructions:w.objective||'Complete the practice problems.'}:null,worksheetStatus:w?'available':'missing',worksheetUrl:w&&file(w.html||w.pdf),answerKeyStatus:'available',keyPoints:window.XAKeyPoints?XAKeyPoints.points({id:grade+'-math-lesson-'+(i+1)}):[],remember:w&&w.objective||'Show your thinking.',status:'Published',developmentOnly:false});});});
@@ -154,7 +184,7 @@
     });
     return dev?out:out.filter(function(l){return l.status==='Published';});
   }
-  function all(){var m=new Map();(window.XA_PILOTS||[]).concat(window.XA_PRODUCTION_LESSONS||[]).forEach(function(x){if(x.status==='Published'||(dev&&x.developmentOnly))m.set(x.id,x);});legacy().forEach(function(x){m.set(x.id,x);});return Array.from(m.values()).map(attachVideos);}
+  function all(){var m=new Map();(window.XA_PILOTS||[]).concat(window.XA_PRODUCTION_LESSONS||[]).forEach(function(x){if(x.status==='Published'||(dev&&x.developmentOnly))m.set(x.id,x);});legacy().forEach(function(x){m.set(x.id,x);});return Array.from(m.values()).map(lessonData);}
   var route=function(p){return window.XACurriculumRoutes&&XACurriculumRoutes.matchCurriculumRoute(p);},base=(location.pathname.indexOf('/lms/')>=0?location.pathname.slice(0,location.pathname.indexOf('/lms/')+5):'/lms/'),url=function(g,s,l){return base+'academic-hub/'+g+'/'+s+(l?'/'+l:'')+(dev?'?dev=1':'');},go=function(t){history.pushState({},'',t);App.render();};
   function progress(l){var p=Object.assign({videoWatched:false,quizSubmitted:false,quizScore:null,quizAttempts:0,keyPointsOpened:false,worksheetCompleted:false,lessonCompleted:false},get(progressId(l)));
     var videos=lessonVideos(l);
@@ -165,6 +195,10 @@
       }
       p.videoWatched=videos.every(function(v){return (p.completedVideos||[]).includes(v.url);});
     }
+    if(videos.length&&!p.videoWatched)p.quizSubmitted=false;
+    if(!p.quizSubmitted)p.keyPointsOpened=false;
+    if(!p.keyPointsOpened)p.worksheetCompleted=false;
+    if(!p.worksheetCompleted)p.lessonCompleted=false;
     var req=[videos.length>0,l.quizStatus!=='missing',!!(l.keyPoints||[]).length,!!l.worksheet],done=[p.videoWatched,p.quizSubmitted,p.keyPointsOpened,p.worksheetCompleted];p.completion=Math.round(done.filter(function(x,i){return req[i]&&x;}).length/Math.max(1,req.filter(Boolean).length)*100);return p;}
   function finish(l){var p=progress(l),ready=(!lessonVideos(l).length||p.videoWatched)&&(l.quizStatus==='missing'||p.quizSubmitted)&&(!(l.keyPoints||[]).length||p.keyPointsOpened)&&(!l.worksheet||p.worksheetCompleted);if(ready&&!p.lessonCompleted)saveProgress(l,{lessonCompleted:true,completedAt:new Date().toISOString()});}
   function shell(title,body){return '<div class="curriculum-shell"><div class="curriculum-top"><b class="academy-mark">✦ Xplorers <span>Academy</span></b><button class="btn sm" id="curr-home">⌂ Home</button><button class="btn sm pri">🎓 Academic Hub</button><span class="sp"></span><button class="btn sm" id="curr-back">Back</button></div><div id="curriculum-body"><h2>'+title+'</h2>'+body+'</div></div>';}
@@ -205,22 +239,22 @@
     });
     // Count the seconds actually watched (pauses, buffering, replays and refreshes are fine; skipping ahead is not).
     // Watched spans and the last position are kept on this device, so a refresh resumes instead of starting over.
-    var key='xa.video.'+((App.me&&App.me()&&App.me().id)||'guest')+'.'+l.id+'.'+v.url,saved={};
+    var key='xa.video.'+((App.me&&App.me()&&App.me().id)||'guest')+'.'+l.id+'--'+i,saved={};
     try{saved=JSON.parse(localStorage.getItem(key))||{};}catch(e){saved={};}
     var spans=Array.isArray(saved.spans)?saved.spans.filter(function(s){return Array.isArray(s)&&s.length===2&&s[1]>s[0];}):[],last=null,lastSave=0;
     // The browser's own record of what was played (skips are not in it) plus what this device saved before a refresh.
     function playedRanges(){var out=[],p=video.played;try{for(var i=0;p&&i<p.length;i++)if(p.end(i)>p.start(i))out.push([p.start(i),p.end(i)]);}catch(e){}return out;}
     function merged(){var s=spans.concat(playedRanges()).sort(function(a,b){return a[0]-b[0];}),out=[];s.forEach(function(x){var t=out[out.length-1];if(t&&x[0]<=t[1])t[1]=Math.max(t[1],x[1]);else out.push([x[0],x[1]]);});return out;}
     function watchedSeconds(){return merged().reduce(function(n,x){return n+(x[1]-x[0]);},0);}
-    function remember(force){spans=merged();var now=Date.now();if(!force&&now-lastSave<2000)return;lastSave=now;try{localStorage.setItem(key,JSON.stringify({spans:spans,pos:video.currentTime||0}));}catch(e){}}
+    function remember(force){spans=merged();var now=Date.now();if(!force&&now-lastSave<2000)return;lastSave=now;try{localStorage.setItem(key,JSON.stringify({updatedAt:new Date().toISOString(),spans:spans,pos:video.currentTime||0}));}catch(e){}}
     function pct(){return video.duration&&isFinite(video.duration)?Math.min(100,Math.round(watchedSeconds()/video.duration*100)):0;}
     function complete(){
       var d=video.duration;if(!d||!isFinite(d))return false;
       var m=merged(),startOk=m.some(function(x){return x[0]<=1.5;}),endOk=m.some(function(x){return x[1]>=d-1.5;});
-      return startOk&&endOk&&watchedSeconds()>=d*0.90;
+      return startOk&&endOk&&watchedSeconds()>=d*0.95;
     }
     function finishWatch(){
-      if(watched())return;
+      if(watched()||!video.isConnected)return;
       if(!complete()){status.textContent='You have watched '+pct()+'% of the video. Watch the parts you skipped to unlock the quiz.';return;}
       remember(true);
       var completed=(progress(l).completedVideos||[]).concat(v.url);
@@ -248,25 +282,41 @@
       if(!video.seeking&&(!video.paused||video.ended))credit(t);
       last=(video.paused&&!video.ended)||video.seeking?null:t;
       remember(false);
-      if(!watched()&&video.duration&&t>=video.duration-1.5&&complete())finishWatch();
+      if(!watched()&&video.duration&&t>=video.duration-0.2&&complete())finishWatch();
     });
     video.addEventListener('ended',function(){video.removeAttribute('data-playing');if(video.duration)credit(video.duration);last=null;remember(true);finishWatch();});
   }
   function lesson(r,l){var p=progress(l),retry=retryData(l,p),next=all().find(function(x){return x.grade===l.grade&&x.subject===l.subject&&x.order===l.order+1;}),prev=all().find(function(x){return x.grade===l.grade&&x.subject===l.subject&&x.order===l.order-1;}),unlock=!lessonVideos(l).length||p.videoWatched,body='<nav class="breadcrumbs">'+grades[l.grade]+' → '+subjects[l.subject]+' → '+esc(l.title)+'</nav><section class="lesson-header"><h1>'+esc(l.title)+'</h1><p>'+esc(l.shortDescription)+'</p><p>Objective: '+esc(l.objective||'')+' · '+durationLabel(l)+'</p><div class="tag-row">'+(l.teksTags||[]).map(function(t){return '<span class="pill">'+esc(t)+'</span>';}).join('')+'</div><b>'+p.completion+'% complete</b></section><div class="lesson-progress"><span>Video</span><span>Quiz</span><span>Key Points</span><span>Worksheet</span><span>Complete</span></div>';
     body+='<section class="lesson-step"><h2>1. Video</h2><div class="video-box">'+(lessonVideos(l).length?videoMarkup(l,p):'<div class="video-coming">Lesson Video Coming Soon</div>')+
       (l.video&&l.video.transcript?'<details><summary>Transcript and accessible text alternative</summary><p>'+esc(l.video.transcript)+'</p></details>':'')+'</div></section>';
-    body+='<section class="lesson-step"><h2>2. Quiz</h2><div id="quiz-step">'+(!unlock?'<p>Watch all videos to unlock the quiz.</p>':p.quizSubmitted?'<p>Score: <b>'+(p.quizScore===null?'Not auto-scored':p.quizScore+'%')+'</b> · Attempts: '+p.quizAttempts+'</p><button class="btn" id="retry">'+((l.grade==='pre-k'||l.grade==='kindergarten'||l.grade==='grade-1'||l.grade==='grade-2'||l.grade==='grade-3'||l.grade==='grade-4'||l.grade==='grade-5'||l.grade==='grade-6'||l.grade==='grade-7'||l.grade==='grade-8')?(retry?'Retry incorrect questions':(p.quizPendingReview?'Completed — teacher review pending':'Restart Quiz')):'Retry incorrect questions')+'</button>':l.quizStatus!=='available'?'<p>Interactive Quiz Coming Soon</p>':'<button class="btn pri" id="start-quiz">Start Quiz</button>')+'</div></section>';
+    body+='<section class="lesson-step"><h2>2. Quiz</h2><div id="quiz-step">'+(!unlock?'<p>Watch at least 95% of each video through the end to unlock the quiz.</p>':p.quizSubmitted?'<p>Score: <b>'+(p.quizScore===null?'Not auto-scored':p.quizScore+'%')+'</b> · Attempts: '+p.quizAttempts+'</p><button class="btn" id="retry">'+((l.grade==='pre-k'||l.grade==='kindergarten'||l.grade==='grade-1'||l.grade==='grade-2'||l.grade==='grade-3'||l.grade==='grade-4'||l.grade==='grade-5'||l.grade==='grade-6'||l.grade==='grade-7'||l.grade==='grade-8')?(retry?'Retry incorrect questions':(p.quizPendingReview?'Completed — teacher review pending':'Restart Quiz')):'Retry incorrect questions')+'</button>':l.quizStatus!=='available'?'<p>Interactive Quiz Coming Soon</p>':'<button class="btn pri" id="start-quiz">Start Quiz</button>')+'</div></section>';
     var kpRich=window.XAKeyPoints&&XAKeyPoints.has(l);
     body+='<section class="lesson-step"><h2>3. Key Points</h2>'+(kpRich?(p.quizSubmitted?XAKeyPoints.render(l,{done:p.keyPointsOpened}):XAKeyPoints.renderLocked(l)):l.keyPoints&&l.keyPoints.length?(p.quizSubmitted?'<ul>'+l.keyPoints.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul><button class="btn" id="open-points">Open Key Points</button>':'<p>Submit the quiz to open Key Points.</p>'):'<p>Key Points are coming soon for this preserved Math resource.</p>')+'</section>';
     var iws=window.XAInteractiveWorksheet&&XAInteractiveWorksheet.supports(l);
     body+='<section class="lesson-step"><h2>4. Worksheet</h2>'+(l.worksheetStatus!=='available'?'<p>Worksheet Coming Soon</p>':(p.keyPointsOpened||!l.keyPoints.length?iws?'<div id="iws-root" class="iws"></div>':worksheetMarkup(l)+'<button class="btn" id="print-worksheet">Print</button> <button class="btn pri" id="worksheet-done">Mark Complete</button>':'<p>Open Key Points to unlock the worksheet.</p>'))+'</section>';
-    var me=App.me&&App.me(),allowed=me&&(me.role==='teacher'||me.role==='parent');body+='<section class="lesson-step"><h2>Answer Key</h2>'+(iws?'<div id="iws-key"></div>':allowed?(l.answerKeyStatus==='available'?(l.answerKey?answerMarkup(l)+'<p class="pill warn">Teacher/Parent mode. Client-side role checks are not production-secure.</p>':'<p class="answer-key-protected">🔒 Answer keys require authenticated Teacher/Parent access in the full LMS.</p>'):'<p>Answer Key Coming Soon</p>'):l.answerKeyStatus==='available'&&!l.answerKey?'<p class="answer-key-protected">🔒 Answer keys require authenticated Teacher/Parent access in the full LMS.</p>':'<p>Answer key is available in permitted Teacher or Parent Mode only.</p>')+'</section><section class="lesson-step"><h2>5. Complete Lesson</h2><p>'+(p.lessonCompleted?'<span class="pill ok">Lesson complete.</span>':'Complete the required learning steps to finish this lesson.')+'</p></section><nav class="lesson-nav"><button class="btn" id="prev" '+(prev?'':'disabled')+'>Previous Lesson</button><button class="btn" id="subject">Back to Subject</button><button class="btn pri" id="next" '+(p.lessonCompleted&&next?'':'disabled')+'>Next Lesson</button></nav>';
+    var me=App.me&&App.me(),allowed=me&&(me.role==='teacher'||me.role==='parent');body+='<section class="lesson-step"><h2>Answer Key</h2>'+(iws?'<div id="iws-key"></div><div id="key-release"></div>':allowed?(l.answerKeyStatus==='available'?(l.answerKey?answerMarkup(l)+'<p class="pill warn">Teacher/Parent mode. Client-side role checks are not production-secure.</p>':'<p class="answer-key-protected">🔒 Answer keys require authenticated Teacher/Parent access in the full LMS.</p>'):'<p>Answer Key Coming Soon</p>'):l.answerKeyStatus==='available'&&!l.answerKey?'<p class="answer-key-protected">🔒 Answer keys require authenticated Teacher/Parent access in the full LMS.</p>':'<p>Answer key is available in permitted Teacher or Parent Mode only.</p>')+'</section><section class="lesson-step"><h2>5. Complete Lesson</h2><p>'+(p.lessonCompleted?'<span class="pill ok">? Lesson complete!</span>':'<button class="btn pri" id="complete-lesson" '+(p.worksheetCompleted&&p.keyPointsOpened&&p.quizSubmitted&&unlock?'':'disabled')+'>Complete Lesson</button>')+'</p></section><nav class="lesson-nav"><button class="btn" id="prev" '+(prev?'':'disabled')+'>Previous Lesson</button><button class="btn" id="subject">Back to Subject</button><button class="btn pri" id="next" '+(p.lessonCompleted&&next?'':'disabled')+'>Next Lesson</button></nav>';
     var out=shell(esc(l.title),body);setTimeout(function(){wireLesson(l,prev,next);},0);return out;}
   // Guided sequence: when a step finishes, remember the next step for this lesson; after the page re-renders,
   // bring the learner to it (scroll, focus, announce). Video complete opens the quiz automatically.
   function setNext(l,step){try{sessionStorage.setItem('xa.next.'+l.id,step);}catch(e){}}
+  var lastLesson=null;
   var guided=null;   // the step just shown: re-applied if the page re-renders right after (e.g. when the quiz window closes)
-  function guideNext(l){setTimeout(function(){showNext(l);},250);}
+  function guideNext(l){
+    var entering=lastLesson!==l.id;
+    lastLesson=l.id;
+    setTimeout(function(){
+      if(lastLesson!==l.id)return;
+      if(entering&&!sessionStorage.getItem('xa.next.'+l.id)){
+        var p=progress(l);
+        var step=p.worksheetCompleted?'Complete':p.keyPointsOpened?'Worksheet':p.quizSubmitted?'Key Points':p.videoWatched?'Quiz':null;
+        if(step){
+          var h=Array.from(document.querySelectorAll('.lesson-step h2')).find(function(el){return el.textContent.includes(step);});
+          if(h)h.scrollIntoView({block:'start'});
+        }
+      }
+      showNext(l);
+    },250);
+  }
   function showNext(l){
     var key='xa.next.'+l.id,step=null;try{step=sessionStorage.getItem(key);}catch(e){}
     var again=!step&&guided&&guided.id===l.id&&Date.now()<guided.until;
@@ -281,11 +331,17 @@
     if(!again||step!=='quiz')sec.scrollIntoView({block:'start',behavior:reduce?'auto':'smooth'});
     if(h&&!(document.activeElement&&sec.contains(document.activeElement)&&document.activeElement!==document.body)){h.setAttribute('tabindex','-1');h.focus({preventScroll:true});}
     var note=sec.querySelector('.next-step-note')||document.createElement('p');note.className='next-step-note';note.setAttribute('role','status');
-    note.textContent=step==='quiz'?'Great watching! The quiz is open now.':step==='kp'?'Quiz done! Next: Key Points.':step==='worksheet'?'Key Points done! Next: the worksheet.':'Great work! This lesson is complete.';
+    note.textContent=step==='quiz'?'Great watching! The quiz is open now.':step==='kp'?'Quiz done! Next: Key Points.':step==='worksheet'?'Key Points done! Next: the worksheet.':progress(l).lessonCompleted?'Great work! This lesson is complete.':'Worksheet submitted. Select Complete Lesson to finish.';
     if(h&&!note.parentNode)h.insertAdjacentElement('afterend',note);
-    if(step==='quiz'&&!again&&!progress(l).quizSubmitted&&document.querySelector('#start-quiz'))setTimeout(function(){if(document.querySelector('#start-quiz')&&!document.querySelector('.front-page-quiz-root'))quiz(l);},900);
+    if(step==='quiz'&&!again&&!progress(l).quizSubmitted&&document.querySelector('#start-quiz'))setTimeout(function(){if(lastLesson===l.id&&document.querySelector('#start-quiz')&&!document.querySelector('.front-page-quiz-root'))quiz(l);},900);
   }
-  function wireLesson(l,prev,next){wire();lessonVideos(l).forEach(function(v,i){wireVideo(l,v,i);});document.querySelector('#open-points')?.addEventListener('click',function(){if(window.XAKeyPoints&&XAKeyPoints.has(l)&&!XAKeyPoints.ready(l))return;setNext(l,'worksheet');saveProgress(l,{keyPointsOpened:true});App.render();setTimeout(function(){var w=document.querySelector('#iws-root');if(w)w.scrollIntoView({block:'start'});},0);});document.querySelector('#worksheet-done')?.addEventListener('click',function(){setNext(l,'complete');saveProgress(l,{worksheetCompleted:true});finish(l);App.render();});document.querySelector('#print-worksheet')?.addEventListener('click',function(){print();});if(window.XAKeyPoints)XAKeyPoints.wire(document.querySelector('#curriculum-body'),l);var iwsRoot=document.querySelector('#iws-root');if(iwsRoot)XAInteractiveWorksheet.mount({root:iwsRoot,keySlot:document.querySelector('#iws-key'),lesson:l,restoreCompletion:l.id==='pre-k-math-lesson-1',me:App.me&&App.me(),onSubmitted:function(){if(!iwsRoot.isConnected)return;var p=progress(l);if(p.worksheetCompleted&&p.lessonCompleted)return;setNext(l,'complete');saveProgress(l,{worksheetCompleted:true});finish(l);App.render();}});document.querySelector('#subject')?.addEventListener('click',function(){go(url(l.grade,l.subject));});document.querySelector('#prev')?.addEventListener('click',function(){if(prev)go(url(prev.grade,prev.subject,'lesson-'+prev.order));});document.querySelector('#next')?.addEventListener('click',function(){if(next)go(url(next.grade,next.subject,'lesson-'+next.order));});document.querySelector('#start-quiz')?.addEventListener('click',function(){quiz(l);});document.querySelector('#retry')?.addEventListener('click',function(){quiz(l,true);});guideNext(l);}
+  function wireLesson(l,prev,next){wire();
+    document.getElementById('complete-lesson')?.addEventListener('click',function(){finish(l);App.render();});
+    if(window.XARelease)window.XARelease.mount(l);
+    lessonVideos(l).forEach(function(v,i){wireVideo(l,v,i);});document.querySelector('#open-points')?.addEventListener('click',function(){if(window.XAKeyPoints&&XAKeyPoints.has(l)&&!XAKeyPoints.ready(l))return;setNext(l,'worksheet');saveProgress(l,{keyPointsOpened:true});App.render();setTimeout(function(){var w=document.querySelector('#iws-root');if(w)w.scrollIntoView({block:'start'});},0);});document.querySelector('#worksheet-done')?.addEventListener('click',function(){setNext(l,'complete');saveProgress(l,{worksheetCompleted:true});App.render();});document.querySelector('#print-worksheet')?.addEventListener('click',function(){print();});if(window.XAKeyPoints)XAKeyPoints.wire(document.querySelector('#curriculum-body'),l);var iwsRoot=document.querySelector('#iws-root');if(iwsRoot)XAInteractiveWorksheet.mount({root:iwsRoot,keySlot:document.querySelector('#iws-key'),lesson:l,restoreCompletion:true,onRetry:function(){
+      saveProgress(l,{worksheetCompleted:false,lessonCompleted:false});
+      App.render();
+    },me:App.me&&App.me(),onSubmitted:function(){if(!iwsRoot.isConnected)return;var p=progress(l);if(p.worksheetCompleted)return;setNext(l,'complete');saveProgress(l,{worksheetCompleted:true});App.render();}});document.querySelector('#subject')?.addEventListener('click',function(){go(url(l.grade,l.subject));});document.querySelector('#prev')?.addEventListener('click',function(){if(prev)go(url(prev.grade,prev.subject,'lesson-'+prev.order));});document.querySelector('#next')?.addEventListener('click',function(){if(next)go(url(next.grade,next.subject,'lesson-'+next.order));});document.querySelector('#start-quiz')?.addEventListener('click',function(){quiz(l);});document.querySelector('#retry')?.addEventListener('click',function(){quiz(l,true);});guideNext(l);}
   function quiz(l,wantRetry){
     if(lessonVideos(l).length&&!progress(l).videoWatched)return;
     var me=App.me&&App.me();
@@ -306,6 +362,6 @@
     var box=document.querySelector('#quiz-step');
     if(box)box.innerHTML='<div class="empty"><h3>Interactive Quiz Coming Soon</h3><p>This lesson does not have a published quiz yet.</p></div>';
   }
-  function render(r,me){if(!me)return null;if(r.kind==='academic-hub'&&!r.subject)return hub(r);if(!r.subject)return shell(grades[r.grade],'<p>Select a subject.</p>');var l=r.slug&&all().find(function(x){return x.grade===r.grade&&x.subject===r.subject&&('lesson-'+x.order===r.slug||x.id===r.slug);});if(r.slug&&!l)return shell('Not found','<div class="empty"><h3>Lesson not found</h3><p>This grade, subject, or lesson is unavailable.</p></div>');return r.slug?lesson(r,l):subject(r);}
+  function render(r,me){if(!r.slug)lastLesson=null;if(!me)return null;if(r.kind==='academic-hub'&&!r.subject)return hub(r);if(!r.subject)return shell(grades[r.grade],'<p>Select a subject.</p>');var l=r.slug&&all().find(function(x){return x.grade===r.grade&&x.subject===r.subject&&('lesson-'+x.order===r.slug||x.id===r.slug);});if(r.slug&&!l)return shell('Not found','<div class="empty"><h3>Lesson not found</h3><p>This grade, subject, or lesson is unavailable.</p></div>');return r.slug?lesson(r,l):subject(r);}
   window.XACurriculum={match:route,render:render,lessons:all,progress:progress,navigate:go,href:url,grades:grades,subjects:subjects,DEV:dev};window.addEventListener('popstate',function(){App.render();});
 }());

@@ -25,7 +25,8 @@ const check = (ok, msg) => { console.log((ok ? 'PASS ' : 'FAIL ') + msg); if (!o
   check(!/data\/content\.js|curriculum\/production\//.test(shell.body), 'LMS shell loads no unsanitized curriculum');
   for (const p of ['/lms/academic-hub', '/lms/academic-hub/pre-k/math/lesson-1?dev=1', '/lms/academic-hub/grade-8/science/lesson-3', '/academic-hub/grade-4/elar', '/grade-1/science/lesson-1'])
     check((await get(p)).status === 200, 'history route ' + p);
-  check((await get('/')).status === 302, '/ redirects to /lms/');
+  const home = await get('/');
+  check(home.status === 200 && /Xplorers Academy/.test(home.body) && !/AnswerKey|answer.?key/i.test(home.body), '/ serves the public Academy home page');
   for (const p of ['/lms/styles.css', '/lms/js/app.js', '/lms/js/front-page-quiz.js', '/lms/curriculum/routes.js', '/lms/curriculum/engine.js', '/lms/generated-public/curriculum/math-content.js', '/lms/generated-public/curriculum/grade-8-elar.js'])
     check((await get(p)).status === 200, 'asset ' + p);
 

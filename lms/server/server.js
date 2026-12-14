@@ -18,7 +18,11 @@ const ROOT=path.resolve(__dirname,'..','..');            // Xplorers Academy fol
 const DATA_DIR=process.env.XP_DATA||path.join(__dirname,'data');
 const DOC_FILE=path.join(DATA_DIR,'school.json');
 const KV_TTL=6*3600e3;
-const Worksheets=require('./interactive-worksheets.js').create(DATA_DIR);
+// Teacher review: a teacher may review a student in one of their classes (admin teachers: every class,
+// matching auth.scope). Students and parents never can. Checked on the server for every request.
+const Worksheets=require('./interactive-worksheets.js').create(DATA_DIR,{
+  canReview:(me,sid)=>!!(me&&me.role==='teacher'&&state.doc&&state.doc.users.some(u=>u.id===sid&&u.role==='student')&&(me.admin||state.doc.classes.some(c=>c.teacherId===me.id&&c.studentIds.includes(sid)))),
+  userName:id=>{const u=state.doc&&state.doc.users.find(x=>x.id===id);return u?u.name:''}});
 fs.mkdirSync(DATA_DIR,{recursive:true});
 
 let state={rev:0,doc:null};
@@ -173,9 +177,8 @@ const server=http.createServer(async(req,res)=>{
     const u=new URL(req.url,'http://x');
     if(req.method==='OPTIONS')return send(res,204,'');
     if(u.pathname.startsWith('/api/'))return await api(req,res,u);
-    if(u.pathname==='/')return res.writeHead(302,{Location:'/lms/'}).end();
     let rel;try{rel=decodeURIComponent(u.pathname)}catch(_){return send(res,400,'Bad request','text/plain')}
-    if(rel.endsWith('/'))rel+='index.html';
+    if(rel.endsWith('/'))rel+='index.html';   // / is the platform home page
     // Allowlist only: source curriculum, answer keys, PDFs, server files, data, Git and env files are never served.
     const asset=PublicAssets.resolve(rel);
     if(asset&&asset.kind==='video')return serveLessonVideo(req,res,asset.file);

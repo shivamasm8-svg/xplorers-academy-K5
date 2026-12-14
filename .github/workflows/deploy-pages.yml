@@ -30,11 +30,14 @@ jobs:
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
+      - name: Build and scan student-facing files only
+        run: node lms/server/prepare-static-preview.js "$RUNNER_TEMP/academy-public"
+
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v4
         with:
           name: github-pages
-          path: .
+          path: ${{ runner.temp }}/academy-public
 
       - name: Deploy to GitHub Pages
         id: deployment

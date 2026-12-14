@@ -5,12 +5,12 @@
    Every DB.save() is diffed into small ops, queued (works offline) and pushed; other devices' changes are pulled every few seconds. */
 (function(){
 const Core=window.XPSyncCore,LS=localStorage,SS=sessionStorage;
-const K={cfg:'xpSync.cfg',pend:'xpSync.pending',base:'xpSync.base',rev:'xpSync.rev',target:'xpSync.target',owner:'xpSync.owner',tok:'xpAuth.token',uid:'xpAuth.user',must:'xpAuth.mustChange'};
+const K={cfg:'xpSync.cfg',pend:'xpSync.pending',base:'xpSync.base',rev:'xpSync.rev',target:'xpSync.target',owner:'xpSync.owner',tok:'xpAuth.token',uid:'xpAuth.user',must:'xpAuth.mustChange',csrf:'xpAuth.csrf'};
 const rd=(k,d)=>{try{const v=JSON.parse(LS.getItem(k));return v==null?d:v}catch(e){return d}};
 const wr=(k,v)=>Store.set.call(LS,k,JSON.stringify(v));
 const Store={set:Storage.prototype.setItem,rm:Storage.prototype.removeItem};
 const S=window.XPSync={mode:'local',state:'local',pending:0,rev:0,lastOk:null,error:'',transport:null,auth:false,setup:false,
-  get token(){return SS.getItem(K.tok)},get userId(){return SS.getItem(K.uid)},get mustChange(){return SS.getItem(K.must)==='1'}};
+  get token(){return SS.getItem(K.tok)||SS.getItem(K.csrf)},get userId(){return SS.getItem(K.uid)},get mustChange(){return SS.getItem(K.must)==='1'}};
 const EMPTY=()=>({version:1,users:[],classes:[],assignments:[],attempts:[],messages:[],customQuizzes:[],paperScores:{},created:new Date().toISOString()});
 
 function cfg(){return rd(K.cfg,{mode:'auto'})}
@@ -19,7 +19,11 @@ S.setCfg=c=>{wr(K.cfg,c)};
 
 /* ---------- transports ---------- */
 async function j(url,opt){opt=Object.assign({cache:'no-store'},opt||{});
-  if(S.token&&/\/api\//.test(url)&&!/\/rest\/v1\//.test(url))opt.headers=Object.assign({},opt.headers||{},{Authorization:'Bearer '+S.token});
+  // School server: bearer token. Cloud LMS: HttpOnly session cookie (sent automatically) plus a CSRF token on writes.
+  if(/\/api\//.test(url)&&!/\/rest\/v1\//.test(url)){const bt=SS.getItem(K.tok),ct=SS.getItem(K.csrf);
+    if(bt)opt.headers=Object.assign({},opt.headers||{},{Authorization:'Bearer '+bt});
+    else if(ct&&opt.method&&opt.method!=='GET')opt.headers=Object.assign({},opt.headers||{},{'X-CSRF-Token':ct});
+    opt.credentials='same-origin'}
   const r=await fetch(url,opt);
   if(!r.ok){const t=await r.text().catch(()=>'');let msg=t.slice(0,160);try{msg=JSON.parse(t).error||msg}catch(e){}const e=new Error(msg||String(r.status));e.status=r.status;
     if(r.status===401&&S.auth&&S.token&&!/\/api\/(login|password)/.test(url))authLost();throw e}
@@ -82,20 +86,47 @@ async function tick(){if(!live())return;try{
 /* ---------- sign-in (school server) ---------- */
 function wipeLocal(){pending=[];wr(K.pend,pending);DB.replaceData(EMPTY());snapshot();S.rev=-1;
   for(let i=LS.length-1;i>=0;i--){const k=LS.key(i);if(k&&k.startsWith('xpLive.'))Store.rm.call(LS,k)}}
-function authLost(){[K.tok,K.uid,K.must].forEach(k=>SS.removeItem(k));SS.removeItem('xpLMS.session');wipeLocal();setState('signin','Signed out');
+function authLost(){progressOn=false;[K.tok,K.uid,K.must,K.csrf].forEach(k=>SS.removeItem(k));SS.removeItem('xpLMS.session');wipeLocal();setState('signin','Signed out');
   if(window.App&&App.render){App.tab=null;App.child=null;App.render()}}
-S.signIn=async function(r){   // r = server reply {token,user,mustChange}
-  if(rd(K.owner,'')!==r.user.id){pending=[];wr(K.pend,pending)}           // never replay someone else's unsent changes
-  SS.setItem(K.tok,r.token);SS.setItem(K.uid,r.user.id);SS.setItem('xpLMS.session',r.user.id);if(r.mustChange)SS.setItem(K.must,'1');else SS.removeItem(K.must);
+S.signIn=async function(r){   // r = server reply {token,user,mustChange} (school server) or {csrf,user,mustChange} (cloud)
+  if(rd(K.owner,'')!==r.user.id){pending=[];wr(K.pend,pending);if(r.csrf)wipeLessons()}   // never replay or show someone else's work
+  if(r.token)SS.setItem(K.tok,r.token);else SS.removeItem(K.tok);if(r.csrf)SS.setItem(K.csrf,r.csrf);else SS.removeItem(K.csrf);SS.setItem(K.uid,r.user.id);SS.setItem('xpLMS.session',r.user.id);if(r.mustChange)SS.setItem(K.must,'1');else SS.removeItem(K.must);
   wr(K.owner,r.user.id);DB.replaceData(EMPTY());snapshot();S.rev=-1;setState('connecting');
-  await pull();liveUntil=0;return r.user};
+  await pull();liveUntil=0;if(r.csrf)await pullProgress();return r.user};
 S.signOut=async function(){try{if(pending.length)await flush()}catch(e){}try{await T.post('/api/logout',{})}catch(e){}authLost()};
 S.passwordChanged=()=>SS.removeItem(K.must);
 S.api=(p,b)=>{if(!T||!T.post)return Promise.reject(new Error('Not connected to the school server'));return b===undefined?T.get(p):T.post(p,b)};
 
+/* ---------- lesson progress (cloud LMS): xa.lesson.* follows the learner across devices ---------- */
+let progressOn=false;const progTimers=new Map();
+const LESSON_KEYS=/^xa\.(lesson|iws|kp|video)\./;
+function wipeLessons(){for(let i=LS.length-1;i>=0;i--){const k=LS.key(i);if(k&&LESSON_KEYS.test(k))Store.rm.call(LS,k)}}
+// Key Points state (xa.kp.<user>.<lesson>) is stored on the server as "kp--<lesson>" for the signed-in learner.
+const KP_PRE='kp--';
+const kpKey=id=>'xa.kp.'+(S.userId||'guest')+'.'+id;
+function progId(k){const videoPrefix='xa.video.'+(S.userId||'guest')+'.';
+  if(k.startsWith(videoPrefix))return 'vid--'+k.slice(videoPrefix.length);
+  if(k.startsWith('xa.lesson.')){
+    const parts=k.slice(10).split('.video-workflow.');
+    return parts[1]===encodeURIComponent(S.userId||'guest')?parts[0]:null;
+  }const p='xa.kp.'+(S.userId||'guest')+'.';return k.startsWith(p)?KP_PRE+k.slice(p.length):null}
+function progPush(k){const id=progId(k);if(!progressOn||!T||!T.post||!id)return;const owner=S.userId;clearTimeout(progTimers.get(k));
+  progTimers.set(k,setTimeout(()=>{progTimers.delete(k);if(owner!==S.userId)return;let st=null;try{st=JSON.parse(LS.getItem(k))}catch(e){}
+    if(st&&typeof st==='object'&&!Array.isArray(st))T.post('/api/progress',{lessonId:id,state:st}).catch(()=>{})},600))}
+async function pullProgress(){if(!T||!T.get)return;let r;try{r=await T.get('/api/progress')}catch(e){progressOn=false;return}
+  progressOn=true;const server=(r&&r.progress)||{};let changed=false;
+  Object.keys(server).forEach(id=>{if(id.startsWith('release--')||!/^[a-z0-9-]{3,80}$/.test(id))return;const kp=id.startsWith(KP_PRE),video=id.startsWith('vid--'),k=kp?kpKey(id.slice(KP_PRE.length)):video?'xa.video.'+S.userId+'.'+id.slice(5):'xa.lesson.'+id+'.video-workflow.'+encodeURIComponent(S.userId),at=kp||video?'updatedAt':'lastAccessedAt';let local=null;try{local=JSON.parse(LS.getItem(k))}catch(e){}
+    const sv=server[id].state||{};
+    if(!local||String(local[at]||'')<String(sv[at]||'')){Store.set.call(LS,k,JSON.stringify(sv));changed=true}
+    else if(JSON.stringify(local)!==JSON.stringify(sv))progPush(k)});
+  for(let i=0;i<LS.length;i++){const k=LS.key(i),id=k&&progId(k);if(id&&!(id in server))progPush(k)}
+  if(changed)refresh()}
+S.pullProgress=pullProgress;
+window.addEventListener('online',function(){if(S.token&&T)pullProgress();});
+
 /* ---------- live-game keys (xpLive.*) mirrored through the server ---------- */
 const chain=new Map();
-Storage.prototype.setItem=function(k,v){Store.set.call(this,k,v);if(live()&&this===LS&&String(k).startsWith('xpLive.'))kvPush(k,String(v))};
+Storage.prototype.setItem=function(k,v){Store.set.call(this,k,v);if(live()&&this===LS&&String(k).startsWith('xpLive.'))kvPush(k,String(v));if(progressOn&&this===LS&&/^xa\.(lesson|kp|video)\./.test(String(k)))progPush(String(k))};
 Storage.prototype.removeItem=function(k){Store.rm.call(this,k);if(live()&&this===LS&&String(k).startsWith('xpLive.'))kvPush(k,null)};
 function kvPush(k,v){liveUntil=Date.now()+2*3600e3;pendKv.set(k,(pendKv.get(k)||0)+1);
   const p=(chain.get(k)||Promise.resolve()).then(()=>T.kvSet(k,v)).catch(()=>{}).finally(()=>{const n=pendKv.get(k)-1;if(n>0)pendKv.set(k,n);else pendKv.delete(k)});chain.set(k,p)}
@@ -120,9 +151,11 @@ async function start(){
   if(prev!==t.id){pending=[];wr(K.pend,pending);}     // new school database: adopt it (this device's local data is not merged)
   T=S.transport=t;wr(K.target,t.id);
   if(S.auth){
+    if(!S.token){let r=null;try{r=await t.get('/api/session')}catch(e){}   // cloud LMS: a valid session cookie signs this tab in
+      if(r&&r.csrf&&r.user){if(rd(K.owner,'')!==r.user.id){pending=[];wr(K.pend,pending);wipeLessons()}SS.setItem(K.csrf,r.csrf);SS.setItem(K.uid,r.user.id);SS.setItem('xpLMS.session',r.user.id);if(r.mustChange)SS.setItem(K.must,'1');wr(K.owner,r.user.id)}}
     if(!S.token){wipeLocal();setState('signin');}     // nobody signed in on this tab: keep no school data on screen
     else{base=rd(K.base,null);if(!base)snapshot();setState('connecting');
-      try{if(rd(K.owner,'')!==S.userId){pending=[];wr(K.pend,pending)}S.rev=-1;await pull()}catch(e){if(S.token)setState('offline',e.message)}}
+      try{if(rd(K.owner,'')!==S.userId){pending=[];wr(K.pend,pending)}S.rev=-1;await pull();if(SS.getItem(K.csrf))await pullProgress()}catch(e){if(S.token)setState('offline',e.message)}}
   }else{
     base=rd(K.base,null);if(!base||prev!==t.id)snapshot();setState('connecting');
     try{const r=await t.rev();if(r.empty){await t.push([{op:'init',doc:DB.data}])}S.rev=-1;await pull()}catch(e){setState('offline',e.message)}

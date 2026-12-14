@@ -24,11 +24,15 @@ App.render=function(){
   const curriculumRoute=window.XACurriculum&&XACurriculum.match(routedPath);
   if(curriculumRoute){root.innerHTML=XACurriculum.render(curriculumRoute,me);return}
   const V=App.views[me.role];if(!App.tab||!V.tabs.find(t=>t[0]===App.tab))App.tab=V.tabs[0][0];
-  root.innerHTML=`<div class="top"><div class="logo">🪐 <span>Xplorers LMS</span></div><span class="pill info">${me.role}</span><a class="small noprint" href="academic-hub">← Academic Hub</a><div class="sp"></div>
+  root.innerHTML=`<div class="top"><div class="logo">🪐 <span>Xplorers LMS</span></div><span class="pill info">${me.role}</span><a class="small noprint" id="hub" href="academic-hub${window.XACurriculum&&XACurriculum.DEV?'?dev=1':''}">← Academic Hub</a><div class="sp"></div>
     <div class="who"><div class="av">${esc(me.avatar||'🙂')}</div><b style="color:var(--txt)">${esc(me.name)}</b><button class="btn sm" id="out">Log out</button></div></div>
     <div class="tabs">${V.tabs.map(t=>`<div class="tab ${t[0]===App.tab?'on':''}" data-t="${t[0]}">${t[1]}</div>`).join('')}</div><main><div class="view" id="view"></div></main>`;
   root.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{App.tab=t.dataset.t;App.render()});
   $('#out').onclick=()=>{sessionStorage.removeItem('xpLMS.session');App.tab=null;App.child=null;App.render()};
+  // Academic Hub (grades → subjects → lessons) opens inside the LMS; the file:// copy uses its ?route= form.
+  $('#hub').onclick=e=>{if(!window.XACurriculum)return;e.preventDefault();const q=XACurriculum.DEV?'dev=1':'';
+    if(location.protocol==='file:'){location.search='?route=/academic-hub'+(q?'&'+q:'');return}
+    const p=location.pathname,b=p.indexOf('/lms/')>=0?p.slice(0,p.indexOf('/lms/')+5):'/lms/';XACurriculum.navigate(b+'academic-hub'+(q?'?'+q:''))};
   V.render(App.tab,$('#view'),me);
 };
 

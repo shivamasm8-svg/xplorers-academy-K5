@@ -4,3 +4,5 @@ node_modules/
 .venv/
 .venv-1/
 .openai/
+# Private worksheet sources contain grading rubrics and solutions.
+lms/curriculum/worksheets/

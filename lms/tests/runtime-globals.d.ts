@@ -15,3 +15,11 @@ interface Window {
   XA_PRODUCTION_LESSONS: Array<Record<string,any>>;
   XACurriculum: Record<string,unknown>;
 }
+
+interface Window {
+  XA_AUTHORED_WORKSHEETS: Record<string,unknown>;
+  XA_PREK_ELAR_WORKSHEETS: Record<string,unknown>;
+  XA_KEY_POINTS: Record<string,any>;
+  XARelease: {mount(lesson:{id:string}):Promise<void>};
+  XPSync?: {token?:string,transport?:{get(url:string): Promise<any>,post(url:string,payload:unknown):Promise<any>}};
+}
