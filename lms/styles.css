@@ -411,3 +411,9 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:8px 10px;
 .lesson-media video{max-width:100%}
 #key-release{overflow-wrap:anywhere}
 #key-release select{max-width:100%;padding:.6rem}
+
+/* Keep definitions readable even inside a narrow tips column. */
+.kp-more-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.kp-words li{grid-template-columns:30px minmax(0,1fr);align-items:start;overflow-wrap:anywhere}
+.kp-words b{justify-self:start}
+.kp-words li>span:last-child{grid-column:2;line-height:1.5}

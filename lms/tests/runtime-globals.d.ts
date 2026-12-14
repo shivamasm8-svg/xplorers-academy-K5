@@ -11,6 +11,7 @@ declare var PreKQuizAdapter: RuntimeAPI<'available'|'open'>;
 declare var SharedQuizAdapter: typeof PreKQuizAdapter;
 declare var LegacyMathQuizAdapter: typeof PreKQuizAdapter;
 interface Window {
+  XA_MATH_WORD_BANKS: Record<string, [string,string][]>;
   XA_PILOTS: Array<Record<string,any>>;
   XA_PRODUCTION_LESSONS: Array<Record<string,any>>;
   XACurriculum: Record<string,unknown>;

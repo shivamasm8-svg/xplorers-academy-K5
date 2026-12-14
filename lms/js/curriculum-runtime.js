@@ -127,7 +127,10 @@
         }
         window.XA_KEY_POINTS[l.id]={
           bigIdea:l.title,intro:l.objective,requireTry:true,remember:ideas[0],
-          vocabulary:(l.vocabulary||[]).map(function(v){return typeof v==='string'?[v,'']:[v.term||v.word||'',v.definition||''];}),
+          vocabulary:window.XA_MATH_WORD_BANKS?.[l.id] || (l.vocabulary||[]).map(function(v){
+            if(Array.isArray(v))return v;
+            return typeof v==='string'?[v,'']:[v.term||v.word||'',v.definition||''];
+          }),
           home:'Explain this lesson in your own words. Give an example and describe how you checked it.',
           points:ideas.map(function(text,i){
             var q=questions[i%questions.length];

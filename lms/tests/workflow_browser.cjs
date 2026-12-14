@@ -25,7 +25,21 @@ for(const width of [390,1366]){
   let done=0;
   for(const l of lessons){
    if(!XAKeyPoints.has(l)||!XAInteractiveWorksheet.supports(l)||!PreKQuizAdapter.available(l))throw Error(l.id);
-   if(!XAKeyPoints.render(l,{done:false}).includes('open-points'))throw Error('points '+l.id);
+   const panel=document.createElement('div');
+   panel.innerHTML=XAKeyPoints.render(l,{done:false});
+   if(!panel.querySelector('#open-points'))throw Error('points '+l.id);
+   const rows=panel.querySelectorAll('.kp-words li');
+   if(!rows.length)throw Error('Empty word bank '+l.id);
+   for(const row of rows){
+     if(!row.querySelector('b')?.textContent.trim()||!row.lastElementChild.textContent.trim())throw Error('Missing definition '+l.id);
+   }
+   if(/^grade-[678]-math-/.test(l.id)){
+     if(rows.length!==4)throw Error('Incomplete math word bank '+l.id);
+     document.body.append(panel);
+     panel.querySelector('details.kp-more').open=true;
+     for(const row of rows)if(row.scrollWidth>row.clientWidth+1)throw Error('Word bank overflow '+l.id);
+     panel.remove();
+   }
    let root=document.createElement('div');
    XAInteractiveWorksheet.mount({root,lesson:l,me:App.me()});
    if(!root.querySelector('[data-start]'))throw Error('worksheet '+l.id);
