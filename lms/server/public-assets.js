@@ -9,6 +9,16 @@ const path = require('path');
 const ROOT = path.resolve(__dirname, '..', '..');
 const GRADE_FOLDER = /^(?:Pre-K|Kindergarten|Grade [1-8]) Texas Math$/;
 const LESSON_VIDEOS = new Set([
+  'videos/grade5-science-questions-safety-evidence.mp4',
+  'videos/grade5-science-models-data-and-design.mp4',
+  'videos/grade5-science-in-society-and-patterns.mp4',
+  'videos/grade5-science-matter-and-its-properties.mp4',
+  'videos/grade5-science-changes-in-matter.mp4',
+  'videos/grade5-science-forces-and-motion.mp4',
+  'videos/grade5-science-sound-and-light.mp4',
+  'videos/grade5-science-sun-sky-and-weather.mp4',
+  'videos/grade5-science-earth-resources-and-weathering.mp4',
+  'videos/grade5-science-ecosystems-and-adaptations.mp4',
   'videos/counting-stars.mp4',
   'videos/little-garden-math.mp4',
   'videos/shape-town.mp4',
