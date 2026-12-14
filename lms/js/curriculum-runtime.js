@@ -5,6 +5,25 @@
   var save=function(id,patch){localStorage.setItem('xa.lesson.'+id,JSON.stringify(Object.assign({},get(id),patch,{lastAccessedAt:new Date().toISOString()})));};
   // Container durations in seconds, measured with ffprobe.
   var durations = {
+    "grade2-math-number-castle.mp4": 98.541667,
+    "grade2-math-fraction-party.mp4": 98.541667,
+    "grade2-math-operation-heroes.mp4": 98.541667,
+    "grade2-math-coin-collector.mp4": 98.541667,
+    "grade2-math-ranch-roundup.mp4": 98.541667,
+    "grade2-math-robot-pattern-lab.mp4": 98.541667,
+    "grade2-math-shape-explorer.mp4": 98.541667,
+    "grade2-math-measurement-masters.mp4": 98.541667,
+    "grade2-math-data-and-dollar-detectives.mp4": 98.541667,
+    "grade5-math-decimal-castle.mp4": 97.625,
+    "grade5-math-operation-arena.mp4": 100.416667,
+    "grade5-math-decimal-treasure-dive.mp4": 98.208333,
+    "grade5-math-fraction-champions.mp4": 96.0,
+    "grade5-math-algebra-robot-lab.mp4": 97.208333,
+    "grade5-math-cube-builder-battle.mp4": 93.0,
+    "grade5-math-shape-family-challenge.mp4": 95.833333,
+    "grade5-math-coordinate-explorer.mp4": 95.0,
+    "grade5-math-data-detective.mp4": 95.416667,
+    "grade5-math-financial-hero-academy.mp4": 92.625,
     "animals-and-their-needs.mp4": 95.416667,
     "beginning-sounds.mp4": 86.625,
     "books-pictures-and-print.mp4": 90.833333,
@@ -146,6 +165,25 @@
   function saveProgress(l,patch){save(progressId(l),patch);}
   function legacy(){if(!window.DB||!DB.C)return [];var map={PK:'pre-k',K:'kindergarten','1':'grade-1','2':'grade-2','3':'grade-3','4':'grade-4','5':'grade-5','6':'grade-6','7':'grade-7','8':'grade-8'},out=[];(DB.C.grades||[]).forEach(function(g){var grade=map[g.id];if(!grade)return;(g.quizzes||[]).filter(function(q){return q.kind!=='boss';}).forEach(function(q,i){var w=(g.worksheets||[])[i]||null,folder=g.folder,file=function(v){return v?'/dist/'+folder+'/'+v.replace('../'+folder+'/',''):null;},key=g.id==='PK'?'PreK':g.id==='K'?'Kindergarten':'Grade'+g.id;out.push({id:grade+'-math-lesson-'+(i+1),grade:grade,subject:'math',order:i+1,title:q.title,shortDescription:q.desc||'',objective:w&&w.objective||'',teksTags:q.teks?[q.teks]:[],videoStatus:'coming-soon',video:{title:'Lesson video coming soon.',transcript:'No transcript is available until the video is reviewed.'},quiz:{questions:q.questions||[]},legacyQuizId:q.id,quizStatus:q.questions&&q.questions.length?'available':'missing',worksheet:w?{html:w.html,pdf:w.pdf,problems:w.problems||[],questions:(w.problems||[]).map(function(x){return x.q;}),instructions:w.objective||'Complete the practice problems.'}:null,worksheetStatus:w?'available':'missing',worksheetUrl:w&&file(w.html||w.pdf),answerKeyStatus:'available',keyPoints:window.XAKeyPoints?XAKeyPoints.points({id:grade+'-math-lesson-'+(i+1)}):[],remember:w&&w.objective||'Show your thinking.',status:'Published',developmentOnly:false});});});
     var legacyMathVideos={
+      'grade-2-math-lesson-1':'grade2-math-number-castle.mp4',
+      'grade-2-math-lesson-2':'grade2-math-fraction-party.mp4',
+      'grade-2-math-lesson-3':'grade2-math-operation-heroes.mp4',
+      'grade-2-math-lesson-4':'grade2-math-coin-collector.mp4',
+      'grade-2-math-lesson-5':'grade2-math-ranch-roundup.mp4',
+      'grade-2-math-lesson-6':'grade2-math-robot-pattern-lab.mp4',
+      'grade-2-math-lesson-7':'grade2-math-shape-explorer.mp4',
+      'grade-2-math-lesson-8':'grade2-math-measurement-masters.mp4',
+      'grade-2-math-lesson-9':'grade2-math-data-and-dollar-detectives.mp4',
+      'grade-5-math-lesson-1':'grade5-math-decimal-castle.mp4',
+      'grade-5-math-lesson-2':'grade5-math-operation-arena.mp4',
+      'grade-5-math-lesson-3':'grade5-math-decimal-treasure-dive.mp4',
+      'grade-5-math-lesson-4':'grade5-math-fraction-champions.mp4',
+      'grade-5-math-lesson-5':'grade5-math-algebra-robot-lab.mp4',
+      'grade-5-math-lesson-6':'grade5-math-cube-builder-battle.mp4',
+      'grade-5-math-lesson-7':'grade5-math-shape-family-challenge.mp4',
+      'grade-5-math-lesson-8':'grade5-math-coordinate-explorer.mp4',
+      'grade-5-math-lesson-9':'grade5-math-data-detective.mp4',
+      'grade-5-math-lesson-10':'grade5-math-financial-hero-academy.mp4',
       'pre-k-math-lesson-1':'counting-stars.mp4',
       'pre-k-math-lesson-3':'little-garden-math.mp4',
       'pre-k-math-lesson-4':'shape-town.mp4',
@@ -219,7 +257,7 @@
   function videoMarkup(l,p){
     return lessonVideos(l).map(function(v,i){
       var done=(p.completedVideos||[]).includes(v.url);
-      return '<div class="lesson-media"><video controls playsinline preload="metadata" id="lesson-video'+(i||'')+'" aria-label="'+esc(v.title||l.title)+'" aria-describedby="video-status'+(i||'')+'" src="'+esc(v.url)+'"></video>'+
+      return '<div class="lesson-media"><video controls playsinline preload="'+(i?'metadata':'auto')+'" id="lesson-video'+(i||'')+'" aria-label="'+esc(v.title||l.title)+'" aria-describedby="video-status'+(i||'')+'" src="'+esc(v.url)+'"></video>'+
         '<p role="status" id="video-status'+(i||'')+'">'+(done?'Video complete.':'Watch to the end to unlock the quiz.')+'</p>'+
         '<button type="button" class="btn" id="reload-video'+(i||'')+'" hidden>Reload video</button></div>';
     }).join('');
