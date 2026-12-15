@@ -39,6 +39,8 @@ const LESSON_VIDEOS = new Set([
   'videos/grade5-science-earth-resources-and-weathering.mp4',
   'videos/grade5-science-ecosystems-and-adaptations.mp4',
   'videos/counting-stars.mp4',
+  'videos/pre-k-math-animal-number-safari.mp4',
+  'videos/grade1-math-pattern-robot.mp4',
   'videos/little-garden-math.mp4',
   'videos/shape-town.mp4',
   'videos/measurement-mission.mp4',
