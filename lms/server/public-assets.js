@@ -9,6 +9,15 @@ const path = require('path');
 const ROOT = path.resolve(__dirname, '..', '..');
 const GRADE_FOLDER = /^(?:Pre-K|Kindergarten|Grade [1-8]) Texas Math$/;
 const LESSON_VIDEOS = new Set([
+  'videos/grade4-math-billion-number-castle.mp4',
+  'videos/grade4-math-fraction-bridge.mp4',
+  'videos/grade4-math-operation-arena.mp4',
+  'videos/grade4-math-equation-robot-lab.mp4',
+  'videos/grade4-math-shape-architect.mp4',
+  'videos/grade4-math-protractor-palace.mp4',
+  'videos/grade4-math-measurement-expedition.mp4',
+  'videos/grade4-math-data-detective.mp4',
+  'videos/grade4-math-money-master.mp4',
   'videos/grade2-math-number-castle.mp4',
   'videos/grade2-math-fraction-party.mp4',
   'videos/grade2-math-operation-heroes.mp4',
