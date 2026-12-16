@@ -97,7 +97,18 @@
     "grade5-science-sound-and-light.mp4": 109.61,
     "grade5-science-sun-sky-and-weather.mp4": 109.61,
     "grade5-science-earth-resources-and-weathering.mp4": 109.61,
-    "grade5-science-ecosystems-and-adaptations.mp4": 109.61
+    "grade5-science-ecosystems-and-adaptations.mp4": 109.61,
+    "grade4-science-questions-safety-evidence.mp4": 98.541667,
+    "grade4-science-models-data-and-design.mp4": 98.541667,
+    "grade4-science-in-society-and-patterns.mp4": 98.541667,
+    "grade4-science-matter-and-its-properties.mp4": 98.541667,
+    "grade4-science-changes-in-matter.mp4": 98.541667,
+    "grade4-science-forces-and-motion.mp4": 98.541667,
+    "grade4-science-sound-and-light.mp4": 98.541667,
+    "grade4-science-sun-sky-and-weather.mp4": 98.541667,
+    "grade4-science-earth-resources-and-weathering.mp4": 98.541667,
+    "grade4-science-ecosystems-and-adaptations.mp4": 98.541667,
+
   };
   var scienceFiles = [
     "grade5-science-questions-safety-evidence.mp4",
