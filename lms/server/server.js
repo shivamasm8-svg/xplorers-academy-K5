@@ -6,7 +6,7 @@
    Admin tools (run with the server stopped):
      node lms/server/server.js --import backup.json         replace the school database with a backup file
      node lms/server/server.js --reset-password you@x.com   print a temporary password for a teacher
-     node lms/server/server.js --setup-key                  show the key needed to create teacher accounts */
+     Teacher accounts are self-service; the first account becomes school admin */
 const http=require('http'),fs=require('fs'),path=require('path'),os=require('os');
 const Core=require('../js/sync-core.js');
 const Auth=require('./auth.js');
@@ -104,14 +104,15 @@ async function api(req,res,u){
     if(!kid){auth.fail('ip:'+ip,15);return send(res,404,{error:'Family code not found.'})}
     if(!nm||!auth.validPin(b.pin))return send(res,400,{error:'Enter your name and a 4–6 digit PIN.'});
     const pa={id:auth.rid('p'),role:'parent',name:nm,avatar:'🧑',childIds:[kid.id]};await auth.setSecret(pa.id,b.pin);state.doc.users.push(pa);state.rev++;persist();return send(res,200,sessionReply(pa))}
-  if(p==='/api/teacher-signup'&&M==='POST'){const b=await body(req),lockKey='setup:'+ip,lk=auth.locked(lockKey);
+  if(p==='/api/teacher-signup'&&M==='POST'){const b=await body(req),lockKey='teacher-signup:'+ip,lk=auth.locked(lockKey);
     if(lk)return send(res,429,{error:'Too many tries. Wait '+lk+' seconds.'});
+    if(auth.throttle(lockKey,10,60000))return send(res,429,{error:'Too many new teacher accounts from this device. Try again later.'});
     const em=str(b.email,200).toLowerCase(),nm=str(b.name,60);
     if(!nm||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em))return send(res,400,{error:'Enter your name and a valid email.'});
     if(!auth.validPw(b.password))return send(res,400,{error:'Password must be at least 8 characters.'});
-    const existingTeachers=users().filter(x=>x.role==='teacher');let creator=null;
-    if(existingTeachers.length){const W=who(req);creator=W&&W.u;if(!creator||creator.role!=='teacher'||!creator.admin){auth.fail(lockKey);return send(res,403,{error:'Sign in as the school admin to create teacher accounts.'})}auth.okKey(lockKey)}
-    else if(str(b.setupKey,40).toUpperCase()!==auth.setupKey){auth.fail(lockKey);return send(res,403,{error:'The first teacher needs the school setup key.'})}
+    const existingTeachers=users().filter(x=>x.role==='teacher'),W=who(req);let creator=W&&W.u;
+    if(!creator||creator.role!=='teacher'||!creator.admin)creator=null;
+    auth.okKey(lockKey);
     if(users().some(x=>String(x.email||'').toLowerCase()===em))return send(res,409,{error:'That email already has an account.'});
     if(!state.doc)state.doc=emptyDoc();
     const t={id:auth.rid('t'),role:'teacher',name:nm,avatar:'🧑‍🏫',email:em};if(!existingTeachers.length)t.admin=true;
@@ -207,7 +208,6 @@ const server=http.createServer(async(req,res)=>{
     console.log('  This computer:  http://localhost:'+PORT+'/lms/');
     lan().forEach(a=>console.log('  Other devices:  '+a));
     console.log('  Database file:  '+DOC_FILE+'   (rev '+state.rev+')');
-    console.log('  Teacher setup key (needed to create teacher accounts): '+auth.setupKey);
     console.log('Keep this window open while class is running. Press Ctrl+C to stop.');
   });
 })().catch(e=>{console.error(e);process.exit(1)});

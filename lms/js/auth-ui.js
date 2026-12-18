@@ -34,7 +34,7 @@ function renderLogin(root){
   const r=AU.role;
   root.innerHTML=`<div class="login"><div style="text-align:center"><div style="font-size:60px">🪐</div><h1 class="logo" style="font-size:38px"><span>Xplorers LMS</span></h1>
   <p class="mut">Texas TEKS Math · Pre-K to Grade 8 · Assign, play, track mastery</p></div>
-  ${S.setup?`<div class="card" style="border-color:#ffd54a"><h3>👋 New school server</h3><p>No teacher accounts yet. Create the first teacher account (it becomes the school admin). You'll need the <b>setup key</b> shown in the server window.</p><button class="btn pri" id="setup">Create the admin teacher account</button></div>`:''}
+  ${S.setup?`<div class="card" style="border-color:#ffd54a"><h3>👋 New school server</h3><p>No teacher accounts yet. Create the first teacher account; it becomes the school admin. No school key is needed.</p><button class="btn pri" id="setup">Create the admin teacher account</button></div>`:''}
   <div class="roles"><div class="role r1 ${r==='student'?'on':''}" data-r="student"><div class="ic">🧑‍🚀</div><h2>Student</h2><div>Play quests, earn XP & badges</div></div>
   <div class="role r2 ${r==='parent'?'on':''}" data-r="parent"><div class="ic">👪</div><h2>Parent</h2><div>See progress & mastery</div></div>
   <div class="role r3 ${r==='teacher'?'on':''}" data-r="teacher"><div class="ic">👩‍🏫</div><h2>Teacher</h2><div>Classes, assignments, reports</div></div></div>
@@ -52,7 +52,7 @@ const parentForm=()=>`<h3>Parent sign-in</h3><label>Your child's family code</la
   <div class="row" style="margin-top:14px"><button class="btn sm" id="newP">➕ New parent? Create your account</button></div>`;
 const teacherForm=()=>`<h3>Teacher sign-in</h3><label>Email</label><input id="em" type="email" autocomplete="username" style="width:100%;max-width:360px"><label>Password</label>
   <div class="row"><input id="pw" type="password" autocomplete="current-password" style="width:240px"><button class="btn pri" id="go">Sign in ➜</button></div>
-  <p class="small mut">New teacher? Ask the school admin to create your account.</p>
+  <div class="row" style="margin-top:14px"><button class="btn sm" id="newT">Create teacher account</button></div>
   <p class="small mut">Forgot your password? Ask the school admin to reset it, or run the server's --reset-password tool.</p>`;
 
 async function done(r){await S.signIn(r);App.tab=null;App.child=null;AU.pick=null;App.render();if(r.welcome)App.toast('Welcome to '+r.welcome+'!')}
@@ -85,12 +85,10 @@ function joinClass(){App.modal(`<h2>Join ${esc(AU.roster.class.name)}</h2><label
 function parentSignup(){App.modal(`<h2>New parent account</h2><p class="small mut">Ask the teacher for your child's family code.</p><label>Family code</label><input id="fc" style="text-transform:uppercase" maxlength="8"><label>Your name</label><input id="nm" maxlength="60"><label>Choose a 4–6 digit PIN</label><input id="pn" type="password" maxlength="6" inputmode="numeric">
   <div class="row" style="margin-top:14px"><button class="btn pri" id="ok">Create</button><button class="btn" data-close>Cancel</button></div>`,(m,x)=>{
   m.querySelector('#ok').onclick=busy(async()=>{const r=await S.api('/api/parent-join',{familyCode:m.querySelector('#fc').value.trim(),name:m.querySelector('#nm').value.trim(),pin:m.querySelector('#pn').value.trim()});x();await done(r)})})}
-function teacherSignup(bootstrapOnly){const bootstrap=bootstrapOnly===true||(!App.me()&&!!S.setup);if(!bootstrap&&(!App.me()||App.me().role!=='teacher'||!App.me().admin))return App.toast('Sign in as the school admin to create teacher accounts.',1);App.modal(`<h2>${bootstrap?'Create school admin account':'Create teacher account'}</h2>${bootstrap?`<p class="small mut">This is the first account for a new school. Enter the one-time setup key shown in the server window.</p><label>Setup key</label><input id="sk" style="text-transform:uppercase" maxlength="20">`:''}<label>Teacher name</label><input id="nm" maxlength="60"><label>Teacher email</label><input id="em" type="email" autocomplete="off"><label>Password (8+ characters)</label><input id="pw" type="password" autocomplete="new-password"><label>Confirm password</label><input id="pw2" type="password" autocomplete="new-password">
+function teacherSignup(){App.modal(`<h2>Create teacher account</h2><p class="small mut">Create an account with your school email. The first account becomes the school admin; later accounts are limited to their own classes.</p><label>Teacher name</label><input id="nm" maxlength="60"><label>Teacher email</label><input id="em" type="email" autocomplete="email"><label>Password (8+ characters)</label><input id="pw" type="password" autocomplete="new-password"><label>Confirm password</label><input id="pw2" type="password" autocomplete="new-password">
   <div class="row" style="margin-top:14px"><button class="btn pri" id="ok">Create account</button><button class="btn" data-close>Cancel</button></div>`,(m,x)=>{
   m.querySelector('#ok').onclick=busy(async()=>{const pw=m.querySelector('#pw').value;if(pw!==m.querySelector('#pw2').value)throw new Error('Passwords don\'t match.');
-    const payload={name:m.querySelector('#nm').value.trim(),email:m.querySelector('#em').value.trim(),password:pw};if(bootstrap)payload.setupKey=m.querySelector('#sk').value.trim();
-    const r=await S.api('/api/teacher-signup',payload);S.setup=false;x();if(bootstrap){await done(r);return}await S.pull();App.render();App.toast('Teacher account created. Give the teacher their email and password.')})})}
-App.createTeacherAccount=function(){teacherSignup(false)};
+    const wasAdmin=!!(App.me()&&App.me().role==='teacher'&&App.me().admin),r=await S.api('/api/teacher-signup',{name:m.querySelector('#nm').value.trim(),email:m.querySelector('#em').value.trim(),password:pw});S.setup=false;x();if(!wasAdmin){await done(r);return}await S.pull();App.render();App.toast('Teacher account created. They can sign in with their email and password.')})})}App.createTeacherAccount=function(){teacherSignup(false)};
 
 
 /* ---------- change my password / PIN ---------- */

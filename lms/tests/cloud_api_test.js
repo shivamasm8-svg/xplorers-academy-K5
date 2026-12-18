@@ -61,24 +61,19 @@ function client() {
   for (const p of ['/api/doc', '/api/rev', '/api/me', '/api/worksheet/reviews', '/api/progress', '/api/answer-keys']) ok((await anon.req(p)).status === 401, 'signed out: ' + p + ' is 401');
   for (const p of ['/api/index.js', '/api/../lms/server/auth.js', '/api/db.json', '/api/migrations/001_init.sql']) { const x = await anon.req(p); ok(x.status === 404 && !/require\(|module\.exports|CREATE TABLE/.test(x.text), 'file-like API path ' + p + ' is 404, never source'); }
 
-  // First admin uses the bootstrap key; later teacher accounts require admin credentials, not the setup key.
-  const key = await srv.app.store.setupKey();
+  // Teacher accounts are self-service; first becomes admin, later ones are scoped teachers.
   const t1 = client();
-  r = await t1.req('/api/teacher-signup', {setupKey: 'WRONGKEY', name: 'X', email: 'x@test.local', password: 'password123'});
-  ok(r.status === 403, 'first teacher creation requires the bootstrap key');
-  r = await t1.req('/api/teacher-signup', {setupKey: key, name: 'Ms Admin', email: 'admin@test.local', password: 'password123'});
+  r = await t1.req('/api/teacher-signup', {name: 'Ms Admin', email: 'admin@test.local', password: 'password123'});
   ok(r.status === 200 && r.body.user.admin === true && !r.body.token && r.body.csrf, 'first teacher is admin; reply has a CSRF token, no session token');
   ok(/HttpOnly/i.test(r.cookie) && /SameSite=Lax/i.test(r.cookie) && /Path=\//.test(r.cookie) && !/Secure/.test(r.cookie), 'session cookie: HttpOnly, SameSite=Lax, Path=/ (Secure only in production)');
-  r = await anon.req('/api/teacher-signup', {name: 'No Admin', email: 'x@test.local', password: 'password123'});
-  ok(r.status === 403, 'new teacher creation requires the signed-in school admin');
   r = await t1.req('/api/teacher-signup', {name: 'Dup', email: 'ADMIN@test.local', password: 'password123'});
   ok(r.status === 409 && !/already has an account/.test(r.body.error), 'duplicate email: generic message (does not confirm the account exists)');
   const t2 = client();
-  r = await t1.req('/api/teacher-signup', {name: 'Mr Two', email: 'two@test.local', password: 'password456'});
-  ok(r.status === 200 && r.body.ok && !r.body.user.admin, 'signed-in admin creates a teacher without re-entering credentials; new teacher is not admin');
-  ok((await t1.req('/api/me')).status === 200, 'admin stays signed in after creating another teacher');
-  r = await t2.req('/api/login', {kind: 'teacher', email: 'two@test.local', password: 'password456'});
-  ok(r.status === 200, 'new teacher can immediately sign in with their credentials');
+  r = await t2.req('/api/teacher-signup', {name: 'Mr Two', email: 'two@test.local', password: 'password456'});
+  ok(r.status === 200 && r.body.user && !r.body.user.admin, 'anonymous teacher can self-register without a setup key and is not admin');
+  ok((await t2.req('/api/me')).status === 200, 'new teacher is signed in immediately after signup');
+  r = await t1.req('/api/teacher-signup', {name: 'Ms Three', email: 'three@test.local', password: 'password789'});
+  ok(r.status === 200 && r.body.ok && !r.body.user.admin && (await t1.req('/api/me')).status === 200, 'admin can create a teacher and keep the admin session');
   const t1id = (await t1.req('/api/me')).body.user.id, t2id = (await t2.req('/api/me')).body.user.id;
 
   // A correct teacher password works across devices despite stale shared lockouts.

@@ -103,10 +103,9 @@ try{
   r=await J('/api/join',{code:'JOINC1',name:'Zoe',pin:'4444',avatar:'Z'});ok('student self-joins with class code',r.status===200&&r.body.welcome==='G3');
   r=await J('/api/join',{code:'JOINC1',name:'zoe',pin:'4444'});ok('duplicate name in class refused',r.status===409);
   r=await J('/api/parent-join',{familyCode:'FAMBBB',name:'Mrs. C',pin:'8080'});ok('parent self-registers',r.status===200);
-  r=await J('/api/teacher-signup',{setupKey:'WRONGKEY',name:'Eve',email:'eve@x.org',password:'longpassword'});ok('teacher signup needs setup key',r.status===403);
   r=await J('/api/teacher-signup',{name:'Cara',email:'cara@x.org',password:'short'},tA);ok('weak teacher password refused',r.status===400);
   r=await J('/api/teacher-signup',{name:'Cara',email:'cara@x.org',password:'longpassword'},tA);ok('signed-in admin creates teacher without key and stays signed in',r.status===200&&r.body.ok&&!r.body.user.admin&&(await J('/api/me',null,tA)).status===200);
-  r=await J('/api/teacher-signup',{name:'Nobody',email:'nobody@x.org',password:'longpassword'});ok('anonymous cannot create teacher',r.status===403);
+  r=await J('/api/teacher-signup',{name:'Nobody',email:'nobody@x.org',password:'longpassword'});ok('teacher self-signup needs no school key and signs in',r.status===200&&r.body.user&&!r.body.user.admin&&r.body.token);
   r=await J('/api/password',{old:'1234',new:'short'},tA);ok('weak new password refused',r.status===400);
   const tA2=(await J('/api/login',{kind:'teacher',email:'a@school.org',password:'1234'})).body.token;
   r=await J('/api/password',{old:'1234',new:'Explorers-2026'},tA);ok('teacher changes password',r.status===200);
@@ -134,9 +133,8 @@ try{
 srv.kill();
 {const d2=fs.mkdtempSync(path.join(os.tmpdir(),'xpsrv'));const s2=await startSrv(d2,PORT+5);const U2='http://127.0.0.1:'+(PORT+5);
   try{const h=await (await fetch(U2+'/api/hello')).json();ok('empty server asks for setup',h.setup===true);
-    const key=JSON.parse(fs.readFileSync(path.join(d2,'auth.json'),'utf8')).setupKey;
-    const r=await (await fetch(U2+'/api/teacher-signup',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({setupKey:key,name:'Boss',email:'boss@x.org',password:'longpassword'})})).json();
-    ok('first teacher on empty server is admin',!!r.user&&r.user.admin===true,JSON.stringify(r));
+    const r=await (await fetch(U2+'/api/teacher-signup',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:'Boss',email:'boss@x.org',password:'longpassword'})})).json();
+    ok('first teacher on empty server is admin with no setup key',!!r.user&&r.user.admin===true,JSON.stringify(r));
     const d=await (await fetch(U2+'/api/doc',{headers:{Authorization:'Bearer '+r.token}})).json();ok('empty school doc created',d.doc.users.length===1&&d.doc.classes.length===0);
   }catch(e){ok('fresh server',false,e.stack)}s2.kill()}
 

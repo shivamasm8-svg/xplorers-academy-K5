@@ -17,14 +17,13 @@ Three ways to run it. The pill in the bottom-left corner shows which one is acti
 - Too many wrong tries lock that account (5) or that device (15) for a while, with longer waits each time.
 
 ### First run
-- Brand-new server with no teachers: the login screen shows a "New school server" card to create the first (admin) teacher.
-- After signing in, the school admin can create additional teacher accounts from the Overview page. The setup key is used only to create the very first admin on a brand-new school.
+- Any visitor can choose Teacher > Create teacher account. The first teacher becomes the school admin; later accounts are standard teachers scoped to their own classes. No school setup key or admin credential is required.
+- Signed-in admins can also create teacher accounts from the Overview page.
 
 ### Server commands (run in the `lms` folder; **close the server window first** for reset/import, then start it again)
 | Command | What it does |
 |---|---|
 | `node server\server.js 8080` | Start the server on port 8080 |
-| `node server\server.js --setup-key` | Show the setup key |
 | `node server\server.js --reset-password teacher@email` | Give a teacher a temporary password (they must change it at next sign-in) |
 | `node server\server.js --import backup.json` | **Replace** the school database with a backup export (the old one is saved as `before-import-*.json`; PINs are hashed on import) |
 
