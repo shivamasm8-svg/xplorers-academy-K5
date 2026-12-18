@@ -101,7 +101,6 @@ function createApp({db, blob, secure = process.env.NODE_ENV === 'production', ap
       if (p === '/api/login' && writing) {
         const b = await body();
         const ipKey = 'ip:' + ip, ipLock = await store.locked(ipKey);
-        if (ipLock) return send(res, 429, {error: 'Too many tries from this device. Wait ' + ipLock + ' seconds.'});
         let cand = [], key = '', secret = '';
         const {doc} = await store.loadDoc(), users = doc ? doc.users : [];
         if (b.kind === 'teacher') { const em = str(b.email, 200).toLowerCase(); key = 'T:' + em; secret = String(b.password || '').slice(0, 200); cand = users.filter(x => x.role === 'teacher' && String(x.email || '').toLowerCase() === em); }
@@ -109,9 +108,14 @@ function createApp({db, blob, secure = process.env.NODE_ENV === 'production', ap
         else if (b.kind === 'parent') { const fc = str(b.familyCode, 12).toUpperCase(); key = 'P:' + fc; secret = String(b.pin || '').slice(0, 20); const kid = users.find(x => x.role === 'student' && x.familyCode === fc); if (kid) cand = users.filter(x => x.role === 'parent' && (x.childIds || []).includes(kid.id)); }
         else return send(res, 400, {error: 'Choose student, parent or teacher.'});
         const lk = await store.locked(key);
-        if (lk) return send(res, 429, {error: 'Too many wrong tries. Wait ' + lk + ' seconds or ask your teacher.'});
+        // A valid teacher password must work from another device even if an earlier typo
+        // temporarily locked the shared account or network. Invalid attempts remain throttled.
+        if (b.kind !== 'teacher' && ipLock) return send(res, 429, {error: 'Too many tries from this device. Wait ' + ipLock + ' seconds.'});
+        if (b.kind !== 'teacher' && lk) return send(res, 429, {error: 'Too many wrong tries. Wait ' + lk + ' seconds or ask your teacher.'});
         if (!cand.length) await Auth.verify(secret, await dummyHash());
         for (const c of cand) if (await Auth.verify(secret, await store.secret(c.id))) { await store.okKey(key); await store.okKey(ipKey); return send(res, 200, await signedIn(c, res)); }
+        if (lk) return send(res, 429, {error: 'Too many wrong tries. Wait ' + lk + ' seconds. A correct password can still sign in.'});
+        if (ipLock) return send(res, 429, {error: 'Too many tries from this device. Wait ' + ipLock + ' seconds. A correct password can still sign in.'});
         await store.fail(key); await store.fail(ipKey, 15);
         await store.audit(null, 'session.denied', null, {kind: b.kind});
         return send(res, 401, {error: b.kind === 'teacher' ? 'Email or password is wrong.' : 'That PIN is not right.'});

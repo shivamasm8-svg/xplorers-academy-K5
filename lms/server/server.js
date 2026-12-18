@@ -73,7 +73,6 @@ async function api(req,res,u){
   /* ---- public ---- */
   if(p==='/api/hello')return send(res,200,{auth:true,name:'Xplorers LMS school server',setup:!users().some(x=>x.role==='teacher')});
   if(p==='/api/login'&&M==='POST'){const b=await body(req);
-    if(auth.locked('ip:'+ip))return send(res,429,{error:'Too many tries from this device. Wait '+auth.locked('ip:'+ip)+' seconds.'});
     let cand=[],key='',secret='';
     if(b.kind==='teacher'){const em=str(b.email,200).toLowerCase();key='T:'+em;secret=String(b.password||'');cand=users().filter(x=>x.role==='teacher'&&String(x.email||'').toLowerCase()===em)}
     else if(b.kind==='student'){const cls=state.doc&&state.doc.classes.find(c=>c.joinCode===str(b.code,12).toUpperCase());key='S:'+str(b.userId,40);secret=String(b.pin||'');
@@ -81,9 +80,13 @@ async function api(req,res,u){
     else if(b.kind==='parent'){const fc=str(b.familyCode,12).toUpperCase();key='P:'+fc;secret=String(b.pin||'');const kid=users().find(x=>x.role==='student'&&x.familyCode===fc);
       if(kid)cand=users().filter(x=>x.role==='parent'&&(x.childIds||[]).includes(kid.id))}
     else return send(res,400,{error:'Choose student, parent or teacher.'});
-    const lk=auth.locked(key);if(lk)return send(res,429,{error:'Too many wrong tries. Wait '+lk+' seconds or ask your teacher.'});
-    for(const c of cand){if(await auth.verify(secret,auth.secret(c.id))){auth.okKey(key);auth.okKey('ip:'+ip);return send(res,200,sessionReply(c))}}
-    auth.fail(key);auth.fail('ip:'+ip,15);
+    const ipKey='ip:'+ip,ipLock=auth.locked(ipKey),lk=auth.locked(key);
+    if(b.kind!=='teacher'&&ipLock)return send(res,429,{error:'Too many tries from this device. Wait '+ipLock+' seconds.'});
+    if(b.kind!=='teacher'&&lk)return send(res,429,{error:'Too many wrong tries. Wait '+lk+' seconds or ask your teacher.'});
+    for(const c of cand){if(await auth.verify(secret,auth.secret(c.id))){auth.okKey(key);auth.okKey(ipKey);return send(res,200,sessionReply(c))}}
+    if(lk)return send(res,429,{error:'Too many wrong tries. Wait '+lk+' seconds. A correct password can still sign in.'});
+    if(ipLock)return send(res,429,{error:'Too many tries from this device. Wait '+ipLock+' seconds. A correct password can still sign in.'});
+    auth.fail(key);auth.fail(ipKey,15);
     return send(res,401,{error:b.kind==='teacher'?'Email or password is wrong.':'That PIN is not right.'})}
   if(p==='/api/roster'){if(auth.throttle(ip,30,60e3))return send(res,429,{error:'Slow down a little.'});
     const cls=state.doc&&state.doc.classes.find(c=>c.joinCode===str(u.searchParams.get('code'),12).toUpperCase());

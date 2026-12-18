@@ -76,6 +76,14 @@ function client() {
   ok(r.status === 200 && !r.body.user.admin, 'second teacher is not admin');
   const t1id = (await t1.req('/api/me')).body.user.id, t2id = (await t2.req('/api/me')).body.user.id;
 
+  // A correct teacher password works across devices despite stale shared lockouts.
+  for (let i = 0; i < 5; i++) await srv.app.store.fail('T:admin@test.local');
+  for (let i = 0; i < 15; i++) await srv.app.store.fail('ip:203.0.113.5', 15);
+  const teacherOnNewDevice = client();
+  r = await teacherOnNewDevice.req('/api/login', {kind: 'teacher', email: 'admin@test.local', password: 'password123'}, {headers: {'X-Real-IP': '203.0.113.5'}});
+  ok(r.status === 200 && r.body.user.id === t1id, 'correct teacher password signs in on a new device despite shared account and IP lockouts');
+  ok(await srv.app.store.locked('T:admin@test.local') === 0 && await srv.app.store.locked('ip:203.0.113.5') === 0, 'successful teacher sign-in clears stale lockouts');
+
   // CSRF and Origin on state-changing requests.
   const classA = {id: 'cA' + Date.now().toString(36), name: 'Class A', grade: 'pre-k', teacherId: t1id, joinCode: 'AAAAAA', studentIds: []};
   r = await t1.req('/api/ops', {ops: [{op: 'put', c: 'classes', rec: classA}]}, {csrf: false});
