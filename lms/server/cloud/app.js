@@ -153,9 +153,10 @@ function createApp({db, blob, secure = process.env.NODE_ENV === 'production', ap
         const b = await body(), lockKey = 'teacher-signup:' + ip, lk = await store.locked(lockKey);
         if (lk) return send(res, 429, {error: 'Too many tries. Wait ' + lk + ' seconds.'});
         if (await store.throttle(lockKey, 10, 60e3)) return send(res, 429, {error: 'Too many new teacher accounts from this device. Try again later.'});
-        const em = str(b.email, 200).toLowerCase(), nm = str(b.name, 60);
-        if (!nm || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)) return send(res, 400, {error: 'Enter your name and a valid email.'});
+        const em = str(b.email, 200).toLowerCase();
+        if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)) return send(res, 400, {error: 'Enter a valid email.'});
         if (!Auth.validPw(b.password)) return send(res, 400, {error: 'Password must be at least 8 characters.'});
+        const nm = str(b.name, 60) || em.split('@')[0];
         const {doc} = await store.loadDoc(), users = doc ? doc.users : [];
         let creator = null;
         const tok = parseCookies(req.headers.cookie)[cookieName], session = tok ? await store.session(tok) : null;

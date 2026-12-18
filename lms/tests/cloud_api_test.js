@@ -63,13 +63,14 @@ function client() {
 
   // Teacher accounts are self-service; first becomes admin, later ones are scoped teachers.
   const t1 = client();
-  r = await t1.req('/api/teacher-signup', {name: 'Ms Admin', email: 'admin@test.local', password: 'password123'});
+  r = await t1.req('/api/teacher-signup', {email: 'admin@test.local', password: 'password123'});
   ok(r.status === 200 && r.body.user.admin === true && !r.body.token && r.body.csrf, 'first teacher is admin; reply has a CSRF token, no session token');
   ok(/HttpOnly/i.test(r.cookie) && /SameSite=Lax/i.test(r.cookie) && /Path=\//.test(r.cookie) && !/Secure/.test(r.cookie), 'session cookie: HttpOnly, SameSite=Lax, Path=/ (Secure only in production)');
+  ok(r.body.user.name === 'admin', 'teacher display name defaults from email when omitted');
   r = await t1.req('/api/teacher-signup', {name: 'Dup', email: 'ADMIN@test.local', password: 'password123'});
   ok(r.status === 409 && !/already has an account/.test(r.body.error), 'duplicate email: generic message (does not confirm the account exists)');
   const t2 = client();
-  r = await t2.req('/api/teacher-signup', {name: 'Mr Two', email: 'two@test.local', password: 'password456'});
+  r = await t2.req('/api/teacher-signup', {email: 'two@test.local', password: 'password456'});
   ok(r.status === 200 && r.body.user && !r.body.user.admin, 'anonymous teacher can self-register without a setup key and is not admin');
   ok((await t2.req('/api/me')).status === 200, 'new teacher is signed in immediately after signup');
   r = await t1.req('/api/teacher-signup', {name: 'Ms Three', email: 'three@test.local', password: 'password789'});

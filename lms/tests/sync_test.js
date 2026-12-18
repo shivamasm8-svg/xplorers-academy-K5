@@ -105,7 +105,7 @@ try{
   r=await J('/api/parent-join',{familyCode:'FAMBBB',name:'Mrs. C',pin:'8080'});ok('parent self-registers',r.status===200);
   r=await J('/api/teacher-signup',{name:'Cara',email:'cara@x.org',password:'short'},tA);ok('weak teacher password refused',r.status===400);
   r=await J('/api/teacher-signup',{name:'Cara',email:'cara@x.org',password:'longpassword'},tA);ok('signed-in admin creates teacher without key and stays signed in',r.status===200&&r.body.ok&&!r.body.user.admin&&(await J('/api/me',null,tA)).status===200);
-  r=await J('/api/teacher-signup',{name:'Nobody',email:'nobody@x.org',password:'longpassword'});ok('teacher self-signup needs no school key and signs in',r.status===200&&r.body.user&&!r.body.user.admin&&r.body.token);
+  r=await J('/api/teacher-signup',{email:'nobody@x.org',password:'longpassword'});ok('teacher self-signup needs only email/password and signs in',r.status===200&&r.body.user&&!r.body.user.admin&&r.body.token&&r.body.user.name==='nobody');
   r=await J('/api/password',{old:'1234',new:'short'},tA);ok('weak new password refused',r.status===400);
   const tA2=(await J('/api/login',{kind:'teacher',email:'a@school.org',password:'1234'})).body.token;
   r=await J('/api/password',{old:'1234',new:'Explorers-2026'},tA);ok('teacher changes password',r.status===200);

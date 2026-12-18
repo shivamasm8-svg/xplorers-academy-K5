@@ -107,9 +107,10 @@ async function api(req,res,u){
   if(p==='/api/teacher-signup'&&M==='POST'){const b=await body(req),lockKey='teacher-signup:'+ip,lk=auth.locked(lockKey);
     if(lk)return send(res,429,{error:'Too many tries. Wait '+lk+' seconds.'});
     if(auth.throttle(lockKey,10,60000))return send(res,429,{error:'Too many new teacher accounts from this device. Try again later.'});
-    const em=str(b.email,200).toLowerCase(),nm=str(b.name,60);
-    if(!nm||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em))return send(res,400,{error:'Enter your name and a valid email.'});
+    const em=str(b.email,200).toLowerCase();
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em))return send(res,400,{error:'Enter a valid email.'});
     if(!auth.validPw(b.password))return send(res,400,{error:'Password must be at least 8 characters.'});
+    const nm=str(b.name,60)||em.split('@')[0];
     const existingTeachers=users().filter(x=>x.role==='teacher'),W=who(req);let creator=W&&W.u;
     if(!creator||creator.role!=='teacher'||!creator.admin)creator=null;
     auth.okKey(lockKey);

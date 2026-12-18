@@ -52,7 +52,7 @@ const parentForm=()=>`<h3>Parent sign-in</h3><label>Your child's family code</la
   <div class="row" style="margin-top:14px"><button class="btn sm" id="newP">➕ New parent? Create your account</button></div>`;
 const teacherForm=()=>`<h3>Teacher sign-in</h3><label>Email</label><input id="em" type="email" autocomplete="username" style="width:100%;max-width:360px"><label>Password</label>
   <div class="row"><input id="pw" type="password" autocomplete="current-password" style="width:240px"><button class="btn pri" id="go">Sign in ➜</button></div>
-  <div class="row" style="margin-top:14px"><button class="btn sm" id="newT">Create teacher account</button></div>
+  <div class="row" style="margin-top:14px"><button class="btn sm" id="newT">Add New Teacher</button></div>
   <p class="small mut">Forgot your password? Ask the school admin to reset it, or run the server's --reset-password tool.</p>`;
 
 async function done(r){await S.signIn(r);App.tab=null;App.child=null;AU.pick=null;App.render();if(r.welcome)App.toast('Welcome to '+r.welcome+'!')}
@@ -85,10 +85,9 @@ function joinClass(){App.modal(`<h2>Join ${esc(AU.roster.class.name)}</h2><label
 function parentSignup(){App.modal(`<h2>New parent account</h2><p class="small mut">Ask the teacher for your child's family code.</p><label>Family code</label><input id="fc" style="text-transform:uppercase" maxlength="8"><label>Your name</label><input id="nm" maxlength="60"><label>Choose a 4–6 digit PIN</label><input id="pn" type="password" maxlength="6" inputmode="numeric">
   <div class="row" style="margin-top:14px"><button class="btn pri" id="ok">Create</button><button class="btn" data-close>Cancel</button></div>`,(m,x)=>{
   m.querySelector('#ok').onclick=busy(async()=>{const r=await S.api('/api/parent-join',{familyCode:m.querySelector('#fc').value.trim(),name:m.querySelector('#nm').value.trim(),pin:m.querySelector('#pn').value.trim()});x();await done(r)})})}
-function teacherSignup(){App.modal(`<h2>Create teacher account</h2><p class="small mut">Create an account with your school email. The first account becomes the school admin; later accounts are limited to their own classes.</p><label>Teacher name</label><input id="nm" maxlength="60"><label>Teacher email</label><input id="em" type="email" autocomplete="email"><label>Password (8+ characters)</label><input id="pw" type="password" autocomplete="new-password"><label>Confirm password</label><input id="pw2" type="password" autocomplete="new-password">
-  <div class="row" style="margin-top:14px"><button class="btn pri" id="ok">Create account</button><button class="btn" data-close>Cancel</button></div>`,(m,x)=>{
-  m.querySelector('#ok').onclick=busy(async()=>{const pw=m.querySelector('#pw').value;if(pw!==m.querySelector('#pw2').value)throw new Error('Passwords don\'t match.');
-    const wasAdmin=!!(App.me()&&App.me().role==='teacher'&&App.me().admin),r=await S.api('/api/teacher-signup',{name:m.querySelector('#nm').value.trim(),email:m.querySelector('#em').value.trim(),password:pw});S.setup=false;x();if(!wasAdmin){await done(r);return}await S.pull();App.render();App.toast('Teacher account created. They can sign in with their email and password.')})})}App.createTeacherAccount=function(){teacherSignup(false)};
+function teacherSignup(){App.modal(`<h2>Add New Teacher</h2><p class="small mut">Enter the teacher's email and password. The first account becomes the school admin; later teachers are limited to their own classes.</p><label>Email</label><input id="em" type="email" autocomplete="email"><label>Password (8+ characters)</label><input id="pw" type="password" autocomplete="new-password">
+  <div class="row" style="margin-top:14px"><button class="btn pri" id="ok">Add Teacher</button><button class="btn" data-close>Cancel</button></div>`,(m,x)=>{
+  m.querySelector('#ok').onclick=busy(async()=>{const wasAdmin=!!(App.me()&&App.me().role==='teacher'&&App.me().admin),r=await S.api('/api/teacher-signup',{email:m.querySelector('#em').value.trim(),password:m.querySelector('#pw').value});S.setup=false;x();if(!wasAdmin){await done(r);return}await S.pull();App.render();App.toast('Teacher account created. They can sign in with their email and password.')})})}App.createTeacherAccount=function(){teacherSignup()};
 
 
 /* ---------- change my password / PIN ---------- */
