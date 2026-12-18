@@ -108,6 +108,19 @@
     "grade4-science-sun-sky-and-weather.mp4": 98.541667,
     "grade4-science-earth-resources-and-weathering.mp4": 98.541667,
     "grade4-science-ecosystems-and-adaptations.mp4": 98.541667,
+    "grade4-elar-reading-and-discussion-routines.mp4": 98.541667,
+    "grade4-elar-word-study-and-fluency.mp4": 98.541667,
+    "grade4-elar-text-evidence-and-inference.mp4": 98.541667,
+    "grade4-elar-literary-elements.mp4": 98.541667,
+    "grade4-elar-informational-text-structures.mp4": 98.541667,
+    "grade4-elar-author-choices-and-perspective.mp4": 98.541667,
+    "grade4-elar-media-and-source-evaluation.mp4": 98.541667,
+    "grade4-elar-writing-effective-responses.mp4": 98.541667,
+    "grade4-elar-personal-narratives-and-poetry.mp4": 98.541667,
+    "grade4-elar-informational-and-opinion-writing.mp4": 98.541667,
+    "grade4-elar-research-and-presentation.mp4": 98.541667,
+    "grade4-elar-revision-editing-and-publication.mp4": 98.541667,
+
 
   };
   var scienceFiles = [
