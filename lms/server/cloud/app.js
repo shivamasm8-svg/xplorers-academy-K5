@@ -150,14 +150,24 @@ function createApp({db, blob, secure = process.env.NODE_ENV === 'production', ap
         return send(res, 200, await signedIn(pa, res));
       }
       if (p === '/api/teacher-signup' && writing) {
-        const b = await body(), lk = await store.locked('setup:' + ip);
+        const b = await body(), lockKey = 'setup:' + ip, lk = await store.locked(lockKey);
         if (lk) return send(res, 429, {error: 'Too many tries. Wait ' + lk + ' seconds.'});
-        const want = Buffer.from(await store.setupKey()), got = Buffer.from(str(b.setupKey, 40).toUpperCase());
-        if (want.length !== got.length || !crypto.timingSafeEqual(want, got)) { await store.fail('setup:' + ip); return send(res, 403, {error: 'Setup key is wrong. Ask the school administrator for the current key.'}); }
         const em = str(b.email, 200).toLowerCase(), nm = str(b.name, 60);
         if (!nm || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)) return send(res, 400, {error: 'Enter your name and a valid email.'});
         if (!Auth.validPw(b.password)) return send(res, 400, {error: 'Password must be at least 8 characters.'});
         const {doc} = await store.loadDoc(), users = doc ? doc.users : [];
+        if (users.some(x => x.role === 'teacher')) {
+          const adminEmail = str(b.adminEmail, 200).toLowerCase();
+          const admin = users.find(x => x.role === 'teacher' && x.admin && String(x.email || '').toLowerCase() === adminEmail);
+          if (!admin || !await Auth.verify(String(b.adminPassword || '').slice(0, 200), await store.secret(admin.id))) {
+            await store.fail(lockKey);
+            return send(res, 403, {error: 'School admin email or password is incorrect.'});
+          }
+          await store.okKey(lockKey);
+        } else {
+          const want = Buffer.from(await store.setupKey()), got = Buffer.from(str(b.setupKey, 40).toUpperCase());
+          if (want.length !== got.length || !crypto.timingSafeEqual(want, got)) { await store.fail(lockKey); return send(res, 403, {error: 'The first teacher needs the school setup key.'}); }
+        }
         if (users.some(x => String(x.email || '').toLowerCase() === em)) return send(res, 409, {error: 'That account could not be created. Sign in instead, or ask the school administrator.'});
         const t = {id: Auth.rid('t'), role: 'teacher', name: nm, avatar: '🧑‍🏫', email: em};
         if (!users.some(x => x.role === 'teacher')) t.admin = true;

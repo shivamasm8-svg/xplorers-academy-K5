@@ -104,15 +104,18 @@ async function api(req,res,u){
     if(!kid){auth.fail('ip:'+ip,15);return send(res,404,{error:'Family code not found.'})}
     if(!nm||!auth.validPin(b.pin))return send(res,400,{error:'Enter your name and a 4–6 digit PIN.'});
     const pa={id:auth.rid('p'),role:'parent',name:nm,avatar:'🧑',childIds:[kid.id]};await auth.setSecret(pa.id,b.pin);state.doc.users.push(pa);state.rev++;persist();return send(res,200,sessionReply(pa))}
-  if(p==='/api/teacher-signup'&&M==='POST'){const b=await body(req);
-    if(auth.locked('setup:'+ip))return send(res,429,{error:'Too many tries. Wait '+auth.locked('setup:'+ip)+' seconds.'});
-    if(str(b.setupKey,40).toUpperCase()!==auth.setupKey){auth.fail('setup:'+ip);return send(res,403,{error:'Setup key is wrong. It is shown in the server window when it starts.'})}
+  if(p==='/api/teacher-signup'&&M==='POST'){const b=await body(req),lockKey='setup:'+ip,lk=auth.locked(lockKey);
+    if(lk)return send(res,429,{error:'Too many tries. Wait '+lk+' seconds.'});
     const em=str(b.email,200).toLowerCase(),nm=str(b.name,60);
     if(!nm||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em))return send(res,400,{error:'Enter your name and a valid email.'});
     if(!auth.validPw(b.password))return send(res,400,{error:'Password must be at least 8 characters.'});
+    const existingTeachers=users().filter(x=>x.role==='teacher');
+    if(existingTeachers.length){const adminEmail=str(b.adminEmail,200).toLowerCase(),admin=existingTeachers.find(x=>x.admin&&String(x.email||'').toLowerCase()===adminEmail);
+      if(!admin||!await auth.verify(String(b.adminPassword||'').slice(0,200),auth.secret(admin.id))){auth.fail(lockKey);return send(res,403,{error:'School admin email or password is incorrect.'})}auth.okKey(lockKey)}
+    else if(str(b.setupKey,40).toUpperCase()!==auth.setupKey){auth.fail(lockKey);return send(res,403,{error:'The first teacher needs the school setup key.'})}
     if(users().some(x=>String(x.email||'').toLowerCase()===em))return send(res,409,{error:'That email already has an account.'});
     if(!state.doc)state.doc=emptyDoc();
-    const t={id:auth.rid('t'),role:'teacher',name:nm,avatar:'🧑‍🏫',email:em};if(!users().some(x=>x.role==='teacher'))t.admin=true;
+    const t={id:auth.rid('t'),role:'teacher',name:nm,avatar:'🧑‍🏫',email:em};if(!existingTeachers.length)t.admin=true;
     await auth.setSecret(t.id,b.password);state.doc.users.push(t);state.rev++;persist();return send(res,200,sessionReply(t))}
 
   /* ---- signed in ---- */

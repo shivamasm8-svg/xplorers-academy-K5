@@ -52,7 +52,7 @@ const parentForm=()=>`<h3>Parent sign-in</h3><label>Your child's family code</la
   <div class="row" style="margin-top:14px"><button class="btn sm" id="newP">➕ New parent? Create your account</button></div>`;
 const teacherForm=()=>`<h3>Teacher sign-in</h3><label>Email</label><input id="em" type="email" autocomplete="username" style="width:100%;max-width:360px"><label>Password</label>
   <div class="row"><input id="pw" type="password" autocomplete="current-password" style="width:240px"><button class="btn pri" id="go">Sign in ➜</button></div>
-  <div class="row" style="margin-top:14px"><button class="btn sm" id="newT">➕ Create teacher account (needs setup key)</button></div>
+  <div class="row" style="margin-top:14px"><button class="btn sm" id="newT">➕ Create teacher account (admin approval required)</button></div>
   <p class="small mut">Forgot your password? Ask the school admin to reset it, or run the server's --reset-password tool.</p>`;
 
 async function done(r){await S.signIn(r);App.tab=null;App.child=null;AU.pick=null;App.render();if(r.welcome)App.toast('Welcome to '+r.welcome+'!')}
@@ -85,11 +85,13 @@ function joinClass(){App.modal(`<h2>Join ${esc(AU.roster.class.name)}</h2><label
 function parentSignup(){App.modal(`<h2>New parent account</h2><p class="small mut">Ask the teacher for your child's family code.</p><label>Family code</label><input id="fc" style="text-transform:uppercase" maxlength="8"><label>Your name</label><input id="nm" maxlength="60"><label>Choose a 4–6 digit PIN</label><input id="pn" type="password" maxlength="6" inputmode="numeric">
   <div class="row" style="margin-top:14px"><button class="btn pri" id="ok">Create</button><button class="btn" data-close>Cancel</button></div>`,(m,x)=>{
   m.querySelector('#ok').onclick=busy(async()=>{const r=await S.api('/api/parent-join',{familyCode:m.querySelector('#fc').value.trim(),name:m.querySelector('#nm').value.trim(),pin:m.querySelector('#pn').value.trim()});x();await done(r)})})}
-function teacherSignup(){App.modal(`<h2>New teacher account</h2><p class="small mut">The setup key is printed in the school server window. It stops strangers on the Wi-Fi from making teacher accounts.</p>
-  <label>Setup key</label><input id="sk" style="text-transform:uppercase" maxlength="20"><label>Your name</label><input id="nm" maxlength="60"><label>Email</label><input id="em" type="email" autocomplete="username"><label>Password (8+ characters)</label><input id="pw" type="password" autocomplete="new-password"><label>Confirm password</label><input id="pw2" type="password" autocomplete="new-password">
+function teacherSignup(){const bootstrap=!!S.setup;App.modal(`<h2>${bootstrap?'Create school admin account':'New teacher account'}</h2>${bootstrap?`<p class="small mut">This is the first account for a new school. Enter the one-time setup key shown in the server window.</p><label>Setup key</label><input id="sk" style="text-transform:uppercase" maxlength="20">`:`<p class="small mut">A school admin must approve new teacher accounts. Enter the admin's sign-in details below.</p><label>School admin email</label><input id="admin-em" type="email" autocomplete="username"><label>School admin password</label><input id="admin-pw" type="password" autocomplete="current-password">`}<label>Your name</label><input id="nm" maxlength="60"><label>New teacher email</label><input id="em" type="email" autocomplete="off"><label>Password (8+ characters)</label><input id="pw" type="password" autocomplete="new-password"><label>Confirm password</label><input id="pw2" type="password" autocomplete="new-password">
   <div class="row" style="margin-top:14px"><button class="btn pri" id="ok">Create account</button><button class="btn" data-close>Cancel</button></div>`,(m,x)=>{
   m.querySelector('#ok').onclick=busy(async()=>{const pw=m.querySelector('#pw').value;if(pw!==m.querySelector('#pw2').value)throw new Error('Passwords don\'t match.');
-    const r=await S.api('/api/teacher-signup',{setupKey:m.querySelector('#sk').value.trim(),name:m.querySelector('#nm').value.trim(),email:m.querySelector('#em').value.trim(),password:pw});S.setup=false;x();await done(r)})})}
+    const payload={name:m.querySelector('#nm').value.trim(),email:m.querySelector('#em').value.trim(),password:pw};
+    if(bootstrap)payload.setupKey=m.querySelector('#sk').value.trim();else{payload.adminEmail=m.querySelector('#admin-em').value.trim();payload.adminPassword=m.querySelector('#admin-pw').value;}
+    const r=await S.api('/api/teacher-signup',payload);S.setup=false;x();await done(r)})})}
+
 
 /* ---------- change my password / PIN ---------- */
 function pwModal(force){const me=App.me();if(!me)return;const T=me.role==='teacher',w=T?'password':'PIN';
