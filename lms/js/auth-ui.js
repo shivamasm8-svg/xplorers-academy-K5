@@ -74,7 +74,7 @@ function wire(){
   if(AU.role==='parent'){const go=busy(async()=>{const pin=$('#pin').value;$('#pin').value='';await done(await S.api('/api/login',{kind:'parent',familyCode:$('#fc').value.trim(),pin}))});
     $('#go').onclick=go;enter('#pin',go);$('#newP').onclick=parentSignup}
   if(AU.role==='teacher'){const go=busy(async()=>{const pw=$('#pw').value;$('#pw').value='';await done(await S.api('/api/login',{kind:'teacher',email:$('#em').value.trim(),password:pw}))});
-    $('#go').onclick=go;enter('#pw',go)}
+    $('#go').onclick=go;enter('#pw',go);const add=$('#newT');if(add)add.onclick=teacherSignup}
 }
 
 function joinClass(){App.modal(`<h2>Join ${esc(AU.roster.class.name)}</h2><label>Your name</label><input id="nm" maxlength="40"><label>Choose a 4–6 digit PIN (keep it secret!)</label><input id="pn" type="password" maxlength="6" inputmode="numeric">
@@ -85,9 +85,9 @@ function joinClass(){App.modal(`<h2>Join ${esc(AU.roster.class.name)}</h2><label
 function parentSignup(){App.modal(`<h2>New parent account</h2><p class="small mut">Ask the teacher for your child's family code.</p><label>Family code</label><input id="fc" style="text-transform:uppercase" maxlength="8"><label>Your name</label><input id="nm" maxlength="60"><label>Choose a 4–6 digit PIN</label><input id="pn" type="password" maxlength="6" inputmode="numeric">
   <div class="row" style="margin-top:14px"><button class="btn pri" id="ok">Create</button><button class="btn" data-close>Cancel</button></div>`,(m,x)=>{
   m.querySelector('#ok').onclick=busy(async()=>{const r=await S.api('/api/parent-join',{familyCode:m.querySelector('#fc').value.trim(),name:m.querySelector('#nm').value.trim(),pin:m.querySelector('#pn').value.trim()});x();await done(r)})})}
-function teacherSignup(){App.modal(`<h2>Add New Teacher</h2><p class="small mut">Enter the teacher's email and password. The first account becomes the school admin; later teachers are limited to their own classes.</p><label>Email</label><input id="em" type="email" autocomplete="email"><label>Password (8+ characters)</label><input id="pw" type="password" autocomplete="new-password">
+function teacherSignup(){App.modal(`<h2>Add New Teacher</h2><p class="small mut">Enter the teacher's email and password. The first account becomes the school admin; later teachers are limited to their own classes.</p><label>Email</label><input id="em" type="email" autocomplete="email"><label>Password (8+ characters)</label><input id="pw" type="password" autocomplete="new-password"><label>Confirm password</label><input id="pw2" type="password" autocomplete="new-password">
   <div class="row" style="margin-top:14px"><button class="btn pri" id="ok">Add Teacher</button><button class="btn" data-close>Cancel</button></div>`,(m,x)=>{
-  m.querySelector('#ok').onclick=busy(async()=>{const wasAdmin=!!(App.me()&&App.me().role==='teacher'&&App.me().admin),r=await S.api('/api/teacher-signup',{email:m.querySelector('#em').value.trim(),password:m.querySelector('#pw').value});S.setup=false;x();if(!wasAdmin){await done(r);return}await S.pull();App.render();App.toast('Teacher account created. They can sign in with their email and password.')})})}App.createTeacherAccount=function(){teacherSignup()};
+  m.querySelector('#ok').onclick=busy(async()=>{const password=m.querySelector('#pw').value;if(password!==m.querySelector('#pw2').value)throw new Error('Passwords don\'t match.');const wasAdmin=!!(App.me()&&App.me().role==='teacher'&&App.me().admin),r=await S.api('/api/teacher-signup',{email:m.querySelector('#em').value.trim(),password});S.setup=false;x();if(!wasAdmin){await done(r);return}await S.pull();App.render();App.toast('Teacher account created. They can sign in with their email and password.')})})}App.createTeacherAccount=function(){teacherSignup()};
 
 
 /* ---------- change my password / PIN ---------- */
