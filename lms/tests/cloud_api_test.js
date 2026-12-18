@@ -69,13 +69,16 @@ function client() {
   r = await t1.req('/api/teacher-signup', {setupKey: key, name: 'Ms Admin', email: 'admin@test.local', password: 'password123'});
   ok(r.status === 200 && r.body.user.admin === true && !r.body.token && r.body.csrf, 'first teacher is admin; reply has a CSRF token, no session token');
   ok(/HttpOnly/i.test(r.cookie) && /SameSite=Lax/i.test(r.cookie) && /Path=\//.test(r.cookie) && !/Secure/.test(r.cookie), 'session cookie: HttpOnly, SameSite=Lax, Path=/ (Secure only in production)');
-  r = await anon.req('/api/teacher-signup', {adminEmail: 'admin@test.local', adminPassword: 'wrongpass1', name: 'X', email: 'x@test.local', password: 'password123'});
-  ok(r.status === 403, 'new teacher creation rejects incorrect admin credentials');
-  r = await anon.req('/api/teacher-signup', {adminEmail: 'admin@test.local', adminPassword: 'password123', name: 'Dup', email: 'ADMIN@test.local', password: 'password123'});
+  r = await anon.req('/api/teacher-signup', {name: 'No Admin', email: 'x@test.local', password: 'password123'});
+  ok(r.status === 403, 'new teacher creation requires the signed-in school admin');
+  r = await t1.req('/api/teacher-signup', {name: 'Dup', email: 'ADMIN@test.local', password: 'password123'});
   ok(r.status === 409 && !/already has an account/.test(r.body.error), 'duplicate email: generic message (does not confirm the account exists)');
   const t2 = client();
-  r = await t2.req('/api/teacher-signup', {adminEmail: 'admin@test.local', adminPassword: 'password123', name: 'Mr Two', email: 'two@test.local', password: 'password456'});
-  ok(r.status === 200 && !r.body.user.admin, 'existing admin can create a teacher without the setup key; new teacher is not admin');
+  r = await t1.req('/api/teacher-signup', {name: 'Mr Two', email: 'two@test.local', password: 'password456'});
+  ok(r.status === 200 && r.body.ok && !r.body.user.admin, 'signed-in admin creates a teacher without re-entering credentials; new teacher is not admin');
+  ok((await t1.req('/api/me')).status === 200, 'admin stays signed in after creating another teacher');
+  r = await t2.req('/api/login', {kind: 'teacher', email: 'two@test.local', password: 'password456'});
+  ok(r.status === 200, 'new teacher can immediately sign in with their credentials');
   const t1id = (await t1.req('/api/me')).body.user.id, t2id = (await t2.req('/api/me')).body.user.id;
 
   // A correct teacher password works across devices despite stale shared lockouts.

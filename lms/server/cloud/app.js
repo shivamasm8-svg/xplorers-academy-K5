@@ -156,22 +156,25 @@ function createApp({db, blob, secure = process.env.NODE_ENV === 'production', ap
         if (!nm || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)) return send(res, 400, {error: 'Enter your name and a valid email.'});
         if (!Auth.validPw(b.password)) return send(res, 400, {error: 'Password must be at least 8 characters.'});
         const {doc} = await store.loadDoc(), users = doc ? doc.users : [];
+        let creator = null;
         if (users.some(x => x.role === 'teacher')) {
-          const adminEmail = str(b.adminEmail, 200).toLowerCase();
-          const admin = users.find(x => x.role === 'teacher' && x.admin && String(x.email || '').toLowerCase() === adminEmail);
-          if (!admin || !await Auth.verify(String(b.adminPassword || '').slice(0, 200), await store.secret(admin.id))) {
+          const tok = parseCookies(req.headers.cookie)[cookieName], session = tok ? await store.session(tok) : null;
+          creator = session ? await store.userById(session.uid) : null;
+          if (!creator || creator.role !== 'teacher' || !creator.admin) {
             await store.fail(lockKey);
-            return send(res, 403, {error: 'School admin email or password is incorrect.'});
+            return send(res, 403, {error: 'Sign in as the school admin to create teacher accounts.'});
           }
+          if (!store.csrfOk(session.key, req.headers['x-csrf-token'])) return send(res, 403, {error: 'Please reload the page and try again.'});
           await store.okKey(lockKey);
         } else {
           const want = Buffer.from(await store.setupKey()), got = Buffer.from(str(b.setupKey, 40).toUpperCase());
           if (want.length !== got.length || !crypto.timingSafeEqual(want, got)) { await store.fail(lockKey); return send(res, 403, {error: 'The first teacher needs the school setup key.'}); }
         }
         if (users.some(x => String(x.email || '').toLowerCase() === em)) return send(res, 409, {error: 'That account could not be created. Sign in instead, or ask the school administrator.'});
-        const t = {id: Auth.rid('t'), role: 'teacher', name: nm, avatar: '🧑‍🏫', email: em};
+        const t = {id: Auth.rid('t'), role: 'teacher', name: nm, avatar: '???????????', email: em};
         if (!users.some(x => x.role === 'teacher')) t.admin = true;
         await store.createUser(t, b.password);
+        if (creator) { await store.audit(creator.id, 'teacher.create', t.id, {}); return send(res, 200, {ok: true, user: Auth.strip(t)}); }
         return send(res, 200, await signedIn(t, res));
       }
 

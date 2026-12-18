@@ -18,7 +18,7 @@ Three ways to run it. The pill in the bottom-left corner shows which one is acti
 
 ### First run
 - Brand-new server with no teachers: the login screen shows a "New school server" card to create the first (admin) teacher.
-- Adding more teachers requires the school admin to approve the account with their email and password. The setup key is only used to create the very first admin on a brand-new school.
+- After signing in, the school admin can create additional teacher accounts from the Overview page. The setup key is used only to create the very first admin on a brand-new school.
 
 ### Server commands (run in the `lms` folder; **close the server window first** for reset/import, then start it again)
 | Command | What it does |

@@ -104,9 +104,9 @@ try{
   r=await J('/api/join',{code:'JOINC1',name:'zoe',pin:'4444'});ok('duplicate name in class refused',r.status===409);
   r=await J('/api/parent-join',{familyCode:'FAMBBB',name:'Mrs. C',pin:'8080'});ok('parent self-registers',r.status===200);
   r=await J('/api/teacher-signup',{setupKey:'WRONGKEY',name:'Eve',email:'eve@x.org',password:'longpassword'});ok('teacher signup needs setup key',r.status===403);
-  const key=JSON.parse(fs.readFileSync(path.join(dataDir,'auth.json'),'utf8')).setupKey;
-  r=await J('/api/teacher-signup',{setupKey:key,name:'Cara',email:'cara@x.org',password:'short'});ok('weak teacher password refused',r.status===400);
-  r=await J('/api/teacher-signup',{setupKey:key.toLowerCase(),name:'Cara',email:'cara@x.org',password:'longpassword'});ok('teacher signup with key works (not admin)',r.status===200&&!r.body.user.admin);
+  r=await J('/api/teacher-signup',{name:'Cara',email:'cara@x.org',password:'short'},tA);ok('weak teacher password refused',r.status===400);
+  r=await J('/api/teacher-signup',{name:'Cara',email:'cara@x.org',password:'longpassword'},tA);ok('signed-in admin creates teacher without key and stays signed in',r.status===200&&r.body.ok&&!r.body.user.admin&&(await J('/api/me',null,tA)).status===200);
+  r=await J('/api/teacher-signup',{name:'Nobody',email:'nobody@x.org',password:'longpassword'});ok('anonymous cannot create teacher',r.status===403);
   r=await J('/api/password',{old:'1234',new:'short'},tA);ok('weak new password refused',r.status===400);
   const tA2=(await J('/api/login',{kind:'teacher',email:'a@school.org',password:'1234'})).body.token;
   r=await J('/api/password',{old:'1234',new:'Explorers-2026'},tA);ok('teacher changes password',r.status===200);
