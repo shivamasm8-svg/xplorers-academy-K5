@@ -37,6 +37,13 @@ const check = (ok, msg) => { console.log((ok ? 'PASS ' : 'FAIL ') + msg); if (!o
   const firstBytes = await fetch(U + video, {headers: {Range: 'bytes=0-15'}});
   check(firstBytes.status === 206 && firstBytes.headers.get('content-range') === 'bytes 0-15/' + videoSize &&
     Buffer.from(await firstBytes.arrayBuffer()).subarray(4, 8).toString() === 'ftyp', 'Counting Stars MP4 supports browser byte ranges');
+  const grade3Video = '/lms/videos/grade3-elar-speak-listen-and-collaborate.mp4';
+  const grade3Metadata = await fetch(U + grade3Video, {method:'HEAD'});
+  const grade3Size = Number(grade3Metadata.headers.get('content-length'));
+  check(grade3Metadata.status === 200 && grade3Metadata.headers.get('content-type') === 'video/mp4' && grade3Size > 0, 'Grade 3 ELAR MP4 metadata');
+  const grade3Range = await fetch(U + grade3Video, {headers:{Range:'bytes=0-15'}});
+  check(grade3Range.status === 206 && grade3Range.headers.get('content-range') === 'bytes 0-15/' + grade3Size &&
+    Buffer.from(await grade3Range.arrayBuffer()).subarray(4,8).toString() === 'ftyp', 'Grade 3 ELAR MP4 streams with browser byte ranges');
 
   // Student-safe worksheet pages: served with the answer-key page removed.
   for (const p of ['/dist/Pre-K Texas Math/Worksheets/01_pk-v-a_counting-castle.html', '/Grade 8 Texas Math/Worksheets/01_teks-8-2_real-number-realm.html', '/dist/Grade 3 Texas Math/Worksheets/Grade3_Workbook_ALL.html']) {

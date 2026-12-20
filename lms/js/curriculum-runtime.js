@@ -144,6 +144,18 @@
     "grade5-elar-informative-and-opinion-writing.mp4": 109.600,
     "grade5-elar-research-and-presentation.mp4": 109.600,
     "grade5-elar-revision-editing-and-publication.mp4": 109.610,
+    "grade3-elar-speak-listen-and-collaborate.mp4": 109.61,
+    "grade3-elar-decode-and-spell-multisyllabic-words.mp4": 109.61,
+    "grade3-elar-build-vocabulary-and-fluency.mp4": 109.61,
+    "grade3-elar-read-with-purpose-and-monitor-meaning.mp4": 109.61,
+    "grade3-elar-infer-and-support-ideas.mp4": 109.61,
+    "grade3-elar-respond-retell-and-paraphrase.mp4": 109.60,
+    "grade3-elar-analyze-theme-characters-and-plot.mp4": 109.60,
+    "grade3-elar-explore-genres-and-text-structures.mp4": 109.61,
+    "grade3-elar-explain-author-craft-and-point-of-view.mp4": 109.61,
+    "grade3-elar-plan-revise-and-edit-writing.mp4": 109.61,
+    "grade3-elar-compose-across-genres.mp4": 109.60,
+    "grade3-elar-research-cite-and-present.mp4": 109.61,
 
 
   };
@@ -159,11 +171,25 @@
     "grade5-science-earth-resources-and-weathering.mp4",
     "grade5-science-ecosystems-and-adaptations.mp4"
   ];
+  var grade3ElarFiles = [
+    "grade3-elar-speak-listen-and-collaborate.mp4",
+    "grade3-elar-decode-and-spell-multisyllabic-words.mp4",
+    "grade3-elar-build-vocabulary-and-fluency.mp4",
+    "grade3-elar-read-with-purpose-and-monitor-meaning.mp4",
+    "grade3-elar-infer-and-support-ideas.mp4",
+    "grade3-elar-respond-retell-and-paraphrase.mp4",
+    "grade3-elar-analyze-theme-characters-and-plot.mp4",
+    "grade3-elar-explore-genres-and-text-structures.mp4",
+    "grade3-elar-explain-author-craft-and-point-of-view.mp4",
+    "grade3-elar-plan-revise-and-edit-writing.mp4",
+    "grade3-elar-compose-across-genres.mp4",
+    "grade3-elar-research-cite-and-present.mp4"
+  ];
   function lessonVideos(l){
     return (l.videos || [l.video]).filter(function(v){return v && v.url;});
   }
   function attachVideos(l){
-    var file = l.grade==='grade-5' && l.subject==='science' && scienceFiles[l.order-1];
+    var file = l.grade==='grade-3' && l.subject==='elar' ? grade3ElarFiles[l.order-1] : l.grade==='grade-5' && l.subject==='science' && scienceFiles[l.order-1];
     if(file){
       l.video={title:l.title,url:base+'videos/'+file};
       l.videoStatus='available';
